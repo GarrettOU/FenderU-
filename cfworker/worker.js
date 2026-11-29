@@ -123,6 +123,26 @@ const PHOTOS = {
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const clip = (v, n = 300) => typeof v === "string" ? v.trim().slice(0, n) : "";
 
+
+// Free visit counter for the Dec 2026 test: one row per page view or checkout
+// start. Stores where the visitor came from (?from= tag or the referring site),
+// never an IP address or anything about the person.
+const BOT_RE = /bot|crawl|spider|slurp|preview|facebookexternalhit|bingpreview|headless|lighthouse|curl|wget|python|node-fetch/i;
+function sourceOf(request, url) {
+  const tag = clip(url.searchParams.get("from") || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "");
+  let refHost = "";
+  try { refHost = new URL(request.headers.get("Referer") || "").hostname.toLowerCase(); } catch (e) {}
+  if (refHost.endsWith("fenderu.com")) refHost = "";
+  return { src: tag || refHost || "direct", ref: refHost };
+}
+async function logVisit(env, request, url, kind) {
+  if (!env.DB) return;
+  if (BOT_RE.test(request.headers.get("User-Agent") || "")) return;
+  const { src, ref } = sourceOf(request, url);
+  await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
+    .bind(kind, clip(url.pathname, 120), src, ref || null).run();
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -132,6 +152,7 @@ export default {
     if (url.pathname === "/api/order") {
       return json({ error: "This endpoint is closed. Orders are only recorded from a verified payment." }, 410);
     }
+    if (post && (url.pathname === "/api/checkout" || url.pathname === "/api/paypal/order")) ctx.waitUntil(logVisit(env, request, url, "checkout").catch(() => {}));
     if (post && url.pathname === "/api/checkout") return cardCheckout(request, env, url);
     if (post && url.pathname === "/api/stripe-webhook") return stripeWebhook(request, env, ctx);
     if (post && url.pathname === "/api/paypal-ipn") return paypalIpn(request, env, ctx);
@@ -150,6 +171,7 @@ export default {
     const raw = await env.ASSETS.fetch(request);
     const type = raw.headers.get("Content-Type") || "";
     if (!type.includes("text/html")) return raw;
+    if (request.method === "GET") ctx.waitUntil(logVisit(env, request, url, "view").catch(() => {}));
     const headers = new Headers(raw.headers);
     headers.delete("content-length");
     let html = scrubCopy(await raw.text());
