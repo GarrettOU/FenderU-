@@ -220,6 +220,14 @@ export function scrubCopy(html) {
     // Garrett banned "Right Down to Your Fenders" and its family (20 Nov 2026).
     .replace(/(\s*(—|&mdash;|&#8212;)\s*)?<span>\s*Right Down to Your Fenders\s*<\/span>/gi, "")
     .replace(/\s*(—|&mdash;|&#8212;)\s*right down to (your|the) (fenders|dock lines)/gi, "")
+    // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
+    // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
+    // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.
+    .replace(/Fits 8\.5(?:"|&quot;|″|&#8243;)\s*(?:×|&times;)\s*26(?:"|&quot;|″|&#8243;) cylindrical fenders<\/strong>(\s*(?:—|&mdash;|&#8212;)\s*)Taylor Made, Bass Pro Shops, Dock Edge, Seachoice, Extreme Max and more/g,
+      (m, d) => `Fits 8.5" round fenders, 26" to 27" long</strong>${d}Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO`)
+    .replace(/>Exact match \(8\.5(?:"|&quot;|″)\s*(?:×|&times;)\s*26(?:"|&quot;|″)\):</g, () => '>Fits, 8.5" × 26":<')
+    .replace(/>Close fit \(8\.5(?:"|&quot;|″)\s*(?:×|&times;)\s*27(?:"|&quot;|″)[^)<]*\):<(\/p>\s*<ul[^>]*>)[\s\S]*?(<\/ul>)/g,
+      (m, ul, end) => '>Fits, 8.5" × 27":<' + ul + "\n          <li>Bass Pro Shops Inflatable Boat Fender</li>\n          <li>Dock Edge Dolphin Twin Eye</li>\n          <li>Seachoice Twin Eye Ribbed</li>\n        " + end)
     // Dead code and notes from the old Netlify host. The live-rates block is
     // replaced by inert stubs because other functions still reference them.
     .replace(/<!--\s*FIX #8:[\s\S]*?-->\s*/, "")
