@@ -239,7 +239,7 @@ const GIFT_LINE = "Christmas gift for the boat dad.";
 // holds his Stripe Payment Link (https://buy.stripe.com/...), Proceed to Checkout
 // opens Stripe's own card page ($119 two-pack, shipping address collected there).
 // Empty = the site's PayPal checkout. Never point this at eBay (Garrett, 1 Dec).
-const STRIPE_LINK = "";
+const STRIPE_LINK = "https://buy.stripe.com/00wfZjfnW9SZ7zP2cH2kw02";
 export function pageFixes(html) {
   return html
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
