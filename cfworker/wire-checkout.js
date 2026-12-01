@@ -258,11 +258,13 @@
     var b = e.target && e.target.closest ? e.target.closest('button, a') : null;
     if (!b) return;
     var t = (b.textContent || '').replace(/\s+/g, ' ').trim();
-    /* Checkout on eBay while PayPal refuses payments: count the buy click and go. */
-    if (window.FU_EBAY_URL && (/^Proceed to Checkout/i.test(t) || b.id === 'placeOrderBtn')) {
+    /* Stripe card checkout: count the buy click, then open Stripe's card page
+       with the cart's quantity (the buyer can still change it there). */
+    if (window.FU_STRIPE_LINK && (/^Proceed to Checkout/i.test(t) || b.id === 'placeOrderBtn')) {
       e.preventDefault(); e.stopImmediatePropagation();
       send('pay');
-      window.location.href = window.FU_EBAY_URL;
+      var q = parseInt(window.qty, 10); q = q > 0 && q < 100 ? q : 1;
+      window.location.href = window.FU_STRIPE_LINK + '?client_reference_id=' + encodeURIComponent((tag || 'site').replace(/[^a-z0-9_-]/gi, '').slice(0, 40) || 'site');
       return;
     }
     if (/^Add to Cart/i.test(t)) send('cart');

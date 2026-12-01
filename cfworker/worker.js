@@ -211,7 +211,7 @@ export default {
     if (env.PAYPAL_MERCHANT_ID) html = html.split("business=garrettfrench1979%40gmail.com").join("business=" + encodeURIComponent(env.PAYPAL_MERCHANT_ID));
     const res = new Response(html, { status: raw.status, statusText: raw.statusText, headers });
 
-    const flags = (EBAY_CHECKOUT ? `window.FU_EBAY_URL=${JSON.stringify(EBAY_CHECKOUT)};` : "") +
+    const flags = (/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(STRIPE_LINK) ? `window.FU_STRIPE_LINK=${JSON.stringify(STRIPE_LINK)};` : "") +
       (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
       (env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET ? `window.FU_PAYPAL_CLIENT_ID=${JSON.stringify(env.PAYPAL_CLIENT_ID)};` : "");
     return new HTMLRewriter()
@@ -234,11 +234,12 @@ export default {
 //   "New Product, First Season" come off.
 // - The boat-dad gift line (his approved post wording) sits above the hero button.
 const GIFT_LINE = "Christmas gift for the boat dad.";
-// PayPal has refused every buy link to Garrett's account since his switch to a
-// Business account (1 Dec 2026, ~11:40 PM CT). Until it works again, Proceed to
-// Checkout sends buyers to his eBay listing ($119, free shipping, cards and
-// PayPal accepted by eBay). Set to "" to go back to the PayPal checkout.
-const EBAY_CHECKOUT = "";
+// Stripe card checkout (Garrett, 1 Dec 2026: "Set up Stripe"). PayPal has refused
+// payments to his account since his switch to a Business account. When this
+// holds his Stripe Payment Link (https://buy.stripe.com/...), Proceed to Checkout
+// opens Stripe's own card page ($119 two-pack, shipping address collected there).
+// Empty = the site's PayPal checkout. Never point this at eBay (Garrett, 1 Dec).
+const STRIPE_LINK = "";
 export function pageFixes(html) {
   return html
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
