@@ -138,7 +138,10 @@ function sourceOf(request, url) {
 // Our own checks: open the site once with ?nocount=1 and that browser is
 // left out of every count from then on (cookie fu_nocount).
 function isOwnCheck(request, url) {
-  return url.searchParams.get("nocount") === "1" || /(?:^|;\s*)fu_nocount=1/.test(request.headers.get("Cookie") || "");
+  // The deploy's own page checks (?check=) and server-side fetches don't count either.
+  return url.searchParams.get("nocount") === "1" || url.searchParams.has("check") ||
+    /^(node|undici)/i.test(request.headers.get("User-Agent") || "") ||
+    /(?:^|;\s*)fu_nocount=1/.test(request.headers.get("Cookie") || "");
 }
 async function logVisit(env, request, url, kind) {
   if (!env.DB) return;

@@ -260,6 +260,6 @@
     var t = (b.textContent || '').replace(/\s+/g, ' ').trim();
     if (/^Add to Cart/i.test(t)) send('cart');
     else if (/^Proceed to Checkout/i.test(t)) send('start');
-    else if (b.id === 'placeOrderBtn' || /^(Continue to (Payment|PayPal)|Place Order)/i.test(t)) send('pay');
+    else if (b.id === 'placeOrderBtn' || (b.closest('#coStep3') && /^(Continue to (Payment|PayPal)|Place Order)/i.test(t))) send('pay');
   }, true);
 })();
