@@ -135,12 +135,34 @@ function sourceOf(request, url) {
   if (refHost.endsWith("fenderu.com")) refHost = "";
   return { src: tag || refHost || "direct", ref: refHost };
 }
+// Our own checks: open the site once with ?nocount=1 and that browser is
+// left out of every count from then on (cookie fu_nocount).
+function isOwnCheck(request, url) {
+  return url.searchParams.get("nocount") === "1" || /(?:^|;\s*)fu_nocount=1/.test(request.headers.get("Cookie") || "");
+}
 async function logVisit(env, request, url, kind) {
   if (!env.DB) return;
   if (BOT_RE.test(request.headers.get("User-Agent") || "")) return;
+  if (isOwnCheck(request, url)) return;
   const { src, ref } = sourceOf(request, url);
   await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
     .bind(kind, clip(url.pathname, 120), src, ref || null).run();
+}
+// Buttons on the page report clicks here (Add to Cart, Proceed to Checkout,
+// Continue to Payment), so a buyer who leaves for PayPal is still counted.
+// The page sends the visit's own ?from= tag and referring site along.
+const TRACK_KINDS = { cart: "cart", start: "checkout-start", pay: "pay-click" };
+async function trackClick(request, env, url) {
+  const kind = TRACK_KINDS[url.searchParams.get("kind") || ""];
+  if (!kind || !env.DB) return new Response(null, { status: 204 });
+  if (BOT_RE.test(request.headers.get("User-Agent") || "")) return new Response(null, { status: 204 });
+  if (isOwnCheck(request, url)) return new Response(null, { status: 204 });
+  const tag = clip(url.searchParams.get("from") || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "");
+  let ref = clip(url.searchParams.get("ref") || "", 120).toLowerCase().replace(/[^a-z0-9.-]/g, "");
+  if (ref.endsWith("fenderu.com")) ref = "";
+  await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
+    .bind(kind, "/", tag || ref || "direct", ref || null).run().catch(() => {});
+  return new Response(null, { status: 204 });
 }
 
 export default {
@@ -152,6 +174,7 @@ export default {
     if (url.pathname === "/api/order") {
       return json({ error: "This endpoint is closed. Orders are only recorded from a verified payment." }, 410);
     }
+    if (post && url.pathname === "/api/track") return trackClick(request, env, url);
     if (post && (url.pathname === "/api/checkout" || url.pathname === "/api/paypal/order")) ctx.waitUntil(logVisit(env, request, url, "checkout").catch(() => {}));
     if (post && url.pathname === "/api/checkout") return cardCheckout(request, env, url);
     if (post && url.pathname === "/api/stripe-webhook") return stripeWebhook(request, env, ctx);
@@ -176,8 +199,10 @@ export default {
     headers.delete("content-length");
     let html = scrubCopy(await raw.text());
     if (saleOn()) html = applySalePrice(html);
+    html = pageFixes(html);
     // Pages are never cached, so the Cyber Monday price comes and goes on time.
     headers.set("Cache-Control", "no-cache");
+    if (url.searchParams.get("nocount") === "1") headers.append("Set-Cookie", "fu_nocount=1; Path=/; Max-Age=31536000; Secure; SameSite=Lax");
     // PayPal Standard takes the merchant ID in place of the account email, so
     // the page source doesn't carry Garrett's address.
     if (env.PAYPAL_MERCHANT_ID) html = html.split("business=garrettfrench1979%40gmail.com").join("business=" + encodeURIComponent(env.PAYPAL_MERCHANT_ID));
@@ -186,6 +211,11 @@ export default {
     const flags = (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
       (env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET ? `window.FU_PAYPAL_CLIENT_ID=${JSON.stringify(env.PAYPAL_CLIENT_ID)};` : "");
     return new HTMLRewriter()
+      .on(".hero-cta", {
+        element(el) {
+          el.before(`<p class="fu-gift" style="margin:0 0 .65rem;font-weight:700;font-size:1.02rem;color:#ffffff;letter-spacing:.01em">${GIFT_LINE}</p>`, { html: true });
+        }
+      })
       .on("body", {
         element(el) {
           el.append(`<script>${flags}${WIRE_CHECKOUT}</script>`, { html: true });
@@ -194,6 +224,21 @@ export default {
       .transform(res);
   }
 };
+
+// Garrett's yes, 1 Dec 2026 ("Make all four"):
+// - Card buyers on PayPal's hosted page start on its card form, not its login.
+// - The reviews block leads with the first-20 photo offer; "No reviews yet" and
+//   "New Product, First Season" come off.
+// - The boat-dad gift line (his approved post wording) sits above the hero button.
+const GIFT_LINE = "Christmas gift for the boat dad.";
+export function pageFixes(html) {
+  return html
+    .split("webscr?cmd=_xclick'").join("webscr?cmd=_xclick&landing_page=billing'")
+    .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
+      (m, a) => `<p class="sec-tag">First 20 Customers</p>${a}<h2 class="sec-title">$20 Back for a Real Photo</h2>`)
+    .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
+    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "");
+}
 
 // Garrett banned "edge to edge" and "Made for American Boats" everywhere.
 // The page source is clean now; this stays as a backstop.
