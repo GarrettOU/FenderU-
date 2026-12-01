@@ -229,14 +229,12 @@ export default {
 };
 
 // Garrett's yes, 1 Dec 2026 ("Make all four"):
-// - Card buyers on PayPal's hosted page start on its card form, not its login.
 // - The reviews block leads with the first-20 photo offer; "No reviews yet" and
 //   "New Product, First Season" come off.
 // - The boat-dad gift line (his approved post wording) sits above the hero button.
 const GIFT_LINE = "Christmas gift for the boat dad.";
 export function pageFixes(html) {
   return html
-    .split("webscr?cmd=_xclick'").join("webscr?cmd=_xclick&landing_page=billing'")
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
       (m, a) => `<p class="sec-tag">First 20 Customers</p>${a}<h2 class="sec-title">$20 Back for a Real Photo</h2>`)
     .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
