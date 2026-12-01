@@ -238,7 +238,7 @@ const GIFT_LINE = "Christmas gift for the boat dad.";
 // Business account (1 Dec 2026, ~11:40 PM CT). Until it works again, Proceed to
 // Checkout sends buyers to his eBay listing ($119, free shipping, cards and
 // PayPal accepted by eBay). Set to "" to go back to the PayPal checkout.
-const EBAY_CHECKOUT = "https://www.ebay.com/itm/198490126824";
+const EBAY_CHECKOUT = "";
 export function pageFixes(html) {
   return html
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
