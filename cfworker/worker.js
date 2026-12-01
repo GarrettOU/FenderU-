@@ -211,7 +211,8 @@ export default {
     if (env.PAYPAL_MERCHANT_ID) html = html.split("business=garrettfrench1979%40gmail.com").join("business=" + encodeURIComponent(env.PAYPAL_MERCHANT_ID));
     const res = new Response(html, { status: raw.status, statusText: raw.statusText, headers });
 
-    const flags = (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
+    const flags = (EBAY_CHECKOUT ? `window.FU_EBAY_URL=${JSON.stringify(EBAY_CHECKOUT)};` : "") +
+      (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
       (env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET ? `window.FU_PAYPAL_CLIENT_ID=${JSON.stringify(env.PAYPAL_CLIENT_ID)};` : "");
     return new HTMLRewriter()
       .on(".hero-cta", {
@@ -233,6 +234,11 @@ export default {
 //   "New Product, First Season" come off.
 // - The boat-dad gift line (his approved post wording) sits above the hero button.
 const GIFT_LINE = "Christmas gift for the boat dad.";
+// PayPal has refused every buy link to Garrett's account since his switch to a
+// Business account (1 Dec 2026, ~11:40 PM CT). Until it works again, Proceed to
+// Checkout sends buyers to his eBay listing ($119, free shipping, cards and
+// PayPal accepted by eBay). Set to "" to go back to the PayPal checkout.
+const EBAY_CHECKOUT = "https://www.ebay.com/itm/198490126824";
 export function pageFixes(html) {
   return html
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,

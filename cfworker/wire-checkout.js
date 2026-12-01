@@ -258,6 +258,13 @@
     var b = e.target && e.target.closest ? e.target.closest('button, a') : null;
     if (!b) return;
     var t = (b.textContent || '').replace(/\s+/g, ' ').trim();
+    /* Checkout on eBay while PayPal refuses payments: count the buy click and go. */
+    if (window.FU_EBAY_URL && (/^Proceed to Checkout/i.test(t) || b.id === 'placeOrderBtn')) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      send('pay');
+      window.location.href = window.FU_EBAY_URL;
+      return;
+    }
     if (/^Add to Cart/i.test(t)) send('cart');
     else if (/^Proceed to Checkout/i.test(t)) send('start');
     else if (b.id === 'placeOrderBtn' || (b.closest('#coStep3') && /^(Continue to (Payment|PayPal)|Place Order)/i.test(t))) send('pay');
