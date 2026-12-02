@@ -182,7 +182,8 @@ BANNED = [r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every mari
           r"★", r"both sides", r"made for american boats", r"shipped by", r"\$99", r"\$118",
           r"#americanmade", r"\bcards\b", r"priority mail", r"ups ground", r"no surprise", r"salt life",
           r"packed by", r"\b175\b",
-          r"right down to", r"\belastic\b", r"like fabric covers"]
+          r"right down to", r"\belastic\b", r"like fabric covers",
+          r"extreme max", r"boattector", r"hull gard", r"five oceans", r"shoreline marine"]
 
 def banned_hits(text):
     return [b for b in BANNED if re.search(b, text, re.I)]

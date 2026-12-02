@@ -36,6 +36,13 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
   - TikTok: H1 is not on @fenderullc yet (4 videos, newest is G1 at 459 views, 18 likes, 3 comments). vidIQ still has no connected accounts.
   - Cyber Monday (30 Nov) the site shows $89 all day. Studio end cards say $119, so nothing from the Studio goes up on 30 Nov.
 
+- **2 Dec run.** No new approvals from Garrett since "post H1" (20 Nov).
+  - F1 was rebuilt under the same name. The 29 Nov fit list ("yes it fits all those") makes "Extreme Max BoatTector" a banned name, so F1's brand cards are now Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
+  - The dropped brand names are now on the banned list on both branches.
+  - TikTok is connected to vidIQ (HQ, 2 Dec), and HQ's daily TikTok task posts the R/P sequence. Studio videos join it only on Garrett's "post <id>".
+  - G1 is still the best TikTok (see the 25 Nov note).
+  - No new pack built: H2-H6, G2-G5 and the F set are still waiting on his word.
+
 ## Performance checks
 
 - 11 Nov run: nothing from the Studio has posted, so there is nothing of ours to measure.
