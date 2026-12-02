@@ -48,15 +48,16 @@ VIDEOS = [
          hook=('FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS.', "APPROVED", SRC_CAP + " (photo post)"),
          shots=[
              ("g03", 2.8, (0.58, 0.55, 1.00, 1.07, 0), "HOOK", None),
-             ("g04", 1.7, (0.45, 0.45, 1.00, 1.05, 0), "TAYLOR MADE", BRANDS_SUB),
-             ("g01", 1.7, (0.60, 0.55, 1.06, 1.00, 0), "BASS PRO SHOPS", BRANDS_SUB),
-             ("g02", 1.7, (0.45, 0.55, 1.00, 1.00, 0.10), "DOCK EDGE", BRANDS_SUB),
-             ("g03", 1.7, (0.55, 0.62, 1.25, 1.32, 0), "SEACHOICE", BRANDS_SUB),
-             ("g04", 1.7, (0.45, 0.55, 1.15, 1.08, 0), "EXTREME MAX BOATTECTOR", BRANDS_SUB),
+             ("g04", 1.5, (0.45, 0.45, 1.00, 1.05, 0), "BASS PRO SHOPS", BRANDS_SUB),
+             ("g01", 1.5, (0.60, 0.55, 1.06, 1.00, 0), "DOCK EDGE", BRANDS_SUB),
+             ("g02", 1.5, (0.45, 0.55, 1.00, 1.00, 0.10), "SEACHOICE", BRANDS_SUB),
+             ("g03", 1.5, (0.55, 0.62, 1.25, 1.32, 0), "TAYLOR MADE SUPER GARD", BRANDS_SUB),
+             ("g04", 1.5, (0.45, 0.55, 1.15, 1.08, 0), "VEVOR", BRANDS_SUB),
+             ("g01", 1.5, (0.58, 0.50, 1.12, 1.18, 0), "SKYSHALO", BRANDS_SUB),
              ("g01", 2.0, (0.62, 0.55, 1.00, 1.06, 0), "SOLD AS A 2-PACK.", None),
              ("END", 2.8, None, None, None),
          ],
-         lines=[('Taylor Made / Bass Pro Shops / Dock Edge / Seachoice / Extreme Max BoatTector; "standard 8.5 x 26 cylindrical fenders"', SRC_FACT),
+         lines=[('Bass Pro Shops / Dock Edge / Seachoice / Taylor Made Super Gard / VEVOR / SKYSHALO (site fit list, Garrett 29 Nov: "yes it fits all those")', SRC_FACT),
                 ("Sold as a 2-pack.", SRC_CAP)]),
     dict(id="F2-A", title="Slips on, approved hook", caption="photo",
          hook=("SHOW YOUR PATRIOTISM.", "APPROVED", SRC_HQ + ", 9 Oct; " + SRC_CAP)),
@@ -182,7 +183,8 @@ BANNED = [r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every mari
           r"★", r"both sides", r"made for american boats", r"shipped by", r"\$99", r"\$118",
           r"#americanmade", r"\bcards\b", r"priority mail", r"ups ground", r"no surprise", r"salt life",
           r"packed by", r"\b175\b",
-          r"right down to", r"\belastic\b", r"like fabric covers"]
+          r"right down to", r"\belastic\b", r"like fabric covers",
+          r"extreme max", r"boattector", r"hull gard", r"five oceans", r"shoreline marine"]
 
 def banned_hits(text):
     return [b for b in BANNED if re.search(b, text, re.I)]
