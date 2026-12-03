@@ -19,13 +19,17 @@ const OLD_LINES = [
   "<li>Waterproof &amp; salt-resistant — won&rsquo;t absorb water like fabric covers</li>",
   "<p>Neoprene fender covers, printed edge to edge.</p>",
   "<p>Shipped from Missouri.</p>",
+  "<li>Sold as a 2-pack</li>",
+  "<p>Flag print. Sold as a 2-pack.</p>",
+  "<li><span><strong>Sold as a 2-pack</strong></span></li>",
+  "\"description\":\"Marine-grade neoprene boat fender covers with a flag print. Fits standard 8.5in x 26in cylindrical fenders. Sold as a 2-pack.\",",
   "<h2>Make America Great Again — <span>Right Down to Your Fenders</span></h2>",
   "<p class=\"ft\">Make America Great Again — right down to your dock lines. Premium neoprene fender covers",
   "<li><span><strong>Fits 8.5\" × 26\" cylindrical fenders</strong> — Taylor Made, Bass Pro Shops, Dock Edge, Seachoice, Extreme Max and more<span class=\"ft-note\">",
   "<p style=\"margin:0.5rem 0 0.35rem;font-weight:700;color:var(--black)\">Close fit (8.5\" × 27\" — 1\" longer, still snug with the stretch):</p>\n        <ul style=\"margin:0 0 0.5rem;padding-left:1.1rem\">\n          <li>Taylor Made Hull Gard</li>\n          <li>Dock Edge</li>\n          <li>Seachoice Twin Eye Fender</li>\n          <li>Extreme Max BoatTector</li>\n          <li>Five Oceans</li>\n          <li>Bass Pro Shops Inflatable Boat Fender (8.5\"×27\" size option)</li>\n          <li>Shoreline Marine (sold at Academy Sports)</li>\n        </ul>"
 ].join("\n");
 const out = scrubCopy(OLD_LINES);
-const BANNED = [/elastic/i, /edge[\s-]to[\s-]edge/i, /like fabric covers/i, /missouri/i, /matched pair/i, /port and starboard/i, /sold as a pair/i, /down to (your|the) (fenders|dock lines)/i, /extreme max/i, /boattector/i, /five oceans/i, /shoreline marine/i, /hull gard/i];
+const BANNED = [/elastic/i, /edge[\s-]to[\s-]edge/i, /like fabric covers/i, /missouri/i, /matched pair/i, /port and starboard/i, /sold as a pair/i, /sold as a (2|two)[\s-]*pack/i,/down to (your|the) (fenders|dock lines)/i, /extreme max/i, /boattector/i, /five oceans/i, /shoreline marine/i, /hull gard/i];
 const leaks = BANNED.filter((r) => r.test(out)).map(String);
 const REQUIRED = ["Drawstring at both ends</strong>", "cinches snug over the fender", "Drawstrings at both ends cinch it snug, so here", "absorb water like other fabrics", "Kansas", "Dock Edge Dolphin Twin Eye", "VEVOR and SKYSHALO"];
 const missing = REQUIRED.filter((x) => !out.includes(x));

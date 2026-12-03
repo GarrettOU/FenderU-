@@ -25,7 +25,7 @@ Photo: `marketing/runway/sharp/02-red-express-cruiser.jpg`
 
 Make America Great Again.
 
-Marine-grade neoprene, American flag and MAGA print. Sold as a 2-pack. Fits standard 8.5" x 26" cylindrical fenders.
+Marine-grade neoprene, American flag and MAGA print. Fits standard 8.5" x 26" cylindrical fenders.
 
 $119 for the two-pack, free shipping.
 
@@ -39,7 +39,7 @@ Photo: `marketing/runway/sharp/03-yellow-bowrider.jpg`
 
 Show your patriotism.
 
-Marine-grade neoprene. UV protected, waterproof, salt-resistant. Slips on in seconds, no tools. Sold as a 2-pack.
+Marine-grade neoprene. UV protected, waterproof, salt-resistant. Slips on in seconds, no tools.
 
 $119 for the two-pack, free shipping.
 
@@ -55,7 +55,7 @@ Photo: `marketing/runway/sharp/05-teal-wakeboat-party.jpg`
 
 Bare fenders are a wasted opportunity.
 
-American flag and MAGA print. Fits standard 8.5" x 26" cylindrical fenders. Sold as a 2-pack.
+American flag and MAGA print. Fits standard 8.5" x 26" cylindrical fenders.
 
 $119 for the two-pack, free shipping.
 
@@ -65,6 +65,6 @@ FenderU.com
 
 ---
 
-Rules check: price is $119 with free shipping everywhere; "sold as a 2-pack"
-and "the two-pack", never "the pair"; no carrier, no shipping timing, no
+Rules check: price is $119 with free shipping everywhere; "the two-pack", never
+"the pair" and never "sold as a 2-pack" (banned 3 Dec 2026); no carrier, no shipping timing, no
 origin, no dates, no scarcity, no payment methods; site written as FenderU.com.

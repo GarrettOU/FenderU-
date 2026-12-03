@@ -1,5 +1,7 @@
 # FenderU on Amazon and Etsy — ready-to-paste listings
 
+**Superseded 3 Dec 2026 by `LISTING-KIT.md`. Paste from that file, not this one.** Banned lines were taken out of this copy the same day.
+
 Built 24 Oct 2026 from approved facts only. No "the pair", no shipping timing, no origin, no scarcity.
 Images are in `listings/images/` (built by `make_listing_images.py` from Garrett's own photos).
 
@@ -20,14 +22,14 @@ Images are in `listings/images/` (built by `make_listing_images.py` from Garrett
 FenderU Boat Fender Covers, 2-Pack, Marine-Grade Neoprene, American Flag and MAGA Print, Fits Standard 8.5 x 26 Inch Cylindrical Fenders
 
 **Bullet points**
-1. SOLD AS A 2-PACK: two marine-grade neoprene fender covers with an American flag and MAGA print.
-2. FITS STANDARD 8.5 x 26 INCH CYLINDRICAL FENDERS, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
-3. SLIPS ON IN SECONDS: elastic top, no tools.
+1. 2-PACK: two marine-grade neoprene fender covers with an American flag and MAGA print.
+2. FITS STANDARD 8.5 x 26 INCH CYLINDRICAL FENDERS, Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
+3. SLIPS ON IN SECONDS: drawstrings at both ends, no tools.
 4. WATERPROOF, SALT-RESISTANT AND UV PROTECTED.
 5. KEEPS DOCK GRIT OFF THE HULL. American-owned and operated.
 
 **Description**
-FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They're sold as a 2-pack and fit standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector. The elastic top slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
+FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
 
 **Search terms** (one line, under 250 bytes)
 fender covers boat bumper cover neoprene patriotic maga american flag pontoon wake boat dock accessories gift for boaters 8.5 x 26 cylindrical
@@ -55,11 +57,11 @@ fender covers boat bumper cover neoprene patriotic maga american flag pontoon wa
 MAGA Boat Fender Covers, 2-Pack, American Flag Neoprene Fender Covers, Fits 8.5 x 26 Inch Fenders, Gift for Boaters
 
 **Description**
-Marine-grade neoprene fender covers with an American flag and MAGA print. Sold as a 2-pack.
+Marine-grade neoprene fender covers with an American flag and MAGA print.
 
-Fits standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
+Fits standard 8.5 x 26 inch cylindrical fenders, Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 
-Elastic top, slips on in seconds, no tools.
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
 Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
 
@@ -80,4 +82,4 @@ boat fender covers · fender covers · maga · boat accessories · patriotic boa
 **Returns:** accepted, 30 days. Buyer pays return shipping on change of mind.
 
 **Photos, in this order** (Etsy allows up to 20)
-`01-main-white.jpg`, `03-on-the-boat.jpg`, `06-sold-as-2-pack.jpg`, `05-fit.jpg`, `04-detail.jpg`, `02-single-white.jpg`, `07-detail-photo.jpg`
+`03-on-the-boat.jpg`, `01-main-white.jpg`, `05-fit.jpg`, `04-detail.jpg`, `02-single-white.jpg`, `07-detail-photo.jpg`

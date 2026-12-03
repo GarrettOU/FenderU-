@@ -66,20 +66,20 @@ Captions (verbatim from `marketing/captions.md`):
 
 Reel caption:
 > Make America Great Again — right down to the fenders.
-> Marine-grade neoprene, flag print. Sold as a 2-pack.
+> Marine-grade neoprene, flag print.
 > $119 for the two-pack, shipping included.
 > fenderu.com
 > #maga #boatlife #lakelife #wakesurf #boating #americafirst #patriot
 
 Photo caption:
 > Show your patriotism.
-> Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders. Sold as a 2-pack.
+> Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders.
 > $119 for the two-pack, shipping included.
 > fenderu.com
 > #boataccessories #boatlife #marina #neoprene #boatgear #boating #americafirst #patriot
 
 Group-post caption:
-> MAGA fender covers — marine-grade neoprene, sold as a 2-pack.
+> MAGA fender covers — marine-grade neoprene.
 > Fits standard 8.5" x 26" cylindrical fenders. $119 for the two-pack, shipping included.
 > American-owned and operated.
 > Questions welcome.

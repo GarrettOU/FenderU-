@@ -1,7 +1,7 @@
 # FenderU captions (approved wording only)
 
 Use these exactly as written. Every line is copy Garrett has already approved;
-do not add or reword lines. Price is always $119 for the two-pack, free shipping. "The pair" is banned (Garrett, 21 Oct 2026).
+do not add or reword lines. Price is always $119 for the two-pack, free shipping. "The pair" is banned (Garrett, 21 Oct 2026). "Sold as a 2-pack" is banned (Garrett, 3 Dec 2026).
 Never say who packs an order, when it ships, or where it ships from. No dates,
 no scarcity, no ratings. The banned-phrase list lives in the posting routines
 and in `cfworker/worker.js` (`scrubCopy`).
@@ -10,7 +10,7 @@ and in `cfworker/worker.js` (`scrubCopy`).
 
 Make America Great Again.
 
-Marine-grade neoprene, flag print. Sold as a 2-pack.
+Marine-grade neoprene, flag print.
 
 $119 for the two-pack, shipping included.
 
@@ -22,7 +22,7 @@ fenderu.com
 
 Show your patriotism.
 
-Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders. Sold as a 2-pack.
+Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders.
 
 $119 for the two-pack, shipping included.
 
@@ -32,7 +32,7 @@ fenderu.com
 
 ## Group post (for patriotic lake and boat parade groups)
 
-MAGA fender covers — marine-grade neoprene, sold as a 2-pack.
+MAGA fender covers — marine-grade neoprene.
 
 Fits standard 8.5" x 26" cylindrical fenders. $119 for the two-pack, shipping included.
 

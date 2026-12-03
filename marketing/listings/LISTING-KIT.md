@@ -5,30 +5,30 @@ Images: `marketing/listings/images/`. The copy-and-paste page for Garrett is the
 
 ## Where each one stood on 19 Nov 2026
 
-- **eBay: Live, but wrong.** Your July listing is still up at $99 plus $5.58 USPS, with no returns. It is item 198490126824. Next: Open it in eBay, choose Revise, and change the fields below. Ten minutes.
+- **eBay: Fixed.** You revised item 198490126824: it now shows $119, free shipping and 30-day returns. Next: Two leftovers when you are next in there: turn Best Offer off, and returns are set so you pay return shipping. If the description still carries the line you banned on 3 December, paste this one over it.
 - **Etsy: One listing from open.** A shop was started in August under info@fenderu.com and never opened. Etsy opens it when the first listing is saved. Next: Sign in at Etsy with info@fenderu.com, go to Shop Manager, add this listing, then add a bank account when it asks.
 - **TikTok Shop: Account exists.** A seller account named FenderU has existed since July and is tied to @fenderullc. I cannot see inside it, so I do not know whether setup was finished or a product was ever added. Next: Sign in to TikTok Shop Seller Center. If it asks you to finish setup, finish it. Then Products, Add product, and paste these.
 - **Amazon: No account.** I found no Amazon seller account in your email. Opening one takes an ID check that runs several days, and a new brand needs a product code exemption. Next: Leave this for last. If you want it, start at sell.amazon.com with the Individual plan, then ask for a GTIN exemption for the FenderU brand.
 
 ## eBay
 
-- **Title:** FenderU MAGA Boat Fender Covers 2-Pack American Flag Patriotic Marine Bumper (Yours from July. Keep it.)
-- **Price:** 119.00 (Now shows 99.00.)
-- **Best Offer:** Off (It is on now, which invites offers under $119.)
-- **Shipping:** Free. Service: Standard Shipping (Now shows $5.58 USPS Ground Advantage.)
-- **Returns:** Accepted, 30 days, buyer pays return shipping (Now shows no returns. This matches the returns page on the site.)
-- **Country of origin:** Clear it, or set where the covers are made (Now says United States. The covers are American-owned, not American-made, so this field is false as it stands.)
+- **Title:** Trump Boat Fender Covers MAGA 2-Pack American Flag Neoprene Patriotic (Your current title. Keep it.)
+- **Price:** 119.00 (Done.)
+- **Best Offer:** Off (Still on, which invites offers under $119.)
+- **Shipping:** Free (Done.)
+- **Returns:** Accepted, 30 days, buyer pays return shipping (Set to 30 days, but with you paying return shipping. The site says the buyer pays on a change of mind.)
+- **Country of origin:** Left blank (Done.)
 - **Quantity:** 175
 - **SKU:** FENDERU-MAGA-2PK
 - **Brand:** FenderU
 - **Material:** Neoprene
 **Description**
 
-Marine-grade neoprene fender covers with an American flag and MAGA print. Sold as a 2-pack.
+Marine-grade neoprene fender covers with an American flag and MAGA print.
 
-Fits standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
+Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 
-Elastic top, slips on in seconds, no tools.
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
 Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
 
@@ -49,11 +49,11 @@ American-owned and operated.
 - **Category:** boat fender (Type this in the category box and pick the closest boating match.)
 **Description**
 
-Marine-grade neoprene fender covers with an American flag and MAGA print. Sold as a 2-pack.
+Marine-grade neoprene fender covers with an American flag and MAGA print.
 
-Fits standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
+Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 
-Elastic top, slips on in seconds, no tools.
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
 Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
 
@@ -70,7 +70,7 @@ American-owned and operated.
 - **SKU:** FENDERU-MAGA-2PK
 - **Shipping:** Free shipping, UPS (Etsy also asks for a processing time. You pick it. It never goes in the listing words.)
 - **Returns:** Accepted, 30 days, buyer pays return shipping
-- **Photos, in order:** 03-on-the-boat, 01-main-white, 06-sold-as-2-pack, 05-fit, 04-detail, 02-single-white, 07-detail-photo
+- **Photos, in order:** 03-on-the-boat, 01-main-white, 05-fit, 04-detail, 02-single-white, 07-detail-photo
 
 ## TikTok Shop
 
@@ -79,11 +79,11 @@ American-owned and operated.
 - **Brand:** FenderU (If it demands trademark papers, choose No brand.)
 **Description**
 
-Marine-grade neoprene fender covers with an American flag and MAGA print. Sold as a 2-pack.
+Marine-grade neoprene fender covers with an American flag and MAGA print.
 
-Fits standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
+Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 
-Elastic top, slips on in seconds, no tools.
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
 Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
 
@@ -105,12 +105,12 @@ American-owned and operated.
 - **Title:** FenderU Boat Fender Covers, 2-Pack, Marine-Grade Neoprene, American Flag and MAGA Print, Fits Standard 8.5 x 26 Inch Cylindrical Fenders
 - **Brand:** FenderU
 - **Product type:** boat fender (Search this and pick the fender or fender accessory type under Boating.)
-- **Bullet 1:** SOLD AS A 2-PACK: two marine-grade neoprene fender covers with an American flag and MAGA print.
-- **Bullet 2:** FITS STANDARD 8.5 x 26 INCH CYLINDRICAL FENDERS, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector.
-- **Bullet 3:** SLIPS ON IN SECONDS: elastic top, no tools.
+- **Bullet 1:** 2-PACK: two marine-grade neoprene fender covers with an American flag and MAGA print.
+- **Bullet 2:** FITS 8.5 INCH ROUND FENDERS, 26 TO 27 INCHES LONG: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
+- **Bullet 3:** SLIPS ON IN SECONDS: drawstrings at both ends, no tools.
 - **Bullet 4:** WATERPROOF, SALT-RESISTANT AND UV PROTECTED.
 - **Bullet 5:** KEEPS DOCK GRIT OFF THE HULL. American-owned and operated.
-- **Description:** FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They're sold as a 2-pack and fit standard 8.5 x 26 inch cylindrical fenders, including Taylor Made, Dock Edge, Seachoice and Extreme Max BoatTector. The elastic top slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
+- **Description:** FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
 - **Search terms:** fender covers boat bumper cover neoprene patriotic maga american flag pontoon wake boat dock accessories gift for boaters 8.5 x 26 cylindrical
 - **Price:** 119.00 (Amazon does not allow price or shipping words in the title, bullets or photos.)
 - **Shipping template:** Free shipping

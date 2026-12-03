@@ -273,6 +273,10 @@ export function scrubCopy(html) {
     // Garrett banned "Right Down to Your Fenders" and its family (20 Nov 2026).
     .replace(/(\s*(—|&mdash;|&#8212;)\s*)?<span>\s*Right Down to Your Fenders\s*<\/span>/gi, "")
     .replace(/\s*(—|&mdash;|&#8212;)\s*right down to (your|the) (fenders|dock lines)/gi, "")
+    // Garrett banned "sold as a 2-pack" (3 Dec 2026: "don't say sold as a two pack").
+    // Whole list items first, then the sentence wherever else it sits.
+    .replace(/\s*<li>\s*(?:<span>\s*<strong>\s*)?Sold as a (?:2|two)[\s-]*pack\.?\s*(?:<\/strong>\s*<\/span>\s*)?<\/li>/gi, "")
+    .replace(/\s*Sold as a (?:2|two)[\s-]*pack\.?/gi, "")
     // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
     // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
     // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.
