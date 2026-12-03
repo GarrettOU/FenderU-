@@ -31,7 +31,7 @@ the approved set-4 price card as the end card. Built by `build.py` in this folde
 |---|---|---|---|---|
 | R1 | `reels/R1-fits-your-fenders.mp4` | Fits standard 8.5" x 26" cylindrical fenders. / Bass Pro Shops. Dock Edge. Seachoice. Taylor Made Super Gard. VEVOR. SKYSHALO. (the fenders it fits) / Drawstrings at both ends. Slips on in seconds, no tools. / Marine-grade neoprene. American flag and MAGA print. / Keeps dock grit off the hull. / price card | g04 detail, 02 detail, g01, 03 detail, 03 4:5 | 17.9 s |
 | R2 | `reels/R2-show-your-patriotism.mp4` | Show your patriotism. / Marine-grade neoprene. / UV protected. Waterproof. Salt-resistant. / Keeps dock grit off the hull. / American flag and MAGA print. / price card | 05 4:5, 02 detail, g05 Tigé, g06 teal, g01 | 17.4 s |
-| R3 | `reels/R3-right-down-to-the-fenders.mp4` | Make America Great Again, right down to the fenders. / Marine-grade neoprene, flag print. / American flag and MAGA print. / UV protected. Waterproof. Salt-resistant. / price card | 03 4:5, g03 wake surf, 02 4:5, g04 | 14.8 s |
+| R3 | `reels/R3-make-america-great-again.mp4` | Make America Great Again. / Marine-grade neoprene, flag print. / American flag and MAGA print. / UV protected. Waterproof. Salt-resistant. / price card | 03 4:5, g03 wake surf, 02 4:5, g04 | 14.8 s |
 | R4 | `reels/R4-keeps-dock-grit-off.mp4` | Keeps dock grit off the hull. / Marine-grade neoprene, American flag and MAGA print. / UV protected, waterproof, salt-resistant. / Fits standard 8.5" x 26" cylindrical fenders. / price card | g02 dock, 05 detail, g06, g07 story | 15.4 s |
 | R5 | `reels/R5-they-havent-seen-these-yet.mp4` | They haven't seen these yet. / American flag and MAGA print. Marine-grade neoprene. / Fits standard 8.5" x 26" cylindrical fenders. / Drawstrings at both ends. Slips on in seconds, no tools. / American-owned and operated. / price card | g01, 02 4:5, g04, 05 4:5, g02 | 17.8 s |
 
@@ -42,8 +42,8 @@ with that opener over an actual bare fender, once Garrett sends a bare-fender ph
 Frame grids for each are in `previews/`.
 
 Where each line comes from: "Show your patriotism." and "Make America Great Again"
-(approved 9 Oct); "Make America Great Again — right down to the fenders." (reel
-caption, `marketing/captions.md`); "They haven't seen these yet." (Garrett, 16 Oct,
+(approved 9 Oct; the "right down to the fenders" tail was banned 20 Nov, "Stop saying
+right down to your fenders.", and came off R3 and the reel caption on 3 Dec); "They haven't seen these yet." (Garrett, 16 Oct,
 and the P1 hook he posted himself on 13 Nov); the fit list, drawstrings, neoprene,
 waterproof/salt/UV, dock grit, price and American-owned lines are the live site's
 product copy (`cfworker/worker.js` scrubCopy and `marketing/listings/LISTING-KIT.md`).
@@ -58,7 +58,7 @@ brands (g04) / 5 the set-4 price card. Caption: the Photo caption below.
 ## Captions (approved bank, as scrubbed 3 Dec)
 
 Reel caption (R3, R5):
-> Make America Great Again — right down to the fenders.
+> Make America Great Again.
 > Marine-grade neoprene, flag print.
 > $119 for the two-pack, shipping included.
 > fenderu.com

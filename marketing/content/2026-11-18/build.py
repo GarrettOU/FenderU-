@@ -176,9 +176,9 @@ reels = {
     (P["g01"], "American flag and MAGA print.", None, 2.8),
     (P["price"], None, None, 4.0),
   ],
-  # 3. the reel line
-  "R3-right-down-to-the-fenders": [
-    (P["03-45"], "Make America Great Again, right down to the fenders.", None, 3.8, False, 68),
+  # 3. the approved line (the "right down to the fenders" tail came out: Garrett, 20 Nov, "Stop saying right down to your fenders.")
+  "R3-make-america-great-again": [
+    (P["03-45"], "Make America Great Again.", None, 3.8),
     (P["g03"], "Marine-grade neoprene, flag print.", None, 3.0),
     (P["02-45"], "American flag and MAGA print.", None, 3.0),
     (P["g04"], "UV protected. Waterproof. Salt-resistant.", None, 2.8),

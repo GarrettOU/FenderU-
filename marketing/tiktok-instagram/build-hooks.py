@@ -3,7 +3,9 @@
 with the approved hook burned in for the first 3.6 s (white Oswald on a dark
 band, upper third, clear of the TikTok UI). The base reels were regenerated on
 3 Dec 2026 without "sold as a 2-pack" (Garrett: "don't say sold as a two pack").
-Hooks are the ones Garrett approved on 6 Nov ("Approve the post."); P2 stays out
+Hooks are the ones Garrett approved on 6 Nov ("Approve the post."), except P3,
+whose "right down to the fenders" tail he banned on 20 Nov ("Stop saying right down
+to your fenders."), so it now carries the approved line alone; P2 stays out
 of every rotation until there is a bare-fender photo (Garrett, 3 Dec)."""
 import os, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -19,7 +21,7 @@ W, H = 1080 * S, 1920 * S
 DRAFTS = [
     ("P1-they-havent-seen-these-yet", "reels/set4/A-campaign-15s.mp4", "THEY HAVEN'T SEEN THESE YET."),
     ("P2-bare-fenders", "reels/set4/B-on-the-water-12s.mp4", "BARE FENDERS ARE A WASTED OPPORTUNITY."),
-    ("P3-maga-down-to-the-fenders", "reels/set3/r2-on-the-boat.mp4", "MAKE AMERICA GREAT AGAIN, RIGHT DOWN TO THE FENDERS."),
+    ("P3-make-america-great-again", "reels/set3/r2-on-the-boat.mp4", "MAKE AMERICA GREAT AGAIN."),
     ("P4-show-your-patriotism", "reels/set3/r3-print-reveal.mp4", "SHOW YOUR PATRIOTISM."),
     ("P5-plain-white-fenders", "reels/set4/C-studio-10s.mp4", "PLAIN WHITE FENDERS ON A MAGA BOAT?"),
     ("P6-boat-dads", "reels/set3/r1-studio-lineup.mp4", "BOAT DADS ARE HARD TO BUY FOR."),
