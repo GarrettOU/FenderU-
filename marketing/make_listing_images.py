@@ -49,7 +49,7 @@ def main():
     im.resize((S, S), Image.LANCZOS).save(os.path.join(OUT, "03-on-the-boat.jpg"), quality=93)
     square_from("04-detail.jpg", "graphics/set3/g4-detail-square.jpg")
     square_from("05-fit.jpg", "graphics/set3/g5-fit-story.jpg")
-    square_from("06-sold-as-2-pack.jpg", "graphics/set3/g3-dock-split-portrait.jpg")
+    square_from("06-maga-fender-covers.jpg", "graphics/set3/g3-dock-split-portrait.jpg")
     square_from("07-detail-photo.jpg", "src/media_southern_g04-detail-portrait.jpg", bg=(255, 255, 255))
     print(sorted(os.listdir(OUT)))
 
