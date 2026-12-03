@@ -2,6 +2,8 @@
 
 > **Internal document. Never paste from it.** Copy only from the caption blocks.
 
+> **3 Dec 2026 rebuild (Garrett: "clean up the letters. don't say sold as a two pack ... you need to show a bare fender.")** Every on-screen line now breaks evenly (no one-word lines) and the small dash marks are gone from the text bands and end card. "Sold as a 2-pack" is out of every video and caption and is on the banned list. Videos that say bare or plain white fenders now open on real footage of a bare white fender (Kadir Oguzhan, Pexels 35479730: https://www.pexels.com/video/serene-waterscape-with-docked-fishing-boat-35479730/), cropped so no other boat's name or flag shows. The end card still reads "$119 FOR THE TWO-PACK, FREE SHIPPING." (the price line) until Garrett says otherwise.
+
 Garrett, 19 Nov: "get tik tok going more often with new posts. create new reels for me to approve. use new boats, new videos, same MAGA fender covers that are sold at FenderU.com."
 
 **Nothing here has been posted.** Each video goes up only after "post H1" (and so on). Built by `build_h.py` (b-roll fetched to the scratchpad, not committed).
@@ -20,11 +22,11 @@ Garrett, 19 Nov: "get tik tok going more often with new posts. create new reels 
 | Video | New boat (real footage, credit) | Line over the boat | Line over his photo | Caption |
 |---|---|---|---|---|
 | H1 | Pontoon at a lake dock (Richard L, Pexels 32236223) | SHOW YOUR PATRIOTISM. | FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | Reel |
-| H2 | Red runabout on a lake (iPhone Snaps, Pexels 33409724) | MAKE AMERICA GREAT AGAIN | SOLD AS A 2-PACK. | Reel |
-| H3 | Cruiser in a marina slip (Teju, Pexels 37216200) | BARE FENDERS ARE A WASTED OPPORTUNITY. | SLIPS ON IN SECONDS, NO TOOLS. | Photo |
+| H2 | Red runabout on a lake (iPhone Snaps, Pexels 33409724) | MAKE AMERICA GREAT AGAIN | SHOW YOUR PATRIOTISM. | Reel |
+| H3 | Bare white fender on a hull (Kadir Oguzhan, Pexels 35479730) | BARE FENDERS ARE A WASTED OPPORTUNITY. | SLIPS ON IN SECONDS, NO TOOLS. | Photo |
 | H4 | Lake dock at sunset (Melody Manzano, Pexels 17833560) | MAKE AMERICA GREAT AGAIN. (rebuilt 25 Nov; the old line is banned) | MARINE-GRADE NEOPRENE, FLAG PRINT. | Reel |
 | H5 | Boat across a lake, drone (Jaxon Matthew Willis, Pexels 12533599) | AMERICAN-OWNED AND OPERATED. | UV PROTECTED, WATERPROOF, SALT-RESISTANT. | Group |
-| H6 | Yachts at a marina (Mihaela Claudia Puscas, Pexels 39796220) | MAGA FENDER COVERS / MARINE-GRADE NEOPRENE, SOLD AS A 2-PACK. | FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | Group |
+| H6 | Cruiser in a marina slip (Teju, Pexels 37216200; the yacht clip showed other covers, so it was dropped 3 Dec) | MAGA FENDER COVERS / MARINE-GRADE NEOPRENE, FLAG PRINT. | FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | Group |
 
 ## TikTok caption (all six; from the reel caption, hashtags trimmed)
 

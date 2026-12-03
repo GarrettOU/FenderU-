@@ -43,6 +43,15 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
   - G1 is still the best TikTok (see the 25 Nov note).
   - No new pack built: H2-H6, G2-G5 and the F set are still waiting on his word.
 
+- **3 Dec 2026: Garrett on the approval sheet:** "clean up the letters. don't say sold as a two pack. you have a picture of a boat and say bare fenders, but you don't show a bare fender, you need to show a bare fender."
+  - Letters: on-screen lines now break evenly, with no one-word lines and a comma-break preferred. The small red/white/navy dash marks are gone from the text bands and the end card. Subtitles are larger.
+  - "Sold as a 2-pack" is gone from every video, caption and Pinterest title, and `sold as a 2-pack` is on the banned list. F5-B is shelved because its hook was that line.
+  - Bare fender: G2 ("BARE FENDERS ARE A WASTED OPPORTUNITY."), G4 ("PLAIN WHITE FENDERS ON A MAGA BOAT?") and H3 now show real footage of a bare white cylindrical fender (Kadir Oguzhan, Pexels 35479730, 4K, cropped so the boat's foreign name and flag don't show).
+  - H6 swapped its yacht clip for the marina clip because the yacht clip showed someone else's fender covers.
+  - All 18 rebuilt under the same names: F1, F2-A, F2-B, F3-A, F3-B, F4, F5-A, G1-G5, H1-H6. The F pack now builds on this branch as well (`2026-11-09/`, fit list as of 29 Nov). Clips come from `STUDIO_BROLL` (scratchpad, not committed).
+  - Still saying it outside the Studio: `marketing/captions.md` (HQ's caption bank) and anything the daily rotations post from it. G1 and H1 on Facebook also still have it in their captions. Changing those needs Garrett's word and is HQ's to do; Head has been told.
+  - End card unchanged: "$119 FOR THE TWO-PACK, FREE SHIPPING." Asked Garrett whether to keep it.
+
 ## Performance checks
 
 - 11 Nov run: nothing from the Studio has posted, so there is nothing of ours to measure.
@@ -60,7 +69,7 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 ## Queued, waiting on his word
 
 - F1, F2-A, F3-A, F4, F5-A: ready, approved hooks. Needs "post <id>".
-- F2-B, F3-B, F5-B: DRAFT hooks. Needs "approve <id> hook" or "no".
+- F2-B, F3-B: DRAFT hooks. Needs "approve <id> hook" or "no". F5-B shelved 3 Dec.
 - F3-A/B use Runway photos: AI label on when posted.
 - **G1: approved to post 13 Nov ("post G1"), waiting on the Make connector.** TikTok and Instagram stay on his phone.
 - G2-G5 (11 Nov): ready, approved hooks. Needs "post G<n>" or "no G<n>". G3 uses Runway photos: AI label on.

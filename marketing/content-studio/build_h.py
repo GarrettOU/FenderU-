@@ -33,11 +33,11 @@ VIDEOS = [
     dict(id="H2", title="Runabout on the lake", caption="reel", shots=[
         ("g01", 2.8, (0.60, 0.52, 1.00, 1.07, 0), "HOOK", None),
         ("CLIP", 3.2, ("33409724", 2.6), "MAKE AMERICA GREAT AGAIN", None),
-        ("g04", 2.2, (0.45, 0.35, 1.05, 1.00, 0), "SOLD AS A 2-PACK.", None),
+        ("g04", 2.2, (0.45, 0.35, 1.05, 1.00, 0), "SHOW YOUR PATRIOTISM.", None),
         ("END", 2.8, None, None, None)]),
-    dict(id="H3", title="Cruiser in a marina slip", caption="photo", shots=[
+    dict(id="H3", title="Bare fender on a hull", caption="photo", shots=[
         ("g02", 2.8, (0.45, 0.55, 1.00, 1.06, 0), "HOOK", None),
-        ("CLIP", 3.2, ("37216200", 1.0), "BARE FENDERS ARE A WASTED OPPORTUNITY.", None),
+        ("CLIP", 3.2, ("35479730", 0.5, (0.74, 1.0, 2.35)), "BARE FENDERS ARE A WASTED OPPORTUNITY.", None),
         ("g04", 2.2, (0.45, 0.40, 1.00, 1.06, 0), "SLIPS ON IN SECONDS, NO TOOLS.", None),
         ("END", 2.8, None, None, None)]),
     dict(id="H4", title="Lake dock at sunset", caption="reel", shots=[
@@ -50,9 +50,9 @@ VIDEOS = [
         ("CLIP", 3.2, ("12533599", 12.0), "AMERICAN-OWNED AND OPERATED.", None),
         ("g02", 2.2, (0.42, 0.55, 1.00, 1.00, 0.10), "UV PROTECTED, WATERPROOF, SALT-RESISTANT.", None),
         ("END", 2.8, None, None, None)]),
-    dict(id="H6", title="Yachts at the marina", caption="group", shots=[
+    dict(id="H6", title="Cruiser in a marina slip", caption="group", shots=[
         ("g04", 2.8, (0.45, 0.45, 1.00, 1.07, 0), "HOOK", None),
-        ("CLIP", 3.2, ("39796220", 2.0), "MAGA FENDER COVERS", "MARINE-GRADE NEOPRENE, SOLD AS A 2-PACK."),
+        ("CLIP", 3.2, ("37216200", 1.0), "MAGA FENDER COVERS", "MARINE-GRADE NEOPRENE, FLAG PRINT."),
         ("g03", 2.2, (0.58, 0.55, 1.00, 1.06, 0), FIT, None),
         ("END", 2.8, None, None, None)]),
 ]
@@ -65,20 +65,8 @@ CREDITS = {
     "37216200": ("Teju", "https://www.pexels.com/video/serene-marina-with-boat-docked-on-a-foggy-day-37216200/"),
     "17833560": ("Melody Manzano", "https://www.pexels.com/video/a-dock-with-two-boats-on-it-at-sunset-17833560/"),
     "12533599": ("Jaxon Matthew Willis", "https://www.pexels.com/video/drone-footage-of-a-motorboat-in-a-lake-12533599/"),
-    "39796220": ("Mihaela Claudia Puscas", "https://www.pexels.com/video/serene-marina-yacht-reflections-during-summer-39796220/"),
+    "35479730": ("Kadir Oguzhan", "https://www.pexels.com/video/serene-waterscape-with-docked-fishing-boat-35479730/"),
 }
-
-
-def clip_frames(broll, pid, start, nframes):
-    cmd = ["ffmpeg", "-v", "error", "-ss", str(start), "-i", os.path.join(broll, f"c_{pid}.mp4"),
-           "-vf", f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}",
-           "-frames:v", str(nframes), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
-    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
-    n = len(raw) // (W * H * 3)
-    frames = [b.Image.frombytes("RGB", (W, H), raw[i * W * H * 3:(i + 1) * W * H * 3]) for i in range(n)]
-    while len(frames) < nframes:          # hold last frame if the clip runs short
-        frames.append(frames[-1])
-    return frames
 
 
 def build(v, broll):
@@ -97,7 +85,8 @@ def build(v, broll):
         nf = round(shot[1] * FPS)
         if shot[0] == "CLIP":
             layer = b.text_band((W, H), shot[3], shot[4], y_top=330, size=72) if shot[3] else None
-            frames = clip_frames(broll, shot[2][0], shot[2][1], nf)
+            b.BROLL = broll
+            frames = b.clip_frames(shot[2][0], shot[2][1], nf, (W, H), shot[2][2] if len(shot[2]) > 2 else None)
         else:
             layer = b.shot_layer(v, shot)
             frames = [b.frame(shot, i / max(nf - 1, 1)) for i in range(nf)]
