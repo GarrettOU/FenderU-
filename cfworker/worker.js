@@ -48,13 +48,14 @@ const REELS = {
   // 18 Nov 2026 pack (Garrett: "post the pack") and the 6 Nov approved P1-P6, all rebuilt
   // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 now opens
   // "Keeps dock grit off the hull."; P2 is mapped but out of every rotation until there
-  // is a bare-fender photo (Garrett, 3 Dec: "you need to show a bare fender").
+  // is a bare-fender photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3
+  // lost their "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
   "/media/fb/R1-fits-your-fenders.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R1-fits-your-fenders.mp4",
   "/media/fb/R2-show-your-patriotism.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R2-show-your-patriotism.mp4",
-  "/media/fb/R3-right-down-to-the-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R3-right-down-to-the-fenders.mp4",
+  "/media/fb/R3-make-america-great-again.mp4":
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/content/2026-11-18/reels/R3-make-america-great-again.mp4",
   "/media/fb/R4-keeps-dock-grit-off.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R4-keeps-dock-grit-off.mp4",
   "/media/fb/R5-they-havent-seen-these-yet.mp4":
@@ -63,8 +64,8 @@ const REELS = {
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P1-they-havent-seen-these-yet.mp4",
   "/media/fb/P2-bare-fenders.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P2-bare-fenders.mp4",
-  "/media/fb/P3-maga-down-to-the-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P3-maga-down-to-the-fenders.mp4",
+  "/media/fb/P3-make-america-great-again.mp4":
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/tiktok-instagram/drafts/P3-make-america-great-again.mp4",
   "/media/fb/P4-show-your-patriotism.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P4-show-your-patriotism.mp4",
   "/media/fb/P5-plain-white-fenders.mp4":
