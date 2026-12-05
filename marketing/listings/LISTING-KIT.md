@@ -6,6 +6,7 @@ Images: `marketing/listings/images/`. The copy-and-paste page for Garrett is the
 ## Where each one stood on 19 Nov 2026
 
 - **eBay: Fixed.** You revised item 198490126824: it now shows $119, free shipping and 30-day returns. Next: Two leftovers when you are next in there: turn Best Offer off, and returns are set so you pay return shipping. If the description still carries the line you banned on 3 December, paste this one over it.
+- **eBay, one cover: New test.** A second eBay listing for a single cover at $69 with free shipping. The two-pack listing stays exactly as it is. Next: In eBay, open your two-pack listing, choose Sell similar, and change only the fields below. About three minutes.
 - **Etsy: One listing from open.** A shop was started in August under info@fenderu.com and never opened. Etsy opens it when the first listing is saved. Next: Sign in at Etsy with info@fenderu.com, go to Shop Manager, add this listing, then add a bank account when it asks.
 - **TikTok Shop: Account exists.** A seller account named FenderU has existed since July and is tied to @fenderullc. I cannot see inside it, so I do not know whether setup was finished or a product was ever added. Next: Sign in to TikTok Shop Seller Center. If it asks you to finish setup, finish it. Then Products, Add product, and paste these.
 - **Amazon: No account.** I found no Amazon seller account in your email. Opening one takes an ID check that runs several days, and a new brand needs a product code exemption. Next: Leave this for last. If you want it, start at sell.amazon.com with the Individual plan, then ask for a GTIN exemption for the FenderU brand.
@@ -39,6 +40,33 @@ If it doesn't fit, I'll take the return.
 American-owned and operated.
 
 - **Photos, in order:** 03-on-the-boat, 01-main-white, 02-single-white, 07-detail-photo (eBay does not allow text, borders or web addresses on photos. The current main photo has all three.)
+
+## eBay, one cover
+
+- **Title:** Trump Boat Fender Cover MAGA American Flag Neoprene Patriotic, 1 Cover
+- **Price:** 69.00 (Two for $119 stays the better deal, so this does not undercut the two-pack.)
+- **Best Offer:** Off
+- **Quantity:** 10 (A test quantity.)
+- **SKU:** FENDERU-MAGA-1
+- **Shipping:** Free
+- **Returns:** Accepted, 30 days, buyer pays return shipping
+**Description**
+
+One marine-grade neoprene fender cover with an American flag and MAGA print. This listing is for one cover.
+
+Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
+
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
+
+Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+
+Free shipping. UPS with tracking.
+
+If it doesn't fit, I'll take the return.
+
+American-owned and operated.
+
+- **Photos, in order:** 02-single-white, 03-on-the-boat, 07-detail-photo (Lead with the single cover so nobody expects two.)
 
 ## Etsy
 
