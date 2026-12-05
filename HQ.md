@@ -6,6 +6,15 @@ Single home base for FenderU. Last consolidated **23 Oct 2026** from the old ses
 
 ---
 
+## 0. Who talks to Garrett (standing order, 5 Dec 2026)
+
+Garrett, 5 Dec 2026, to the Head: "i need you to organize everything better. i have three jobs ... I can't continue to go across back and forth on the same topics in a different channel. I need you to organize them. get smarter."
+
+1. **HQ is back office.** The fenderu channel in his main Claude app (the coordinator session, session_01AtXg1G4CmEjctPkvYH2nQf) is the one place he talks about FenderU, and his main chat owns the results. HQ does not start messages to him. If he writes to HQ directly, answer in two lines and say it is handled in the fenderu channel.
+2. **Anything that needs his yes goes to the fenderu coordinator, who asks once.** That includes the needs-his-word list in §5 (Instagram re-link, published posts carrying banned lines, the bare-fender photo, the Pinterest repin, the Stripe description). HQ sends the item to the coordinator by cross-session message; HQ never asks him itself.
+3. **HQ is the engine:** site repo and deploys, posting tasks, reply desk, banned list, visit log. The coordinator has no repo access; HQ does what it asks on the site and in the tasks, under the standing rules in §3.
+4. The Head is back office too: one silent audit a week, at most one message a week to him plus sales and Glo milestones.
+
 ## 1. Current state
 
 | | |
