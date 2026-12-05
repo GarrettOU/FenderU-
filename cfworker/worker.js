@@ -139,6 +139,16 @@ function sourceOf(request, url) {
   if (refHost.endsWith("fenderu.com")) refHost = "";
   return { src: tag || refHost || "direct", ref: refHost };
 }
+// Coarse, non-personal bucket of the client that opened the page.
+function agentBucket(ua) {
+  if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/i.test(ua)) return "fbapp";
+  if (/Instagram/i.test(ua)) return "igapp";
+  if (/TikTok|musical_ly|BytedanceWebview|Bytedance/i.test(ua)) return "tiktokapp";
+  if (/Pinterest/i.test(ua)) return "pinterest";
+  if (!ua || /HeadlessChrome|Playwright|Puppeteer|PhantomJS|Selenium|Go-http-client|Java\/|okhttp|axios|libwww|HttpClient|Scrapy|WebFetch|Claude|Anthropic/i.test(ua)) return "automation";
+  if (/Mozilla\//.test(ua) && /(Chrome|Safari|Firefox|Edg|OPR)\//.test(ua)) return "browser";
+  return "other";
+}
 // Our own checks: open the site once with ?nocount=1 and that browser is
 // left out of every count from then on (cookie fu_nocount).
 function isOwnCheck(request, url) {
@@ -151,7 +161,12 @@ async function logVisit(env, request, url, kind) {
   if (!env.DB) return;
   if (BOT_RE.test(request.headers.get("User-Agent") || "")) return;
   if (isOwnCheck(request, url)) return;
-  const { src, ref } = sourceOf(request, url);
+  let { src, ref } = sourceOf(request, url);
+  // 5 Dec 2026: an untagged, unreferred view keeps a coarse bucket of what
+  // opened the page (the Facebook, Instagram, TikTok or Pinterest app, a plain
+  // browser, or automation), so real people from the posts can be told apart
+  // from crawlers and this account's own agents. No IP, no raw user agent.
+  if (src === "direct") src = "direct-" + agentBucket(request.headers.get("User-Agent") || "");
   await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
     .bind(kind, clip(url.pathname, 120), src, ref || null).run();
 }
