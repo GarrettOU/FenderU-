@@ -77,6 +77,13 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 
 ## Standing notes
 
+- **5 Dec: back office (SI Claude Head, relaying Garrett: "I can't continue to go across back and forth on the same topics in a different channel. I need you to organize them.").**
+  - Garrett talks about FenderU in one place: the fenderu channel in his main Claude app (coordinator session_01AtXg1G4CmEjctPkvYH2nQf).
+  - The Studio does not start messages to him and does not wait on him here. When a pack is ready, send the coordinator the approval-sheet link and the one or two decisions needed; it asks him once.
+  - If he writes here directly, answer in two lines and say it's handled in the fenderu channel.
+  - Open ask already passed to the coordinator by Head: which rebuilt videos to post, and whether "$119 FOR THE TWO-PACK, FREE SHIPPING." stays on the end card. Don't re-ask.
+  - Weekly run: no Outfit videos (paused). Read HQ.md section 3 before each pack (20 Nov and 3 Dec bans). Rebase on the default branch before the next pack.
+
 - **18 Nov: no new pack built this run, on purpose.** The 18 Nov main-session pack (`marketing/content/2026-11-18/`, R1-R5 and a carousel, approved and in every rotation) already uses the same approved hooks. Waiting to post: F (8, of which 5 are postable), G2-G5, R1-R5 and P1-P6. Every approved hook line has now been built at least twice. A new pack would only repeat them with different crops, so the next one waits on new lines from Garrett, or on his "build H pack" (repeats with fresh photo sequences).
 
 - **Music (13 Nov):** @fenderullc is a TikTok Business account. None of the launch-plan songs show up in its sound library (Garrett: "none of that music on on my tik tok app. none."). From now on, pack notes say "any sound from your in-app library, or none". No band songs unless he switches the account to Personal.
