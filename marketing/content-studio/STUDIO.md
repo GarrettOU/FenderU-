@@ -77,6 +77,8 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 
 ## Standing notes
 
+- **6 Dec: org plan approved by Garrett ("yes").** SI Head (session_01AtXg1EFcYuJ7AodNhBfLt4) is the one boss and the only one who reports to him. The Content Studio is the boss of FenderU videos and reports to SI Head, not to the coordinator or to Garrett. Both Studio tasks (weekly pack trig_01GEfVhQ6JBsHBt814T6JnLc, daily Facebook video trig_01Wip6X7CBhwy1z8AstWXmJJ) send their notes to SI Head. Daily posting runs 7-20 Dec (QUEUE.md): TikTok through vidIQ, scheduled; Facebook by the daily task. HQ's TikTok daily is paused until 21 Dec.
+
 - **5 Dec: back office (SI Claude Head, relaying Garrett: "I can't continue to go across back and forth on the same topics in a different channel. I need you to organize them.").**
   - Garrett talks about FenderU in one place: the fenderu channel in his main Claude app (coordinator session_01AtXg1G4CmEjctPkvYH2nQf).
   - The Studio does not start messages to him and does not wait on him here. When a pack is ready, send the coordinator the approval-sheet link and the one or two decisions needed; it asks him once.
