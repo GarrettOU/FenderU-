@@ -12,7 +12,7 @@ slideshow:
   V1 price-tag pop     V2 rapid fit check     V3 detail showcase
   V4 deal opener       V5 gift + price tag
 Shared: 8.0 s, the cover in every frame, whip-pan cuts with motion blur, a
-punch-in on every cut, the price tag on the last beat. Covers come only from
+punch-in on every cut, the navy price tag on the last beat, never over the cover. Covers come only from
 p04, p05 and p06 (one Lanczos crop/scale, never redrawn). No music. TikTok safe
 zone respected. Approved lines only; build_studio's banned list runs on all.
 
@@ -40,7 +40,7 @@ P06_MACRO = (0.52, 0.52, 0.42, 1.3, 2.1)      # long push into the print
 BRANDS = ["BASS PRO SHOPS", "DOCK EDGE", "SEACHOICE", "TAYLOR MADE SUPER GARD", "VEVOR", "SKYSHALO"]
 FITLINE = 'FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS.'
 
-def price_tail(secs=1.6, key="p06", mv=P06_PAN):
+def price_tail(secs=1.6, key="p04", mv=P04):     # wide shot: the tag sits on the hull above the covers
     return (key, secs, mv, "TAG", None)
 
 # shot: (photo, seconds, window, text | "TAG" | ("BIG", word), sub)
@@ -67,7 +67,7 @@ REELS = [
          shots=[("p06", 2.6, P06_MACRO, "MARINE-GRADE NEOPRENE, FLAG PRINT.", None),
                 ("p04", 1.6, P04, "UV PROTECTED, WATERPROOF, SALT-RESISTANT.", None),
                 ("p05", 1.4, P05_ONE, None, None),
-                price_tail(2.4, "p06", P06)]),
+                price_tail(2.4)]),
     dict(id="V4", fmt="deal opener", hook="$20 BACK FOR A REAL PHOTO.",
          why="deal opening (MediaLabs); keeps the site offer up front",
          caption="photo",
@@ -80,10 +80,10 @@ REELS = [
          why="December gift intent, answered by a price tag inside 3 s",
          caption="reel",
          shots=[("p04", 1.6, P04, "BOAT DADS ARE HARD TO BUY FOR.", None),
-                ("p06", 1.6, P06, "TAG", None),
+                ("p05", 1.6, P05, "TAG", None),
                 ("p05", 1.6, P05_ONE, "MARINE-GRADE NEOPRENE, FLAG PRINT.", None),
                 ("p04", 1.2, P04_ONE, "IF IT DOESN'T FIT, HE'LL TAKE THE RETURN.", None),
-                price_tail(2.0, "p06", P06_PAN)]),
+                price_tail(2.0)]),
 ]
 
 def photo(key, mv, u):
@@ -94,11 +94,11 @@ def photo(key, mv, u):
                      box=b.window(im, fx0 + (fx1 - fx0) * e, fy, z0 + (z1 - z0) * e, W / H))
 
 def price_tag(k):
-    """Red price tag that pops in (scale 0.6 -> 1.08 -> 1.0 over 8 frames)."""
+    """Navy price tag that pops in (scale 0.6 -> 1.08 -> 1.0 over 8 frames)."""
     s = [0.6, 0.85, 1.0, 1.08, 1.05, 1.02, 1.0][min(k, 6)]
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     tag = Image.new("RGBA", (700, 430), (0, 0, 0, 0)); d = ImageDraw.Draw(tag)
-    d.rounded_rectangle([0, 0, 699, 429], radius=28, fill=RED + (240,))
+    d.rounded_rectangle([0, 0, 699, 429], radius=28, fill=b.NAVY + (240,))   # navy, as HQ photo set 5
     f1, f2, f3 = b.font(190), b.font(54), b.font(46, med=True)
     for txt, f, y in (("$119", f1, 22), ("FOR THE TWO-PACK", f2, 240), ("FREE SHIPPING · FENDERU.COM", f3, 320)):
         d.text(((700 - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=(255, 255, 255, 255))
