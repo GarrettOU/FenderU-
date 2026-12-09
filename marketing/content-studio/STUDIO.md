@@ -77,6 +77,11 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 
 ## Standing notes
 
+- **9 Dec, Garrett via the fenderu chat:**
+  - T pack scrapped.
+  - New reels must use new photos of his covers on modern boats; never old boats.
+  - The offer reads "$20 back for a photo we can use to advertise the covers"; never "$20 for real photos".
+
 - **9 Dec: hard rule, Garrett's likeness** (his words to SI Head, about 12:30 am CT): "never share an photos of me anywhere anytime without my expressed consent."
   - No photo, video or likeness of Garrett is ever uploaded, sent, generated, used in a video or caption image, committed, or posted anywhere unless he has typed his express consent for that specific use. This covers Canva, vidIQ, OpenArt, Higgsfield, Bloom, Adobe, Make, GitHub and every social account, and every helper the Studio starts. When in doubt, leave him out.
   - Audit, 9 Dec:

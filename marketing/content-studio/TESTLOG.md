@@ -47,3 +47,10 @@ Shared by all five: 8.0 s, the cover in every frame, whip-pan cuts, a push-in or
 | V3 | detail showcase (push into the print) | MARINE-GRADE NEOPRENE, FLAG PRINT. | product showcase, top views | | | | | | |
 | V4 | deal opener | $20 BACK (for a real photo, first 20 customers) | deal opening | | | | | | |
 | V5 | gift + price tag inside 3 s | BOAT DADS ARE HARD TO BUY FOR. | December gift intent | | | | | | |
+
+## 9 Dec, Garrett (through the fenderu chat)
+
+- T1-T5 are scrapped: "not good". They won't be posted.
+- V1-V5 are ok, but not the direction going forward.
+- Future reels use new photos of his covers on modern boats; never old boats again.
+- Photo offer wording: never "$20 for real photos". The offer is $20 back for a photo he can use to advertise the covers. V4 and U5 were rebuilt with "$20 BACK" and "SEND A PHOTO WE CAN USE TO ADVERTISE THE COVERS." The old wording is on the banned list.

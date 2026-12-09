@@ -187,7 +187,8 @@ BANNED = [r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every mari
           r"packed by", r"\b175\b",
           r"right down to", r"\belastic\b", r"like fabric covers",
           r"extreme max", r"boattector", r"hull gard", r"five oceans", r"shoreline marine",
-          r"sold as an? (2|two)[- ]?pack"]   # Garrett, 3 Dec
+          r"sold as an? (2|two)[- ]?pack",
+          r"for a real photo", r"\$20 for real photos"]   # Garrett, 9 Dec: offer is $20 back for a photo he can use to advertise   # Garrett, 3 Dec
 
 def banned_hits(text):
     return [b for b in BANNED if re.search(b, text, re.I)]

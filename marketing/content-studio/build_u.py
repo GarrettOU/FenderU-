@@ -66,9 +66,9 @@ REELS = [
          caption="reel",
          shots=short_reel("MAGA FENDER COVERS", "MARINE-GRADE NEOPRENE, FLAG PRINT.")),
     dict(id="U5", angle="length test: T1's offer hook at 6.4 s (T1 ran 9.6 s)", score="66 OK (address 35)",
-         hook_spoken="First 20 customers: $20 back for a real photo.",
+         hook_spoken="$20 back: send a photo we can use to advertise the covers.",
          caption="photo",
-         shots=short_reel("FIRST 20 CUSTOMERS: $20 BACK FOR A REAL PHOTO.", "SLIPS ON IN SECONDS, NO TOOLS.")),
+         shots=short_reel("$20 BACK: SEND A PHOTO WE CAN USE TO ADVERTISE THE COVERS.", "SLIPS ON IN SECONDS, NO TOOLS.")),
 ]
 
 def frame(key, mv, u):
