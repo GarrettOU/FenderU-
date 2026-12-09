@@ -77,6 +77,10 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 
 ## Standing notes
 
+- **9 Dec, Garrett via SI Head (about 8:10 am CT):** "you can use the runway photos. but i want you to create more like the runway photos so we have a lot of photos to choose from."
+  - Reels may use Runway clean/ 02, 03 and 05, with the AI label on. Not 01, 04 or 06 (retired 30 Oct), and not 07 (garbled lettering).
+  - SI Head is making the new Runway-style set and hands over files once Garrett picks. The Studio generates no boat scenes and spends no credits.
+
 - **9 Dec, Garrett via the fenderu chat:**
   - T pack scrapped.
   - New reels must use new photos of his covers on modern boats; never old boats.
