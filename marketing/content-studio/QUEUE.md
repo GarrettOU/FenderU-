@@ -8,7 +8,7 @@ Files: raw.githubusercontent.com/GarrettOU/FenderU-/5334647/marketing/content-st
 |---|---|---|---|---|---|---|
 | 1 | 7 Dec 00:47 | H2 | 2026-11-19/fenderu/H2/H2.mp4 | reel | b42a71b3-8eae-4d76-afa9-3f2934b30a81 | done 7 Dec ~00:55 UTC, exec 1ec9f79a7ada4dd78849d3f6470f5e7b |
 | 2 | 8 Dec 00:47 | G2 | 2026-11-11/fenderu/G2/G2.mp4 | photo | 1224214c-4d32-4089-9e4e-ff2112a5c7c0 | done 8 Dec 16:56 UTC (16 h late, worker restarts), exec d992f0a9e2f741b08a80109d851f5b13 |
-| 3 | 9 Dec 00:47 | H3 | 2026-11-19/fenderu/H3/H3.mp4 | photo | 7c6634c8-b160-4ec7-91ea-82da2221260a | todo |
+| 3 | 9 Dec 00:47 | H3 | 2026-11-19/fenderu/H3/H3.mp4 | photo | 7c6634c8-b160-4ec7-91ea-82da2221260a | done 9 Dec 01:52 UTC (1 h late, worker restart), exec f563e61cd97c4f46bcd61d9781eb4e21 |
 | 4 | 10 Dec 00:47 | F1 | 2026-11-09/fenderu/F1/F1.mp4 | photo | d46afc01-363d-4e96-9338-83ceb446a9a0 | todo |
 | 5 | 11 Dec 00:47 | G4 | 2026-11-11/fenderu/G4/G4.mp4 | group | 216aa6be-a124-46f8-8cc7-20e0073da0f4 | todo |
 | 6 | 12 Dec 00:47 | H4 | 2026-11-19/fenderu/H4/H4.mp4 | reel | a4c081aa-6229-44c2-b585-37cac83a8615 | todo |
