@@ -35,3 +35,15 @@ Files: `2026-12-09/tiktok-r2/U*/U*.mp4`. Builder: `build_u.py`. Scores were agai
 | U3 | AMERICAN-OWNED AND OPERATED. | 62 OK (with the price line) | made by Americans | 9.4 s | | | | | | |
 | U4 | MAGA FENDER COVERS | 63 OK (with the price line) | product + price, short | 6.4 s | | | | | | |
 | U5 | FIRST 20 CUSTOMERS: $20 BACK FOR A REAL PHOTO. | 66 OK | length only (same hook as T1 at 9.6 s) | 6.4 s | | | | | | |
+
+## Round 3: V pack, new formats (built 9 Dec from RESEARCH-2026-12-09.md)
+
+Shared by all five: 8.0 s, the cover in every frame, whip-pan cuts, a push-in or pan on every shot, and the price tag on the last beat. No music. The variable this round is the format.
+
+| Reel | Format | Hook (frame 1) | Research basis | Shown | Posted | Views | Watch-through | Likes | TikTok visits |
+|---|---|---|---|---|---|---|---|---|---|
+| V1 | price-tag pop | $119 FOR THE TWO-PACK, FREE SHIPPING. | price/deal opening, 1.47x sales per view | | | | | | |
+| V2 | rapid fit check (six brand names, 0.6 s each) | FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | bold claim, 1.24x | | | | | | |
+| V3 | detail showcase (push into the print) | MARINE-GRADE NEOPRENE, FLAG PRINT. | product showcase, top views | | | | | | |
+| V4 | deal opener | $20 BACK (for a real photo, first 20 customers) | deal opening | | | | | | |
+| V5 | gift + price tag inside 3 s | BOAT DADS ARE HARD TO BUY FOR. | December gift intent | | | | | | |
