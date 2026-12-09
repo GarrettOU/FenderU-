@@ -4,7 +4,7 @@ Garrett, 9 Dec 2026, 1:19 am CT: "i need you to create new reels and photos that
 
 **One file per post, 1080 x 1350 (4:5).** The same JPEG goes to all three places unchanged: Instagram feed (full 4:5), Facebook Page feed (full), TikTok photo post (shown with a thin letterbox top and bottom). Built by `marketing/make_set5.py` from the real photos p04, p05 and p06 only (crop, scale, light unsharp; nothing redrawn, no AI scene, no person, no bare fender). New layouts, none of the 24 in the daily rotation.
 
-**Rules checked:** $119 for the two-pack, free shipping, the only price. No "$20 back for a real photo", "$20 for real photos" or "first 20 customers" (Garrett, 9 Dec: "dont say $20 for real photos"), no "sold as a 2-pack", "right down to", "the pair", "elastic top", "edge to edge", "every dock", "show your colors", "made in USA", "protect what you love", "Questions welcome", no shipping timing or origin, no date or countdown. No photo of Garrett.
+**Rules checked:** $119 for the two-pack, free shipping, the only price. No "$20 back for a real photo" or "$20 for real photos" (Garrett, 9 Dec: "dont say $20 for real photos"), no "sold as a 2-pack", "right down to", "the pair", "elastic top", "edge to edge", "every dock", "show your colors", "made in USA", "protect what you love", "Questions welcome", no shipping timing or origin, no date or countdown. No photo of Garrett.
 
 **Needs his yes before anything posts:** the destination and the full caption of each item. Every line on the images and in the captions is copy he already approved or that is live on fenderu.com; the gift line is the site's own, and the photo-offer line is his, 9 Dec 2026: "WE PAY $20 FOR GREAT BOAT PHOTOS." (bold line only, no price on that one).
 
