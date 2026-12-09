@@ -17,3 +17,21 @@ Garrett, 9 Dec: "get new reels with new photos ... concentrate on tik tok. keep 
 | T5 | BOAT DADS ARE HARD TO BUY FOR. | 30 WEAK (specificity 15) | gift | | | | | | |
 
 Files: `2026-12-09/tiktok/T*/T*.mp4` (no music, silent AAC track), plus a 5-frame strip and the first frame for each. Builder: `build_t.py`. Scenes are free Pexels clips: 17717607 (Melody Manzano), 15459464 (Connor Scott McManus) and 36482340 (Andrea Mera Aguilar). The covers come only from p04, p05 and p06, cropped and scaled, never redrawn. Cost: $0.
+
+## Round 2 (built 9 Dec; held until SI Head asks for it)
+
+Changes for every reel, applied to all so they don't count as a test:
+- The cover is in every frame; there is no stock-only shot.
+- Every shot fills the frame; no blurred bars.
+- Every still has a push-in or pan, with a cut every 1.2 to 2.2 s.
+- The last shot puts the price and site over the cover.
+
+Files: `2026-12-09/tiktok-r2/U*/U*.mp4`. Builder: `build_u.py`. Scores were again worked out by hand against the skill's rules. I left out "Bare fenders are a wasted opportunity." because Garrett said that line needs a clean bare fender on screen, and there's no free shot of one.
+
+| Reel | Hook (frame 1) | Score | Variable tested | Length | Shown | Posted | Views | Watch-through | Likes | TikTok visits |
+|---|---|---|---|---|---|---|---|---|---|---|
+| U1 | SLIPS ON IN SECONDS, NO TOOLS. | 58 OK (spoken with the price line) | easy install | 9.4 s | | | | | | |
+| U2 | IF IT DOESN'T FIT, HE'LL TAKE THE RETURN. | 44 WEAK | risk-free | 9.4 s | | | | | | |
+| U3 | AMERICAN-OWNED AND OPERATED. | 62 OK (with the price line) | made by Americans | 9.4 s | | | | | | |
+| U4 | MAGA FENDER COVERS | 63 OK (with the price line) | product + price, short | 6.4 s | | | | | | |
+| U5 | FIRST 20 CUSTOMERS: $20 BACK FOR A REAL PHOTO. | 66 OK | length only (same hook as T1 at 9.6 s) | 6.4 s | | | | | | |
