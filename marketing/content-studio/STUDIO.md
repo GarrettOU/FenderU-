@@ -81,7 +81,7 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
   - No photo, video or likeness of Garrett is ever uploaded, sent, generated, used in a video or caption image, committed, or posted anywhere unless he has typed his express consent for that specific use. This covers Canva, vidIQ, OpenArt, Higgsfield, Bloom, Adobe, Make, GitHub and every social account, and every helper the Studio starts. When in doubt, leave him out.
   - Audit, 9 Dec:
     - Studio sources g01-g04 are boat and cover close-ups with no person in them. The Pexels clips show no recognisable people.
-    - The only people in Studio videos are the AI figures in Garrett's own Runway images 02, 03 and 05, used in G3, F3-A and F3-B. Whether any of them is modelled on his face is unknown. Those three videos are treated as held until he says otherwise.
+    - The only people in Studio videos are the AI figures in Garrett's own Runway images 02, 03 and 05, used in G3, F3-A and F3-B. Whether any of them is modelled on his face is unknown. Held 9 Dec until he answered. He replied at 1:04 am CT (via SI Head): "No likeness of me". The hold is lifted, and G3, F3-A and F3-B can go into packs again.
     - The Studio has never uploaded a still or video of him to any tool. Its only uploads were 14 rendered videos to vidIQ on 5 Dec, and G3 and F3-A were among them; both are unposted drafts there.
 
 - **9 Dec, from Garrett via SI Head (his words, 8 Dec):**
