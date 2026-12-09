@@ -89,7 +89,7 @@ def square(name, a, b):
         d.text((x, y), line, font=f, fill=WHITE)
         y += f.getbbox(line)[3] + 14
     y += 26
-    spaced(d, (x + 2, y), "SOLD AS A 2-PACK", font("400Regular", 28), MUTED, 5)
+    spaced(d, (x + 2, y), "MARINE-GRADE NEOPRENE", font("400Regular", 28), MUTED, 5)
     y += 80
     d.text((x, y), "$119", font=font("700Bold", 60), fill=WHITE)
     y += 92
@@ -107,7 +107,7 @@ def pin(name, a, b):
     d.rectangle([0, top, W, H], fill=(30, 32, 34))
     rule(d, 70, top + 50)
     d.text((70, top + 75), "MAGA FENDER COVERS", font=font("700Bold", 76), fill=WHITE)
-    spaced(d, (72, top + 185), "MARINE-GRADE NEOPRENE  ·  SOLD AS A 2-PACK", font("400Regular", 27), MUTED, 4)
+    spaced(d, (72, top + 185), "MARINE-GRADE NEOPRENE  ·  FLAG PRINT", font("400Regular", 27), MUTED, 4)
     spaced(d, (72, top + 240), "$119  ·  FREE SHIPPING", font("500Medium", 34), WHITE, 5)
     spaced(d, (72, H - 75), "FENDERU.COM", font("500Medium", 30), MUTED, 9)
     c.save(os.path.join(OUT, name), quality=93)

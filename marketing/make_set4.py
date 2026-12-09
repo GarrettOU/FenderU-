@@ -8,7 +8,8 @@ System
 - Studio pieces sit on a navy seamless sweep with a floor reflection and
   contact shadow, lit from above.
 - One line of copy per piece, bottom-left, lots of empty space. Price appears
-  only on the closing card. Copy is Garrett's approved wording only.
+  only on the closing card. Copy is Garrett's approved wording only; no "sold as a
+  2-pack" (banned 3 Dec 2026).
 
 Output: graphics/set4/*.jpg (1080x1350 feed, 1080x1920 story) and
 reels/set4/*.mp4 (1080x1920, 30fps, silent AAC).
@@ -158,7 +159,7 @@ FW, FH = 1080, 1350
 def s1_hero():
     c = sweep(FW, FH)
     stage(c, cover(5, 880), FW / 2, 1010)
-    frame_type(c, "MAKE AMERICA GREAT AGAIN", "MARINE-GRADE NEOPRENE  ·  SOLD AS A 2-PACK")
+    frame_type(c, "MAKE AMERICA GREAT AGAIN", "MARINE-GRADE NEOPRENE  ·  FLAG PRINT")
     return c
 
 
@@ -178,7 +179,7 @@ def s4_pair_light():
     c = sweep(FW, FH, light=True)
     stage(c, cover(3, 800), FW / 2 + 130, 1000, light=True)
     stage(c, cover(1, 860), FW / 2 - 110, 1020, light=True)
-    return frame_type(c, "SOLD AS A 2-PACK", "AMERICAN FLAG AND MAGA PRINT", light=True)
+    return frame_type(c, "AMERICAN FLAG AND MAGA PRINT", "MARINE-GRADE NEOPRENE", light=True)
 
 
 def s5_dock():
@@ -194,7 +195,7 @@ def s6_close():
     d = ImageDraw.Draw(c)
     wordmark(d, 72, 72)
     headline(d, 72, FH - 220, "$119  ·  FREE SHIPPING")
-    label(d, 74, FH - 134, "SOLD AS A 2-PACK")
+    label(d, 74, FH - 134, "FOR THE TWO-PACK")
     t = "FENDERU.COM"
     track(d, (FW - 72 - tw(d, t, font("500Medium", 26), 10), FH - 140), t, font("500Medium", 26), WHITE, 10)
     return c
@@ -234,7 +235,7 @@ def type_layer(line, sub=None, price=False):
     wordmark(d, 72, 110)
     if price:
         headline(d, 72, RH - 330, "$119  ·  FREE SHIPPING", size=66)
-        label(d, 74, RH - 236, "SOLD AS A 2-PACK")
+        label(d, 74, RH - 236, "FOR THE TWO-PACK")
         t = "FENDERU.COM"
         track(d, (74, RH - 170), t, font("500Medium", 34), WHITE, 12)
     else:
@@ -305,7 +306,7 @@ def reels():
         (studio_bg([(2, RW / 2 - 260, 900, 1260), (4, RW / 2 + 260, 900, 1260), (5, RW / 2, 1000, 1290)]), 4.4, type_layer(None, price=True)),
     ])
     scene_sequence("B-on-the-water-12s.mp4", [
-        (boat_bg("media_southern_g01-pair-portrait.jpg"), 3.2, type_layer("SOLD AS A 2-PACK", "AMERICAN FLAG AND MAGA PRINT")),
+        (boat_bg("media_southern_g01-pair-portrait.jpg"), 3.2, type_layer("AMERICAN FLAG AND MAGA PRINT", "MARINE-GRADE NEOPRENE")),
         (boat_bg("img_p06.webp", fy=0.4), 3.2, type_layer('FITS STANDARD 8.5" x 26" FENDERS', "SLIPS ON IN SECONDS  ·  NO TOOLS")),
         (boat_bg("media_southern_g03-wake-surf-portrait.jpg", zoom=1.15, fy=0.6), 1.8, None),
         (studio_bg([(3, RW / 2 + 150, 1000, 1270), (1, RW / 2 - 130, 1080, 1290)]), 4.0, type_layer(None, price=True)),

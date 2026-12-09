@@ -56,7 +56,7 @@ def endcard(name):
     d.text((72, top + 110), "$119", font=font("700Bold", 150), fill=WHITE)
     spaced(d, (76, top + 320), "FREE SHIPPING", font("500Medium", 52), WHITE, 10)
     spaced(d, (76, top + 400), "UPS WITH TRACKING", font("400Regular", 34), MUTED, 5)
-    spaced(d, (76, top + 450), "SOLD AS A 2-PACK", font("400Regular", 34), MUTED, 5)
+    spaced(d, (76, top + 450), "FOR THE TWO-PACK", font("400Regular", 34), MUTED, 5)
     t = "FENDERU.COM"
     f = font("600SemiBold", 56)
     spaced(d, (W - 72 - spaced_width(d, t, f, 10), H - 110), t, f, WHITE, 10)

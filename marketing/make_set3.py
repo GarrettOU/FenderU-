@@ -6,7 +6,8 @@ Reels    -> marketing/reels/set3/      (1080x1920, 30fps, silent AAC track so
 
 Sources are only Garrett's photos: the white-background shots (cut out in
 src/cutout/) and his own boat photos in src/. Every word on screen is copy he
-has already approved; no "the pair" (banned 21 Oct 2026).
+has already approved; no "the pair" (banned 21 Oct 2026) and no "sold as a 2-pack"
+(banned 3 Dec 2026).
 Usage: python3 marketing/make_set3.py [graphics|reels]
 """
 import os, subprocess, sys
@@ -81,7 +82,7 @@ def g2_light_hero():
         d.text((70, y), line, font=font("700Bold", 92), fill=INK)
         y += 116
     spaced(d, (74, y + 40), "MARINE-GRADE NEOPRENE", font("500Medium", 28), (90, 96, 108), 5)
-    spaced(d, (74, y + 86), "SOLD AS A 2-PACK", font("500Medium", 28), (90, 96, 108), 5)
+    spaced(d, (74, y + 86), "AMERICAN FLAG AND MAGA PRINT", font("500Medium", 28), (90, 96, 108), 5)
     d.rectangle([0, H - 120, W, H], fill=INK)
     price_line(d, 70, H - 82, 34)
     t = "FENDERU.COM"
@@ -96,7 +97,7 @@ def g3_dock_split():
     d = ImageDraw.Draw(c)
     top = 930
     rule(d, 72, top + 55)
-    d.text((72, top + 80), "SOLD AS A 2-PACK", font=font("700Bold", 92), fill=WHITE)
+    d.text((72, top + 80), "MAGA FENDER COVERS", font=font("700Bold", 84), fill=WHITE)
     spaced(d, (74, top + 215), "AMERICAN FLAG AND MAGA PRINT  ·  MARINE-GRADE NEOPRENE", font("400Regular", 25), MUTED, 3)
     price_line(d, 74, top + 290, 34)
     t = "FENDERU.COM"
@@ -184,7 +185,7 @@ def endcard_layer():
     rule(d, 72, top + 80)
     d.text((72, top + 110), "$119", font=font("700Bold", 170), fill=WHITE)
     spaced(d, (76, top + 340), "FREE SHIPPING", font("500Medium", 52), WHITE, 10)
-    spaced(d, (76, top + 420), "SOLD AS A 2-PACK", font("400Regular", 36), MUTED, 5)
+    spaced(d, (76, top + 420), "FOR THE TWO-PACK", font("400Regular", 36), MUTED, 5)
     t = "FENDERU.COM"
     f = font("700Bold", 56)
     spaced(d, (RW - 72 - width(d, t, f, 10), RH - 120), t, f, WHITE, 10)
@@ -242,7 +243,7 @@ def r2_dock():
     """Garrett's boat photos, slow push-in, one approved line per scene."""
     scenes = [
         ("media_southern_g03-wake-surf-portrait.jpg", ["MAKE AMERICA", "GREAT AGAIN"], "SHOW YOUR PATRIOTISM."),
-        ("media_southern_g01-pair-portrait.jpg", ["SOLD AS A", "2-PACK"], "MARINE-GRADE NEOPRENE"),
+        ("media_southern_g01-pair-portrait.jpg", ["AMERICAN FLAG", "AND MAGA PRINT"], "MARINE-GRADE NEOPRENE"),
         ("media_southern_g04-detail-portrait.jpg", ["UV PROTECTED", "WATERPROOF"], "SALT-RESISTANT"),
         ("media_southern_g02-dock-square.jpg", None, None),
     ]
@@ -272,7 +273,7 @@ def r3_reveal():
     single = cover(5, 1300)
     back, front = cover(3, 1180), cover(1, 1260)
     title = band_layer(["SHOW YOUR", "PATRIOTISM."], "MARINE-GRADE NEOPRENE")
-    pack = band_layer(["SOLD AS A", "2-PACK"], 'FITS STANDARD 8.5" x 26" FENDERS')
+    pack = band_layer(["AMERICAN FLAG", "AND MAGA PRINT"], 'FITS STANDARD 8.5" x 26" FENDERS')
     end = endcard_layer()
 
     def frame(t):

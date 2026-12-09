@@ -19,6 +19,21 @@ const WIRE_CHECKOUT = __WIRE_CHECKOUT__;
 
 const JSON_HEADERS = { "Content-Type": "application/json" };
 const PRICE_CENTS = 11900; // $119 per 2-pack, free shipping
+// Cyber Monday (Garrett, 25 Nov 2026: "$89 ... for cyber Monday only").
+// Mon 30 Nov 2026, midnight to midnight Central. Outside this window every
+// price is $119 again on its own; nothing needs switching back.
+const SALE_START = Date.parse("2026-11-30T06:00:00Z");
+const SALE_END = Date.parse("2026-12-01T06:00:00Z");
+const SALE_CENTS = 8900;
+export function saleOn(now = Date.now()) { return now >= SALE_START && now < SALE_END; }
+export function priceCents(now = Date.now()) { return saleOn(now) ? SALE_CENTS : PRICE_CENTS; }
+export function applySalePrice(html) {
+  return html
+    .replace(/"price":"119\.00"/g, '"price":"89.00"')
+    .replace(/var PRICE(\s*)=\s*119;/g, (m, sp) => `var PRICE${sp}= 89;`)
+    .replace(/\$119\.00/g, "$89.00")
+    .replace(/\$119\b/g, "$89");
+}
 const PRODUCT_NAME = "FenderU MAGA Fender Cover 2-Pack";
 const CARRIER = "UPS";
 const PAYPAL_RECEIVER = "garrettfrench1979@gmail.com";
@@ -30,29 +45,33 @@ const ORDER_ALERT_URL = "https://hook.us2.make.com/vnrslz7r1mgscxh8ff28dx32gkghy
 const REELS = {
   "/media/fb/reel-d-make-america-great-again.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/9c0a5e0/marketing/reels/maga-on-the-water.mp4",
-  // 18 Nov 2026 pack (Garrett: "post the pack") and the 6 Nov approved P1-P6.
+  // 18 Nov 2026 pack (Garrett: "post the pack") and the 6 Nov approved P1-P6, all rebuilt
+  // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 now opens
+  // "Keeps dock grit off the hull."; P2 is mapped but out of every rotation until there
+  // is a bare-fender photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3
+  // lost their "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
   "/media/fb/R1-fits-your-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/content/2026-11-18/reels/R1-fits-your-fenders.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R1-fits-your-fenders.mp4",
   "/media/fb/R2-show-your-patriotism.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/content/2026-11-18/reels/R2-show-your-patriotism.mp4",
-  "/media/fb/R3-right-down-to-the-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/content/2026-11-18/reels/R3-right-down-to-the-fenders.mp4",
-  "/media/fb/R4-bare-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/content/2026-11-18/reels/R4-bare-fenders.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R2-show-your-patriotism.mp4",
+  "/media/fb/R3-make-america-great-again.mp4":
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/content/2026-11-18/reels/R3-make-america-great-again.mp4",
+  "/media/fb/R4-keeps-dock-grit-off.mp4":
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R4-keeps-dock-grit-off.mp4",
   "/media/fb/R5-they-havent-seen-these-yet.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/content/2026-11-18/reels/R5-they-havent-seen-these-yet.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R5-they-havent-seen-these-yet.mp4",
   "/media/fb/P1-they-havent-seen-these-yet.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P1-they-havent-seen-these-yet.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P1-they-havent-seen-these-yet.mp4",
   "/media/fb/P2-bare-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P2-bare-fenders.mp4",
-  "/media/fb/P3-maga-down-to-the-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P3-maga-down-to-the-fenders.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P2-bare-fenders.mp4",
+  "/media/fb/P3-make-america-great-again.mp4":
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/tiktok-instagram/drafts/P3-make-america-great-again.mp4",
   "/media/fb/P4-show-your-patriotism.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P4-show-your-patriotism.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P4-show-your-patriotism.mp4",
   "/media/fb/P5-plain-white-fenders.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P5-plain-white-fenders.mp4",
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P5-plain-white-fenders.mp4",
   "/media/fb/P6-boat-dads.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/ea87d11bbd81c0b7df606be9ce912b44e82edbc5/marketing/tiktok-instagram/drafts/P6-boat-dads.mp4"
+    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/tiktok-instagram/drafts/P6-boat-dads.mp4"
 };
 
 // Garrett's on-the-boat photos (28 Oct 2026, marketing/runway). 9 Nov 2026: the
@@ -108,6 +127,66 @@ const PHOTOS = {
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const clip = (v, n = 300) => typeof v === "string" ? v.trim().slice(0, n) : "";
 
+
+// Free visit counter for the Dec 2026 test: one row per page view or checkout
+// start. Stores where the visitor came from (?from= tag or the referring site),
+// never an IP address or anything about the person.
+const BOT_RE = /bot|crawl|spider|slurp|preview|facebookexternalhit|bingpreview|headless|lighthouse|curl|wget|python|node-fetch/i;
+function sourceOf(request, url) {
+  const tag = clip(url.searchParams.get("from") || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "");
+  let refHost = "";
+  try { refHost = new URL(request.headers.get("Referer") || "").hostname.toLowerCase(); } catch (e) {}
+  if (refHost.endsWith("fenderu.com")) refHost = "";
+  return { src: tag || refHost || "direct", ref: refHost };
+}
+// Coarse, non-personal bucket of the client that opened the page.
+function agentBucket(ua) {
+  if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/i.test(ua)) return "fbapp";
+  if (/Instagram/i.test(ua)) return "igapp";
+  if (/TikTok|musical_ly|BytedanceWebview|Bytedance/i.test(ua)) return "tiktokapp";
+  if (/Pinterest/i.test(ua)) return "pinterest";
+  if (!ua || /HeadlessChrome|Playwright|Puppeteer|PhantomJS|Selenium|Go-http-client|Java\/|okhttp|axios|libwww|HttpClient|Scrapy|WebFetch|Claude|Anthropic/i.test(ua)) return "automation";
+  if (/Mozilla\//.test(ua) && /(Chrome|Safari|Firefox|Edg|OPR)\//.test(ua)) return "browser";
+  return "other";
+}
+// Our own checks: open the site once with ?nocount=1 and that browser is
+// left out of every count from then on (cookie fu_nocount).
+function isOwnCheck(request, url) {
+  // The deploy's own page checks (?check=) and server-side fetches don't count either.
+  return url.searchParams.get("nocount") === "1" || url.searchParams.has("check") ||
+    /^(node|undici)/i.test(request.headers.get("User-Agent") || "") ||
+    /(?:^|;\s*)fu_nocount=1/.test(request.headers.get("Cookie") || "");
+}
+async function logVisit(env, request, url, kind) {
+  if (!env.DB) return;
+  if (BOT_RE.test(request.headers.get("User-Agent") || "")) return;
+  if (isOwnCheck(request, url)) return;
+  let { src, ref } = sourceOf(request, url);
+  // 5 Dec 2026: an untagged, unreferred view keeps a coarse bucket of what
+  // opened the page (the Facebook, Instagram, TikTok or Pinterest app, a plain
+  // browser, or automation), so real people from the posts can be told apart
+  // from crawlers and this account's own agents. No IP, no raw user agent.
+  if (src === "direct") src = "direct-" + agentBucket(request.headers.get("User-Agent") || "");
+  await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
+    .bind(kind, clip(url.pathname, 120), src, ref || null).run();
+}
+// Buttons on the page report clicks here (Add to Cart, Proceed to Checkout,
+// Continue to Payment), so a buyer who leaves for PayPal is still counted.
+// The page sends the visit's own ?from= tag and referring site along.
+const TRACK_KINDS = { cart: "cart", start: "checkout-start", pay: "pay-click" };
+async function trackClick(request, env, url) {
+  const kind = TRACK_KINDS[url.searchParams.get("kind") || ""];
+  if (!kind || !env.DB) return new Response(null, { status: 204 });
+  if (BOT_RE.test(request.headers.get("User-Agent") || "")) return new Response(null, { status: 204 });
+  if (isOwnCheck(request, url)) return new Response(null, { status: 204 });
+  const tag = clip(url.searchParams.get("from") || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "");
+  let ref = clip(url.searchParams.get("ref") || "", 120).toLowerCase().replace(/[^a-z0-9.-]/g, "");
+  if (ref.endsWith("fenderu.com")) ref = "";
+  await env.DB.prepare("INSERT INTO visits (kind, path, src, ref) VALUES (?, ?, ?, ?)")
+    .bind(kind, "/", tag || ref || "direct", ref || null).run().catch(() => {});
+  return new Response(null, { status: 204 });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -117,6 +196,8 @@ export default {
     if (url.pathname === "/api/order") {
       return json({ error: "This endpoint is closed. Orders are only recorded from a verified payment." }, 410);
     }
+    if (post && url.pathname === "/api/track") return trackClick(request, env, url);
+    if (post && (url.pathname === "/api/checkout" || url.pathname === "/api/paypal/order")) ctx.waitUntil(logVisit(env, request, url, "checkout").catch(() => {}));
     if (post && url.pathname === "/api/checkout") return cardCheckout(request, env, url);
     if (post && url.pathname === "/api/stripe-webhook") return stripeWebhook(request, env, ctx);
     if (post && url.pathname === "/api/paypal-ipn") return paypalIpn(request, env, ctx);
@@ -135,17 +216,29 @@ export default {
     const raw = await env.ASSETS.fetch(request);
     const type = raw.headers.get("Content-Type") || "";
     if (!type.includes("text/html")) return raw;
+    if (request.method === "GET") ctx.waitUntil(logVisit(env, request, url, "view").catch(() => {}));
     const headers = new Headers(raw.headers);
     headers.delete("content-length");
     let html = scrubCopy(await raw.text());
+    if (saleOn()) html = applySalePrice(html);
+    html = pageFixes(html);
+    // Pages are never cached, so the Cyber Monday price comes and goes on time.
+    headers.set("Cache-Control", "no-cache");
+    if (url.searchParams.get("nocount") === "1") headers.append("Set-Cookie", "fu_nocount=1; Path=/; Max-Age=31536000; Secure; SameSite=Lax");
     // PayPal Standard takes the merchant ID in place of the account email, so
     // the page source doesn't carry Garrett's address.
     if (env.PAYPAL_MERCHANT_ID) html = html.split("business=garrettfrench1979%40gmail.com").join("business=" + encodeURIComponent(env.PAYPAL_MERCHANT_ID));
     const res = new Response(html, { status: raw.status, statusText: raw.statusText, headers });
 
-    const flags = (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
+    const flags = (/^https:\/\/buy\.stripe\.com\/[A-Za-z0-9]+$/.test(STRIPE_LINK) ? `window.FU_STRIPE_LINK=${JSON.stringify(STRIPE_LINK)};` : "") +
+      (env.STRIPE_SECRET_KEY ? "window.FU_CARD_CHECKOUT=true;" : "") +
       (env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET ? `window.FU_PAYPAL_CLIENT_ID=${JSON.stringify(env.PAYPAL_CLIENT_ID)};` : "");
     return new HTMLRewriter()
+      .on(".hero-cta", {
+        element(el) {
+          el.before(`<p class="fu-gift" style="margin:0 0 .65rem;font-weight:700;font-size:1.02rem;color:#ffffff;letter-spacing:.01em">${GIFT_LINE}</p>`, { html: true });
+        }
+      })
       .on("body", {
         element(el) {
           el.append(`<script>${flags}${WIRE_CHECKOUT}</script>`, { html: true });
@@ -155,9 +248,28 @@ export default {
   }
 };
 
+// Garrett's yes, 1 Dec 2026 ("Make all four"):
+// - The reviews block leads with the first-20 photo offer; "No reviews yet" and
+//   "New Product, First Season" come off.
+// - The boat-dad gift line (his approved post wording) sits above the hero button.
+const GIFT_LINE = "Christmas gift for the boat dad.";
+// Stripe card checkout (Garrett, 1 Dec 2026: "Set up Stripe"). PayPal has refused
+// payments to his account since his switch to a Business account. When this
+// holds his Stripe Payment Link (https://buy.stripe.com/...), Proceed to Checkout
+// opens Stripe's own card page ($119 two-pack, shipping address collected there).
+// Empty = the site's PayPal checkout. Never point this at eBay (Garrett, 1 Dec).
+const STRIPE_LINK = "https://buy.stripe.com/00wfZjfnW9SZ7zP2cH2kw02";
+export function pageFixes(html) {
+  return html
+    .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
+      (m, a) => `<p class="sec-tag">First 20 Customers</p>${a}<h2 class="sec-title">$20 Back for a Real Photo</h2>`)
+    .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
+    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "");
+}
+
 // Garrett banned "edge to edge" and "Made for American Boats" everywhere.
 // The page source is clean now; this stays as a backstop.
-function scrubCopy(html) {
+export function scrubCopy(html) {
   return html
     .replace(/,?\s*(printed\s+)?edge[\s-]to[\s-]edge/gi, "")
     .replace(/made for american boats\.?\s*/gi, "")
@@ -167,6 +279,31 @@ function scrubCopy(html) {
     // Garrett banned "the pair" (21 Oct). The link-preview tags still had it.
     .replace(/\$119 the pair with free shipping\./g, () => "$119 for the two-pack, free shipping.")
     .replace(/\$119 the pair/g, () => "$119 for the two-pack")
+    // COPY RULES (Garrett, approved wording). The page files in the `fenderu`
+    // Worker still carry the old lines, so these rewrites are the fix. They
+    // live only here, on this repo's default branch; build.mjs refuses to
+    // build if any of them stops working. Lost once already (16 Nov fix sat on
+    // a side branch, 18 Nov deploy went out without it), so never remove them.
+    .replace(/<strong>Elastic top<\/strong>(\s*)(—|&mdash;|&#8212;)(\s*)stretches over the fender and holds its shape/g,
+      (m, a, d, b) => `<strong>Drawstring at both ends</strong>${a}${d}${b}cinches snug over the fender`)
+    .replace(/The elastic top stretches a bit to take up small differences, so here/g, () => "Drawstrings at both ends cinch it snug, so here")
+    .replace(/won(['’]|&rsquo;|&#8217;|&#39;)t absorb water like fabric covers/g, (m, q) => `won${q}t absorb water like other fabrics`)
+    .replace(/\bMissouri\b/g, () => "Kansas")
+    // Garrett banned "Right Down to Your Fenders" and its family (20 Nov 2026).
+    .replace(/(\s*(—|&mdash;|&#8212;)\s*)?<span>\s*Right Down to Your Fenders\s*<\/span>/gi, "")
+    .replace(/\s*(—|&mdash;|&#8212;)\s*right down to (your|the) (fenders|dock lines)/gi, "")
+    // Garrett banned "sold as a 2-pack" (3 Dec 2026: "don't say sold as a two pack").
+    // Whole list items first, then the sentence wherever else it sits.
+    .replace(/\s*<li>\s*(?:<span>\s*<strong>\s*)?Sold as a (?:2|two)[\s-]*pack\.?\s*(?:<\/strong>\s*<\/span>\s*)?<\/li>/gi, "")
+    .replace(/\s*Sold as a (?:2|two)[\s-]*pack\.?/gi, "")
+    // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
+    // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
+    // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.
+    .replace(/Fits 8\.5(?:"|&quot;|″|&#8243;)\s*(?:×|&times;)\s*26(?:"|&quot;|″|&#8243;) cylindrical fenders<\/strong>(\s*(?:—|&mdash;|&#8212;)\s*)Taylor Made, Bass Pro Shops, Dock Edge, Seachoice, Extreme Max and more/g,
+      (m, d) => `Fits 8.5" round fenders, 26" to 27" long</strong>${d}Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO`)
+    .replace(/>Exact match \(8\.5(?:"|&quot;|″)\s*(?:×|&times;)\s*26(?:"|&quot;|″)\):</g, () => '>Fits, 8.5" × 26":<')
+    .replace(/>Close fit \(8\.5(?:"|&quot;|″)\s*(?:×|&times;)\s*27(?:"|&quot;|″)[^)<]*\):<(\/p>\s*<ul[^>]*>)[\s\S]*?(<\/ul>)/g,
+      (m, ul, end) => '>Fits, 8.5" × 27":<' + ul + "\n          <li>Bass Pro Shops Inflatable Boat Fender</li>\n          <li>Dock Edge Dolphin Twin Eye</li>\n          <li>Seachoice Twin Eye Ribbed</li>\n        " + end)
     // Dead code and notes from the old Netlify host. The live-rates block is
     // replaced by inert stubs because other functions still reference them.
     .replace(/<!--\s*FIX #8:[\s\S]*?-->\s*/, "")
@@ -286,7 +423,7 @@ async function cardCheckout(request, env, url) {
     const params = {
       mode: "payment",
       "line_items[0][price_data][currency]": "usd",
-      "line_items[0][price_data][unit_amount]": String(PRICE_CENTS),
+      "line_items[0][price_data][unit_amount]": String(priceCents()),
       "line_items[0][price_data][product_data][name]": PRODUCT_NAME,
       "line_items[0][quantity]": String(qty),
       customer_email: f.email,
@@ -422,7 +559,8 @@ async function paypalCreateOrder(request, env) {
     const qty = quantity(d.qty);
     const f = shipTo(d);
     if (!f) return json({ error: "missing shipping details" }, 400);
-    const total = ((PRICE_CENTS * qty) / 100).toFixed(2);
+    const unit = priceCents();
+    const total = ((unit * qty) / 100).toFixed(2);
     const meta = { n: f.name, e: f.email, p: f.phone, q: qty };
     const order = await paypalApi(env, "POST", "/v2/checkout/orders", {
       intent: "CAPTURE",
@@ -433,7 +571,7 @@ async function paypalCreateOrder(request, env) {
           currency_code: "USD", value: total,
           breakdown: { item_total: { currency_code: "USD", value: total } }
         },
-        items: [{ name: PRODUCT_NAME, quantity: String(qty), unit_amount: { currency_code: "USD", value: (PRICE_CENTS / 100).toFixed(2) } }],
+        items: [{ name: PRODUCT_NAME, quantity: String(qty), unit_amount: { currency_code: "USD", value: (unit / 100).toFixed(2) } }],
         shipping: {
           name: { full_name: f.name },
           address: {

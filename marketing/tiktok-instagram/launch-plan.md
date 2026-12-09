@@ -47,14 +47,17 @@ on those clips, not a group to join (there is no group).
 ## 3. The six posts proposed (drafts in `drafts/`, frames in `previews/`)
 
 Each draft is the existing reel with the hook burned in for the first 3.6 seconds
-(white Oswald on a dark band, upper third, clear of the TikTok UI). The song is
+(white Oswald on a dark band, upper third, clear of the TikTok UI). All six were
+rebuilt on 3 Dec 2026 from the regenerated set-3 and set-4 reels so no frame says
+"sold as a 2-pack" (Garrett, 3 Dec: "don't say sold as a two pack"); the hooks and
+captions are unchanged. The song is
 added in the app at posting time. Captions are the approved bank, unchanged.
 
 | # | Draft file | Hook on screen (first 3.6 s) | Source of the hook | Song to pick in the app | Caption |
 |---|---|---|---|---|---|
 | P1 | `P1-they-havent-seen-these-yet.mp4` (15 s) | THEY HAVEN'T SEEN THESE YET. | Garrett's own words, 16 Oct ("Boaters don't typically have fender covers... they haven't seen these yet") | Ain't Seen Nothin' Yet, BTO | Reel caption |
-| P2 | `P2-bare-fenders.mp4` (12 s) | BARE FENDERS ARE A WASTED OPPORTUNITY. | approved caption line (Facebook rotation item 8) | Life Is a Highway, Rascal Flatts | Photo caption |
-| P3 | `P3-maga-down-to-the-fenders.mp4` (14 s) | MAKE AMERICA GREAT AGAIN, RIGHT DOWN TO THE FENDERS. | approved reel caption | Calling Me from Miami, Blake Shelton | Reel caption |
+| P2 | `P2-bare-fenders.mp4` (12 s) | BARE FENDERS ARE A WASTED OPPORTUNITY. | approved caption line (Facebook rotation item 8). **Out of every rotation since 3 Dec 2026**: Garrett, "you have a picture of a boat and say bare fenders, but you don't show a bare fender, you need to show a bare fender." It comes back once he sends a bare-fender photo | Life Is a Highway, Rascal Flatts | Photo caption |
+| P3 | `P3-make-america-great-again.mp4` (14 s) | MAKE AMERICA GREAT AGAIN. (was "..., RIGHT DOWN TO THE FENDERS." until 3 Dec; Garrett, 20 Nov: "Stop saying right down to your fenders.") | approved line (9 Oct) | Calling Me from Miami, Blake Shelton | Reel caption |
 | P4 | `P4-show-your-patriotism.mp4` (13 s) | SHOW YOUR PATRIOTISM. | approved line (9 Oct) | Little Bitty Pretty One, Thurston Harris | Photo caption |
 | P5 | `P5-plain-white-fenders.mp4` (10 s) | PLAIN WHITE FENDERS ON A MAGA BOAT? | **NEW, needs his yes** (the ProFender contrast pattern) | Lose Yourself (instrumental), Eminem | Group-post caption |
 | P6 | `P6-boat-dads.mp4` (13 s) | BOAT DADS ARE HARD TO BUY FOR. | **NEW, needs his yes** (the 1.6M "men are hard to gift" pattern; "gift item" is his own framing) | It Ain't Me, CCR | Photo caption |
@@ -65,21 +68,21 @@ HAS YET." / "MOST BOATERS HAVE NEVER SEEN A FENDER COVER."
 Captions (verbatim from `marketing/captions.md`):
 
 Reel caption:
-> Make America Great Again — right down to the fenders.
-> Marine-grade neoprene, flag print. Sold as a 2-pack.
+> Make America Great Again.
+> Marine-grade neoprene, flag print.
 > $119 for the two-pack, shipping included.
 > fenderu.com
 > #maga #boatlife #lakelife #wakesurf #boating #americafirst #patriot
 
 Photo caption:
 > Show your patriotism.
-> Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders. Sold as a 2-pack.
+> Marine-grade neoprene. UV protected, waterproof, salt-resistant. Fits standard 8.5" x 26" cylindrical fenders.
 > $119 for the two-pack, shipping included.
 > fenderu.com
 > #boataccessories #boatlife #marina #neoprene #boatgear #boating #americafirst #patriot
 
 Group-post caption:
-> MAGA fender covers — marine-grade neoprene, sold as a 2-pack.
+> MAGA fender covers — marine-grade neoprene.
 > Fits standard 8.5" x 26" cylindrical fenders. $119 for the two-pack, shipping included.
 > American-owned and operated.
 > Questions welcome.

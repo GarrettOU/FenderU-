@@ -226,3 +226,49 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();
 })();
+
+/* Click counter (1 Dec 2026). Add to Cart, Proceed to Checkout and Continue to
+   Payment each send one beacon to /api/track, before the page moves on to
+   PayPal, so every buy click is counted. Carries the visit's ?from= tag and
+   referring site; nothing about the buyer. */
+(function(){
+  if (window.__fuTrack) return;
+  window.__fuTrack = true;
+  var tag = '', ref = '';
+  try {
+    var m = /[?&]from=([^&#]*)/.exec(location.search);
+    tag = m ? decodeURIComponent(m[1]) : (sessionStorage.getItem('fu_from') || '');
+    if (tag) sessionStorage.setItem('fu_from', tag);
+    var r = document.referrer ? new URL(document.referrer).hostname : '';
+    if (r && !/fenderu\.com$/.test(r)) sessionStorage.setItem('fu_ref', r);
+    ref = sessionStorage.getItem('fu_ref') || '';
+  } catch (e) {}
+  var last = {};
+  function send(kind){
+    var now = Date.now();
+    if (last[kind] && now - last[kind] < 1500) return;
+    last[kind] = now;
+    var u = '/api/track?kind=' + kind + '&from=' + encodeURIComponent(tag) + '&ref=' + encodeURIComponent(ref);
+    try {
+      if (navigator.sendBeacon && navigator.sendBeacon(u)) return;
+    } catch (e) {}
+    try { fetch(u, { method: 'POST', keepalive: true }); } catch (e) {}
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('button, a') : null;
+    if (!b) return;
+    var t = (b.textContent || '').replace(/\s+/g, ' ').trim();
+    /* Stripe card checkout: count the buy click, then open Stripe's card page
+       with the cart's quantity (the buyer can still change it there). */
+    if (window.FU_STRIPE_LINK && (/^Proceed to Checkout/i.test(t) || b.id === 'placeOrderBtn')) {
+      e.preventDefault(); e.stopImmediatePropagation();
+      send('pay');
+      var q = parseInt(window.qty, 10); q = q > 0 && q < 100 ? q : 1;
+      window.location.href = window.FU_STRIPE_LINK + '?client_reference_id=' + encodeURIComponent((tag || 'site').replace(/[^a-z0-9_-]/gi, '').slice(0, 40) || 'site');
+      return;
+    }
+    if (/^Add to Cart/i.test(t)) send('cart');
+    else if (/^Proceed to Checkout/i.test(t)) send('start');
+    else if (b.id === 'placeOrderBtn' || (b.closest('#coStep3') && /^(Continue to (Payment|PayPal)|Place Order)/i.test(t))) send('pay');
+  }, true);
+})();
