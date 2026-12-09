@@ -121,3 +121,11 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 - **The Outfit is out of the Studio's scope** until a lodge has signed and SI Claude Head says otherwise (Head, 9 Nov 16:25 UTC, replacing its 16:23 note). Do not try the Outfit repo again. The weekly run is FenderU only: five videos, platform exports, previews, PACK.md, draft PR, and one report under 25 lines.
 
 - Imagery: any FenderU still or video uses `marketing/runway/clean/` only, never `sharp/` or `web/`. The Facebook and Pinterest rotations move to clean/ (commit 8792d87) once Garrett says "fix posters" (SI Claude Head, 9 Nov).
+
+**9 Dec weekly run:**
+- Nothing was posted: there were no new approvals, and the music rule holds all posts.
+- Facebook uploads (5–9 Dec) and Pinterest pins (2–9 Dec) all succeeded in Make.
+- TikTok stats were not read, because vidIQ has 4 credits and the stats cost 5.
+- The pack is the V pack: `2026-12-09/PACK.md` and the approval sheet, on branch studio-2026-12-09, draft PR #9.
+- Price stays at $119 (Garrett to SI Head: "sounds good on price strategy").
+- Flagged to SI Head: set 5 item 4 uses the banned "$20 back for a real photo" wording.
