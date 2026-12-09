@@ -77,6 +77,17 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 
 ## Standing notes
 
+- **9 Dec, from Garrett via SI Head (his words, 8 Dec):**
+  - "the new reel that has the old dirty blank fender to start, im not using it ... show a plain white fender on a new boat instead of that old dirty fender."
+  - "dont say protect what you love"
+  - "i want all social media posts for any FenderU to have music that is a real song, not some knock off."
+  - Standing rules from these:
+    - No dirty or blank fender clip (Pexels 35479730) in any video. G4 is held for good. G2 and H3 are live and are only deleted on his word.
+    - "protect what you love" is never used.
+    - No generated, stock or sound-alike music, ever. Files carry a silent track.
+    - No automated video posting. The Studio sends SI Head hand-off packs: the file link, a checked caption, and two real songs. He posts in the app: Instagram first, shared to Facebook, then TikTok.
+    - Three strong videos a week, not one a night.
+
 - **6 Dec: org plan approved by Garrett ("yes").** SI Head (session_01AtXg1EFcYuJ7AodNhBfLt4) is the one boss and the only one who reports to him. The Content Studio is the boss of FenderU videos and reports to SI Head, not to the coordinator or to Garrett. Both Studio tasks (weekly pack trig_01GEfVhQ6JBsHBt814T6JnLc, daily Facebook video trig_01Wip6X7CBhwy1z8AstWXmJJ) send their notes to SI Head. Daily posting runs 7-20 Dec (QUEUE.md): TikTok through vidIQ, scheduled; Facebook by the daily task. HQ's TikTok daily is paused until 21 Dec.
 
 - **5 Dec: back office (SI Claude Head, relaying Garrett: "I can't continue to go across back and forth on the same topics in a different channel. I need you to organize them.").**
