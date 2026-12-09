@@ -262,7 +262,11 @@ const STRIPE_LINK = "https://buy.stripe.com/00wfZjfnW9SZ7zP2cH2kw02";
 export function pageFixes(html) {
   return html
     .replace(/<p class="sec-tag">Reviews<\/p>(\s*)<h2 class="sec-title">New Product, First Season<\/h2>/,
-      (m, a) => `<p class="sec-tag">First 20 Customers</p>${a}<h2 class="sec-title">$20 Back for a Real Photo</h2>`)
+      (m, a) => `<p class="sec-tag">Boat Photos</p>${a}<h2 class="sec-title">We Pay $20 for Great Boat Photos</h2>`)
+    // Garrett, 9 Dec 2026: "dont say $20 for real photos ... If someone sends me a picture that i can
+    // use on my website, i'll pay them $20 for that." His line #3 is the heading; the card is his words.
+    .replace(/<strong>The first 20 customers get \$20 back for a real photo of the covers on your boat\.<\/strong>\s*Email it to info@fenderu\.com and I(['’]|&rsquo;|&#8217;|&#39;)ll send the refund and post the photo right here\./,
+      () => `<strong>Send a photo of the covers on your boat to info@fenderu.com.</strong> If I can use it on the website, I'll pay you $20.`)
     .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
     .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "");
 }
