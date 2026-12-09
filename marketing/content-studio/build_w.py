@@ -83,7 +83,7 @@ REELS = [
          shots=[("p04", 2.0, (0.50, 0.53, 0.55, 1.00, 1.08), OFFER, None),
                 ("p06", 1.6, (0.50, 0.50, 0.45, 1.02, 1.12), "SLIPS ON IN SECONDS, NO TOOLS.", None),
                 ("p04", 1.2, (0.60, 0.60, 0.62, 1.20, 1.28), None, None),
-                btn("p06", (0.40, 0.60, 0.50, 1.25, 1.25), 1.6)]),
+                btn("p04", P04, 1.6)]),          # wide shot: the button sits above the covers
 ]
 
 def button(k):
