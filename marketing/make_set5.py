@@ -126,17 +126,15 @@ def s02_fit():
 
 # ---------------------------------------------------------------- 03 gift
 def s03_gift():
-    """p06 full-bleed, gift line on a red top band. NEW lines, need his yes."""
+    """p06 full-bleed, the site's own gift line over the photo, no box."""
     c = fit(photo("p06"), W, H, fx=0.5, fy=0.55)
+    c = shade(c, 760, H, 0.9)
     d = ImageDraw.Draw(c)
-    d.rectangle([0, 0, W, 250], fill=RED)
-    track(d, (W / 2, 40), "GIFT FOR BOATERS", font("700Bold", 92), WHITE, 6, "center")
-    track(d, (W / 2, 160), "THE ONE THEY DON'T HAVE YET", font("400Regular", 40), WHITE, 5, "center")
-    c = shade(c, 1050, H, 0.85)
-    d = ImageDraw.Draw(c)
-    stripe(d, W / 2, 1150, 1.2, "center")
-    track(d, (W / 2, 1170), "$119  ·  FREE SHIPPING", font("500Medium", 48), WHITE, 5, "center")
-    wordmark(d, W / 2, 1255, align="center")
+    stripe(d, 72, 905, 1.2)
+    track(d, (72, 925), "CHRISTMAS GIFT", font("700Bold", 96), WHITE, 3)
+    track(d, (72, 1035), "FOR THE BOAT DAD.", font("700Bold", 96), WHITE, 3)
+    track(d, (72, 1175), "MAGA FENDER COVERS  ·  $119  ·  FREE SHIPPING", font("400Regular", 30), SOFT, 4)
+    wordmark(d, 72, 1250)
     save(c, "03-gift-for-boaters.jpg")
 
 
@@ -146,12 +144,12 @@ def s04_offer():
     c = Image.new("RGB", (W, H), NAVY)
     c.paste(fit(photo("p04"), W, 700, fx=0.55, fy=0.6), (0, 0))
     d = ImageDraw.Draw(c)
-    stripe(d, 72, 760, 1.2)
+    stripe(d, 72, 740, 1.2)
+    track(d, (72, 758), "FIRST 20 CUSTOMERS", font("500Medium", 34), WHITE, 5)
     big = font("700Bold", 140)
-    d.text((66, 775), "$20 BACK", font=big, fill=WHITE, anchor="la")
-    bottom = d.textbbox((66, 775), "$20 BACK", font=big, anchor="la")[3]
-    track(d, (72, bottom + 16), "FOR A REAL PHOTO OF THEM ON YOUR BOAT", font("500Medium", 42), WHITE, 3)
-    track(d, (72, bottom + 84), "FIRST 20 CUSTOMERS", font("400Regular", 36), SOFT, 5)
+    d.text((66, 800), "$20 BACK", font=big, fill=WHITE, anchor="la")
+    bottom = d.textbbox((66, 800), "$20 BACK", font=big, anchor="la")[3]
+    track(d, (72, bottom + 16), "FOR A REAL PHOTO", font("500Medium", 42), WHITE, 3)
     d.line([(72, 1130), (W - 72, 1130)], fill=(70, 100, 170), width=2)
     track(d, (72, 1168), "$119  ·  FREE SHIPPING", font("500Medium", 36), WHITE, 4)
     wordmark(d, W - 72, 1173, align="right")
@@ -183,8 +181,8 @@ def s06_maga():
     c = fit(photo("p05"), W, H, fx=0.5, fy=0.35)
     g = Image.new("L", (W, H), 0)
     gd = ImageDraw.Draw(g)
-    for i in range(0, 420):
-        gd.line([(0, i), (W, i)], fill=int(200 * (1 - i / 420)))
+    for i in range(0, 560):
+        gd.line([(0, i), (W, i)], fill=int(235 * (1 - (i / 560) ** 1.6)))
     c = Image.composite(Image.new("RGB", (W, H), (8, 12, 22)), c, g)
     d = ImageDraw.Draw(c)
     f = font("700Bold", 118)

@@ -6,14 +6,14 @@ Garrett, 9 Dec 2026, 1:19 am CT: "i need you to create new reels and photos that
 
 **Rules checked:** $119 for the two-pack, free shipping, the only price. No "sold as a 2-pack", "right down to", "the pair", "elastic top", "edge to edge", "every dock", "show your colors", "made in USA", "protect what you love", "Questions welcome", no shipping timing or origin, no date or countdown. No photo of Garrett.
 
-**Needs his yes before anything posts:** the destination and the full caption of each item, and in particular the three NEW lines marked below (gift and the first-20 photo offer). Everything else on the images and in the captions is copy he already approved.
+**Needs his yes before anything posts:** the destination and the full caption of each item. Every line on the images and in the captions is copy he already approved or that is live on fenderu.com (the gift line and the first-20 offer wording are the site's own).
 
 | # | File | Sells | Photo | On the image | New line? |
 |---|---|---|---|---|---|
 | 1 | 01-price-first.jpg | Price | p04 | $119 · FOR THE TWO-PACK · FREE SHIPPING · FENDERU.COM | no |
 | 2 | 02-fit-six-brands.jpg | Fit | p05 | FITS STANDARD 8.5" x 26" FENDERS · the six brands · SLIPS ON IN SECONDS · NO TOOLS · DRAWSTRINGS AT BOTH ENDS · $119 · FREE SHIPPING | no |
-| 3 | 03-gift-for-boaters.jpg | Gift | p06 | GIFT FOR BOATERS · THE ONE THEY DON'T HAVE YET · $119 · FREE SHIPPING | **yes**: "Gift for boaters" (from the listing kit title) and "The one they don't have yet" |
-| 4 | 04-photo-offer.jpg | First-20 photo offer | p04 | $20 BACK · FOR A REAL PHOTO OF THEM ON YOUR BOAT · FIRST 20 CUSTOMERS · $119 · FREE SHIPPING | **yes**: public wording of his 8 Oct offer; how a buyer claims it is also his call |
+| 3 | 03-gift-for-boaters.jpg | Gift | p06 | CHRISTMAS GIFT FOR THE BOAT DAD. · MAGA FENDER COVERS · $119 · FREE SHIPPING | no (the line is live on fenderu.com) |
+| 4 | 04-photo-offer.jpg | First-20 photo offer | p04 | FIRST 20 CUSTOMERS · $20 BACK · FOR A REAL PHOTO · $119 · FREE SHIPPING | no (the site's own wording) |
 | 5 | 05-marine-grade-neoprene.jpg | Material | p06 | MARINE-GRADE NEOPRENE · UV PROTECTED · WATERPROOF · SALT-RESISTANT · DRAWSTRINGS AT BOTH ENDS · $119 · FREE SHIPPING | no |
 | 6 | 06-make-america-great-again.jpg | The line | p05 | MAKE AMERICA GREAT AGAIN · MARINE-GRADE NEOPRENE · FLAG PRINT · $119 · FREE SHIPPING | no |
 | 7 | 07-keeps-dock-grit-off.jpg | Protection | p04 | KEEPS DOCK GRIT OFF THE HULL. · MAGA FENDER COVERS · $119 · FREE SHIPPING | no |
@@ -51,9 +51,9 @@ fenderu.com
 
 #boataccessories #boatgear #boating #marina #lakelife #americafirst
 
-**3 · 03-gift-for-boaters.jpg** (first two lines NEW, need his yes)
+**3 · 03-gift-for-boaters.jpg**
 
-Gift for boaters. The one they don't have yet.
+Christmas gift for the boat dad.
 
 American flag and MAGA print, marine-grade neoprene. Fits standard 8.5" x 26" cylindrical fenders.
 
@@ -63,9 +63,9 @@ fenderu.com
 
 #boatlife #lakelife #boating #marina #americafirst #patriot
 
-**4 · 04-photo-offer.jpg** (first paragraph NEW, need his yes; he also has to say how a buyer sends the photo and gets the $20)
+**4 · 04-photo-offer.jpg**
 
-$20 back for a real photo of them on your boat. First 20 customers.
+The first 20 customers get $20 back for a real photo of the covers on your boat. Email it to info@fenderu.com.
 
 MAGA fender covers — marine-grade neoprene. $119 for the two-pack, free shipping.
 
@@ -93,7 +93,7 @@ $119 for the two-pack, shipping included.
 
 fenderu.com
 
-#maga #boatlife #lakelife #wakesurf #boating #americafirst #patriot
+#maga #boatlife #lakelife #boating #americafirst #patriot
 
 **7 · 07-keeps-dock-grit-off.jpg**
 
