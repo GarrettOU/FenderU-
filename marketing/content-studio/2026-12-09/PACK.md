@@ -1,4 +1,45 @@
-# V pack, 9 Dec 2026: Garrett's own photos, price and fit openers
+# W pack and V pack, 9 Dec 2026
+
+> **Update 9 Dec, afternoon (Garrett's order, relayed by SI Head):**
+> - No price on reels from now on. Every reel ends on a FENDERU.COM button.
+> - The photo offer is one bold line: "WE PAY $20 FOR GREAT BOAT PHOTOS."
+> - Modern boats only.
+> - V1 to V5 are not the direction going forward, so the V calendar below is off.
+> - The **W pack** (W1 to W5) is the new batch.
+> - V4 and U5 were rebuilt price-free with the new offer line.
+> - Every Pexels stock boat clip is retired.
+
+## W pack (`tiktok-w/`, built by `../build_w.py`)
+
+Each reel runs about 8 s: three shots with whip cuts, then the navy FENDERU.COM button. There is no price on screen.
+
+The sources are Garrett's real photos p04, p05 and p06 and Runway 02, 03 and 05. Everything is cropped and scaled only; nothing is redrawn. **Every W reel uses a Runway scene, so turn on TikTok's AI-generated label when posting.**
+
+The button is drawn on the video and can't be tapped. No regular TikTok or Reel video can hold a clickable link, so the click comes from fenderu.com in the caption and the profile link.
+
+| Reel | Open (frame 1) | Then | Then | End |
+|---|---|---|---|---|
+| W1 | Runway 05 teal wake boat: MAKE AMERICA GREAT AGAIN | p06 close: MARINE-GRADE NEOPRENE, FLAG PRINT. | Runway 03 yellow bowrider: SLIPS ON IN SECONDS, NO TOOLS. | button on Runway 05 |
+| W2 | Runway 03: MAGA FENDER COVERS | p04: FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | Runway 02 red cruiser: UV PROTECTED, WATERPROOF, SALT-RESISTANT. | button on p05 |
+| W3 | Runway 02: SHOW YOUR PATRIOTISM. | p05: AMERICAN-OWNED AND OPERATED. | p06 push into the print: MARINE-GRADE NEOPRENE, FLAG PRINT. | button on Runway 03 |
+| W4 | p04: WE PAY $20 FOR GREAT BOAT PHOTOS. | Runway 05 (no text) | p05: SLIPS ON IN SECONDS, NO TOOLS. | button on p04 |
+| W5 | Runway 05: BOAT DADS ARE HARD TO BUY FOR. | p06: MARINE-GRADE NEOPRENE, FLAG PRINT. | Runway 02: FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. | button on p06 |
+
+**Caption (all W reels, no price):** the approved reel caption with the price line removed:
+
+> Make America Great Again.
+> fenderu.com
+> #maga #boatlife #boating #americafirst #patriot
+
+**Checks:**
+- Banned list: 0 hits.
+- No-price check: 0 hits (`$1xx`, "two-pack" and "free shipping" are blocked on reels).
+
+**Rebuilt price-free:** V4 (`tiktok-v/V4`) and U5 (`tiktok-r2/U5`) now open on WE PAY $20 FOR GREAT BOAT PHOTOS. and end on the button.
+
+---
+
+## Earlier today: V pack (no longer the direction)
 
 > **Internal document. Never paste from it.** Copy only from the caption blocks in `../2026-11-11/PACK.md`.
 
