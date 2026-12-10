@@ -129,3 +129,10 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 - The pack is the V pack: `2026-12-09/PACK.md` and the approval sheet, on branch studio-2026-12-09, draft PR #9.
 - Price stays at $119 (Garrett to SI Head: "sounds good on price strategy").
 - Flagged to SI Head: set 5 item 4 uses the banned "$20 back for a real photo" wording.
+
+**10 Dec, one chat for FenderU.** Garrett: "i dont want to keep changing chats or codes with FenderU. talk to the SI boss and figure this out. FenderU needs to all be in one thread chat." SI Head decided the setup:
+- The main fenderu chat (project chan_01EvDP7MwsSuEx5KdUaqY5BY) is the only place Garrett reads or types about FenderU. Resolve its coordinator each time, because the id rotates.
+- Studio posts nothing to him in the Studio chat. Every pack goes to the fenderu chat as one finished message, with a copy of the summary to SI Head.
+- If he types in the Studio chat anyway: act on it at once, send his words to SI Head word for word, and reply only "Got it. The answer will be in the fenderu chat."
+- The weekly task prompt was updated to match.
+- New source photos: `marketing/runway/tall/` and `marketing/runway/new/`.
