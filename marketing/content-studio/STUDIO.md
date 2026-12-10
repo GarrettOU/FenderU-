@@ -135,4 +135,14 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 - Studio posts nothing to him in the Studio chat. Every pack goes to the fenderu chat as one finished message, with a copy of the summary to SI Head.
 - If he types in the Studio chat anyway: act on it at once, send his words to SI Head word for word, and reply only "Got it. The answer will be in the fenderu chat."
 - The weekly task prompt was updated to match.
-- New source photos: `marketing/runway/tall/` and `marketing/runway/new/`.
+
+**10 Dec, the eight Adobe-expand and Canva photos are rejected and deleted.** Garrett, in the fenderu chat:
+- 11:09 am CT: "No. These are terrible and look very fake. Don't keep or use any of these. Find a new way other than Canva."
+- 11:10 am CT: "don't archive them. delete them. i'll never use them."
+
+"These" are tall 1 to 6 and new-scene 01 and 02. Both folders were removed from the branch. Rules from now on:
+- Those eight are never used or shown again.
+- Rejected work is deleted, not archived.
+- No Canva for photos, ever. Canva Pro is a no; never ask.
+- No AI scene generation and no AI stretching (generative expand or fill) of boat photos.
+- The older Runway originals stay under his 9 Dec word. He reads AI scenes as fake, though, so every picture in a pack must hold up next to a real photo. When unsure, use his real cover photos (p04, p05, p06).
