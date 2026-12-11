@@ -381,3 +381,46 @@ Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
   stays off the list as unverified. The list, the drafts and the show facts
   are complete; what is left needs an answer from the owner or a reply from
   outside, neither of which this research can produce.
+
+## Second ten (11 Dec 2026, 20:20 UTC)
+
+Ten more sellers, ready for when the first answer comes. None is in the
+Oct/Nov outreach log of 40, none is in the first ten, none is a marina. Each
+site was opened by me at 20:15 UTC; the quoted words are from the page.
+Nobody was contacted and no form was submitted. Messages A, B and C are the
+ones in Step 3, unchanged.
+
+| # | Who | Kind | Source opened and what it shows | Reached through | Message |
+|---|---|---|---|---|---|
+| 1 | Tulsa Boat, Sport & Travel Show | Show | tulsaboatshow.com: "February 1 - 7, 2027", exhibitor registration open; its 2026 exhibitor list includes small non-boat sellers | Executive director's email on the contact page | C |
+| 2 | Wichita Boat, Fishing & Hunting Show (RJ Promotions) | Show | rjpromotions.com Wichita page, "© 2026"; Feb 5 to 7, 2027 per the organizer's show list | The Wichita show manager's email on the page (a different person from the Kansas City manager) | C |
+| 3 | OKC Boat & RV Show | Show | okcboatandrvshow.com: "back to Oklahoma City in 2027", "lake gear" among what is shown; Jan 15 to 17 per the helper's read of the page | Agency email on its contact page | C |
+| 4 | DTX Boat Show, Dallas | Show | dtxboatshow.com: "March 18-21, 2027" | Organizer contact email on the page | C |
+| 5 | Stuart Boat Show, Florida | Show | stuartboatshow.com: "January 15-17, 2027" | Show manager's email on its contact page | C |
+| 6 | Jacksonville Boat Show (North Florida Marine Association; not the Jacksonville Light Boat Parade, which declined) | Show | boatjax.com: "JANUARY 22 - 24, 2027", "apply to be an exhibitor" | Association contact email | C |
+| 7 | SGL Sales & Marketing | Rep group | sglmarketing.com: "Since 1958 ... manufacturer's representatives in the Midwest and Great Lakes Region", "© 2026" | info email on the page | B |
+| 8 | I Love My Freedom | Store | ilovemyfreedom.com: live shop, "© 2026" | Support email on the page | A |
+| 9 | Proud Patriots | Store | proudpatriots.com: live shop selling 2027 Trump calendars | Support email | A |
+| 10 | Ultimate Flags | Store | ultimateflags.com: live, "1997-2026", Trump Flags and boat flag categories | Sales email | A |
+
+The show question for each, all still new sentences in the same pattern as the
+three already listed for approval:
+
+- Tulsa: "Is a 10x10 booth still open for February 1 to 7?"
+- Wichita: "Is a 10x10 booth still open for February 5 to 7?"
+- OKC: "Is booth space still open for January 15 to 17?"
+- DTX: "Is booth space still open for March 18 to 21?"
+- Stuart: "Is booth space still open for January 15 to 17?"
+- Jacksonville: "Is booth space still open for January 22 to 24?"
+
+Notes for whoever decides:
+
+- Ultimate Flags' own page title also lists Confederate flags among what it
+  sells. That is a judgment call for the owner before FenderU's name goes to
+  it.
+- Tulsa runs seven days; the others run three or four.
+- Wichita and Kansas City share one organizer, so a yes or no from Kansas
+  City may answer both.
+- Left off as unverified today: Inland Marketing Associates (the rep with a
+  Kansas office) and Midwest Outdoor Marketing; both sites return an error
+  from here.
