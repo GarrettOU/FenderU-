@@ -329,3 +329,24 @@ Read 11 Dec from the packet PDF and application page on rjpromotions.com.
 - Three 10x10 classes are listed (standard, direct sale vendor, commercial); the packet does not say which a cover seller falls in. Published prices are in the packet.
 - No deadline is published. The packet says "limited bulk space available". The application asks for proof of insurance, and a spot is confirmed only when the invoice is paid.
 - Overland Park (Feb 18 to 21): hours Thu 2 to 9, Fri noon to 9, Sat 10 to 9, Sun 10 to 5. No booth application, price or vendor rules are published.
+
+## Step 3b. Proof each of the ten is real and current (11 Dec, 15:10 UTC)
+
+None of the ten appears in the earlier outreach log, none is a marina, and a
+mailbox search for the ten domains found no earlier mail. Replaced: 0.
+
+| Who | Page re-opened | What it shows |
+|---|---|---|
+| Kansas City Boat & Fishing Show | rjpromotions.com exhibitor page and 2027 packet | "January 7-10 2027", Bartle Hall |
+| Overland Park Boat Show | lakeozarkboatdealers.com/boat-shows/overland-park-boat-show/ | "February 18-21, 2027" |
+| Trump Super Store | trumpsuperstore.com | Live shop, "© 2026" |
+| Flags by the Dozen | flagsbythedozen.com | Live shop with 2026 products, "since 1990" |
+| Trump Store of Panama City | trumpstoreofpanamacity.com | "Open 10a-7p Tuesday - Sunday", "© 2026" |
+| The MAGA Mall | themagamall.com | Live, "© 2026". No product page would load. |
+| Haimes Coleman Group | haimescolemangrp.com | "featured at IBEX 2026", "© 2026" |
+| Waters & David Co. | watersanddavid.com | Live, "Since 1981". Footer reads "Copyright 2022". |
+| Gulf Atlantic Marketing | gulfatl.net | Read once earlier today; three later tries returned an error. Not re-confirmed. |
+| Lake Life Expo | lakelifeexpo.com | Read once earlier today (Feb 5 to 7, 2027, Springfield Expo Center); three later tries returned an error. Dates not re-confirmed. |
+
+Standbys if the last two stay unconfirmed: Great Lakes Marine Marketing (rep,
+covers Missouri and Kansas) and the Tulsa Boat, Sport & Travel Show (Feb 1 to 7).
