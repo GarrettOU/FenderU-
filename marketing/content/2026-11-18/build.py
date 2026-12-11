@@ -164,7 +164,6 @@ reels = {
     (P["02-detail"], "Bass Pro Shops. Dock Edge. Seachoice. Taylor Made Super Gard. VEVOR. SKYSHALO.", "the fenders it fits", 3.4),
     (P["g01"], "Drawstrings at both ends. Slips on in seconds, no tools.", None, 3.2),
     (P["03-detail"], "Marine-grade neoprene. American flag and MAGA print.", None, 3.2),
-    (P["03-45"], "Keeps dock grit off the hull.", None, 2.8),
     (P["price"], None, None, 4.0),
   ],
   # 2. approved line, product facts
@@ -172,7 +171,6 @@ reels = {
     (P["05-45"], "Show your patriotism.", None, 3.6),
     (P["02-detail"], "Marine-grade neoprene.", None, 3.0),
     (P["g05"], "UV protected. Waterproof. Salt-resistant.", None, 3.2),
-    (P["g06"], "Keeps dock grit off the hull.", None, 3.0),
     (P["g01"], "American flag and MAGA print.", None, 2.8),
     (P["price"], None, None, 4.0),
   ],
@@ -184,9 +182,8 @@ reels = {
     (P["g04"], "UV protected. Waterproof. Salt-resistant.", None, 2.8),
     (P["price"], None, None, 4.0),
   ],
-  # 4. product facts (the "Bare fenders" opener came out 3 Dec: Garrett wants a bare fender shown with that line)
-  "R4-keeps-dock-grit-off": [
-    (P["g02"], "Keeps dock grit off the hull.", None, 3.8),
+  # 4. RETIRED 11 Dec 2026: its opener was the line Garrett banned on 21 Nov (HQ.md section 3). Not built, never posted.
+  "R4-RETIRED": [
     (P["05-detail"], "Marine-grade neoprene, American flag and MAGA print.", None, 3.2),
     (P["g06"], "UV protected, waterproof, salt-resistant.", None, 3.0),
     (P["g07"], FIT, None, 3.2, True),
@@ -237,7 +234,6 @@ if __name__ == "__main__":
             made["carousel"] = [
                 slide(1, P["g01"], "Patriotic neoprene fender covers.", "American flag and MAGA print"),
                 slide(2, P["05-detail"], "Waterproof, salt-resistant, UV protected.", "marine-grade neoprene"),
-                slide(3, P["g02"], "Keeps dock grit off the hull."),
                 slide(4, P["g04"], FIT, "Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO"),
                 slide(5, P["price"], None),
             ]

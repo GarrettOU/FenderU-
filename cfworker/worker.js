@@ -46,18 +46,17 @@ const REELS = {
   "/media/fb/reel-d-make-america-great-again.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/9c0a5e0/marketing/reels/maga-on-the-water.mp4",
   // 18 Nov 2026 pack (Garrett: "post the pack") and the 6 Nov approved P1-P6, all rebuilt
-  // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 now opens
-  // "Keeps dock grit off the hull."; P2 is mapped but out of every rotation until there
-  // is a bare-fender photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3
-  // lost their "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
+  // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 was retired
+  // 11 Dec 2026 (its opener was the banned "dock grit" line, Garrett 21 Nov) and is no
+  // longer served; P2 is mapped but out of every rotation until there is a bare-fender
+  // photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3 lost their
+  // "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
   "/media/fb/R1-fits-your-fenders.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R1-fits-your-fenders.mp4",
   "/media/fb/R2-show-your-patriotism.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R2-show-your-patriotism.mp4",
   "/media/fb/R3-make-america-great-again.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/content/2026-11-18/reels/R3-make-america-great-again.mp4",
-  "/media/fb/R4-keeps-dock-grit-off.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R4-keeps-dock-grit-off.mp4",
   "/media/fb/R5-they-havent-seen-these-yet.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R5-they-havent-seen-these-yet.mp4",
   "/media/fb/P1-they-havent-seen-these-yet.mp4":
@@ -269,10 +268,8 @@ export function pageFixes(html) {
       () => `<strong>Send a photo of the covers on your boat to info@fenderu.com.</strong> If I can use it on the website, I'll pay you $20.`)
     .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
     .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "")
-    // Garrett, 21 Nov 2026: "saying dock grit and sold as a pair sounds ridiculous. get rid of all
-    // that... quit making up stupid sayings like dock grit." and "this goes for everything FenderU
-    // related going forward. everything." Applied to the site 11 Dec 2026: every "grit" line in the
-    // Why Neoprene section comes out, and nothing goes in its place.
+    // Garrett's 21 Nov 2026 ban (HQ.md section 3), applied to the site 11 Dec 2026: every line
+    // of that kind in the Why Neoprene section comes out, and nothing goes in its place.
     .replace(/Your fenders take a beating every time you dock\s*(—|&mdash;|&#8212;|-)\s*sun, salt, dock rub, and grit grind them down year after year\.\s*/, "")
     .replace(/<div class="neo-card">\s*<div class="neo-icon">[^<]*<\/div>\s*<div class="neo-card-title">Zero-Scuff Barrier[^<]*<\/div>\s*<div class="neo-card-body">Every time your boat rubs against a dock or piling, bare fenders transfer grit and dock residue directly onto your hull finish\. A soft neoprene surface sits between the fender and your hull instead of bare vinyl and dock grit\.<\/div>\s*<\/div>\s*/, "")
     .replace(/Fenders are not cheap to replace, and sun and dock grit are what wear them out\.\s*/, "")

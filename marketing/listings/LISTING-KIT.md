@@ -31,7 +31,7 @@ Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, 
 
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
-Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+Waterproof, salt-resistant, UV protected.
 
 Free shipping. UPS with tracking.
 
@@ -58,7 +58,7 @@ Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, 
 
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
-Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+Waterproof, salt-resistant, UV protected.
 
 Free shipping. UPS with tracking.
 
@@ -83,7 +83,7 @@ Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, 
 
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
-Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+Waterproof, salt-resistant, UV protected.
 
 $119 for the two-pack, free shipping. UPS with tracking.
 
@@ -113,7 +113,7 @@ Fits 8.5" round fenders, 26" to 27" long: Bass Pro Shops, Dock Edge, Seachoice, 
 
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
-Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+Waterproof, salt-resistant, UV protected.
 
 Free shipping. UPS with tracking.
 
@@ -137,8 +137,8 @@ American-owned and operated.
 - **Bullet 2:** FITS 8.5 INCH ROUND FENDERS, 26 TO 27 INCHES LONG: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 - **Bullet 3:** SLIPS ON IN SECONDS: drawstrings at both ends, no tools.
 - **Bullet 4:** WATERPROOF, SALT-RESISTANT AND UV PROTECTED.
-- **Bullet 5:** KEEPS DOCK GRIT OFF THE HULL. American-owned and operated.
-- **Description:** FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
+- **Bullet 5:** AMERICAN-OWNED AND OPERATED.
+- **Description:** FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected. American-owned and operated.
 - **Search terms:** fender covers boat bumper cover neoprene patriotic maga american flag pontoon wake boat dock accessories gift for boaters 8.5 x 26 cylindrical
 - **Price:** 119.00 (Amazon does not allow price or shipping words in the title, bullets or photos.)
 - **Shipping template:** Free shipping

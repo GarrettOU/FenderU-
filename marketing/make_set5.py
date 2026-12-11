@@ -194,18 +194,10 @@ def s06_maga():
     save(c, "06-make-america-great-again.jpg")
 
 
-# ---------------------------------------------------------------- 07 grit
-def s07_grit():
-    """p04 tight on the hull and covers, the hull-protection line."""
-    c = fit(photo("p04"), W, H, fx=0.62, fy=0.5)
-    c = shade(c, 820, H, 0.9)
-    d = ImageDraw.Draw(c)
-    stripe(d, 72, 940, 1.2)
-    track(d, (72, 960), "KEEPS DOCK GRIT", font("700Bold", 92), WHITE, 3)
-    track(d, (72, 1065), "OFF THE HULL.", font("700Bold", 92), WHITE, 3)
-    track(d, (72, 1190), "MAGA FENDER COVERS  ·  $119  ·  FREE SHIPPING", font("400Regular", 30), SOFT, 4)
-    wordmark(d, 72, 1255)
-    save(c, "07-keeps-dock-grit-off.jpg")
+# ---------------------------------------------------------------- 07 RETIRED 11 Dec 2026 (Garrett, 21 Nov: the line is banned); not built
+def s07_retired():
+    """Item 07 is retired and is not built; the file stays in set5/ unposted."""
+    return None
 
 
 # ---------------------------------------------------------------- 08 two boats
@@ -224,5 +216,5 @@ def s08_two_boats():
 
 
 if __name__ == "__main__":
-    for fn in (s01_price, s02_fit, s03_gift, s04_offer, s05_neoprene, s06_maga, s07_grit, s08_two_boats):
+    for fn in (s01_price, s02_fit, s03_gift, s04_offer, s05_neoprene, s06_maga, s08_two_boats):
         fn()
