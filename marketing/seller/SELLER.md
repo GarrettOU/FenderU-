@@ -376,3 +376,8 @@ Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
   exhibitor page: both still return an upstream error from this environment.
   Gulf Atlantic stays swapped out; Lake Life Expo's dates stand on the home
   page read at 16:10, and its booth terms remain unread by me.
+- 20:10 UTC, 11 Dec. No sale mail. Midwest Outdoor Marketing (the rep group
+  reported at Lake of the Ozarks) still cannot be opened from here, so it
+  stays off the list as unverified. The list, the drafts and the show facts
+  are complete; what is left needs an answer from the owner or a reply from
+  outside, neither of which this research can produce.
