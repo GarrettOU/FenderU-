@@ -221,94 +221,111 @@ The ten, strongest first:
 | 9 | Lake Life Expo, info address | Show | C3 | Booth at Lake Life Expo |
 | 10 | The MAGA Mall, contact form | Store | A | MAGA boat fender covers for your store |
 
-### Message A, stores
+Rebuilt 11 Dec from the emails the owner approved and sent between 28 Oct and
+8 Nov (branch claude/maga-outreach). Lines marked **[sent before]** are lifted
+word for word from those emails. Lines marked **[fact]** are the current
+approved product facts. Lines marked **[NEW]** have not been approved and are
+the only ones that need his yes. The marks are for review and come out before
+anything is sent. Sign-off on every message is four lines: his name, FenderU,
+FenderU.com, info@fenderu.com.
+
+### Message A, stores (4 of the 10)
+
+Greeting changes per store: "Hi Trump Super Store team," and so on.
 
 ```
-Hello,
+Hi [store] team,                                                        [sent before]
 
-FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print.
+I run FenderU.                                                          [sent before]
+Marine-grade neoprene boat fender covers. American flag and MAGA print. Two covers in every order.   [fact]
+Fits 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.   [fact]
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.   [fact]
+Photos of the covers on boats are at FenderU.com.                       [fact]
 
-Two covers in every order. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.
+They retail at $119 for the two-pack, free shipping.                    [sent before]
+If they'd fit your shelves or site, I'd be glad to talk about stocking them.   [sent before]
 
-$119 for the two-pack, free shipping, UPS with tracking. 30-day returns. American-owned and operated.
+I'd like to send you one free sample 2-pack, no strings.                [sent before]
+Where should I ship them?                                               [sent before]
 
-Photos of the covers on boats are at
-
-FenderU.com
-
-I would like to send you one sample two-pack, free, so you can see it in your store. Where should it go?
-
-Thank you,
+[his name]
 FenderU
-```
-
-### Message B, rep groups
-
-```
-Hello,
-
-FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print.
-
-Two covers in every order. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.
-
-$119 for the two-pack, free shipping, UPS with tracking. 30-day returns. American-owned and operated.
-
-Photos of the covers on boats are at
-
 FenderU.com
+info@fenderu.com
+```
 
-Are you taking on new lines? If so, I would like to send you one sample two-pack, free. Where should it go?
+Nothing new in Message A.
 
-Thank you,
+### Message B, rep groups (3 of the 10)
+
+```
+Hi [group] team,                                                        [sent before]
+
+I run FenderU.                                                          [sent before]
+Marine-grade neoprene boat fender covers. American flag and MAGA print. Two covers in every order.   [fact]
+Fits 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.   [fact]
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.   [fact]
+Photos of the covers on boats are at FenderU.com.                       [fact]
+
+They retail at $119 for the two-pack, free shipping.                    [sent before]
+Are you taking on new lines?                                            [NEW]
+
+I'd like to send you one free sample 2-pack, no strings.                [sent before]
+Where should I ship them?                                               [sent before]
+
+[his name]
 FenderU
-```
-
-### Message C1, Kansas City Boat & Fishing Show
-
-```
-Hello,
-
-FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
-
 FenderU.com
+info@fenderu.com
+```
 
-Is a 10x10 commercial booth still open for January 7 to 10 at Bartle Hall? If so, please send what you need from me to apply.
+One new sentence: "Are you taking on new lines?"
 
-Thank you,
+### Message C, shows (3 of the 10)
+
+Same body for all three; only the question changes.
+
+```
+Hi [show] team,                                                         [sent before]
+
+I run FenderU.                                                          [sent before]
+Marine-grade neoprene boat fender covers. American flag and MAGA print.   [fact]
+Photos of the covers on boats are at FenderU.com.                       [fact]
+
+[question]                                                              [NEW]
+What do you need from me to apply?                                      [NEW]
+
+[his name]
 FenderU
-```
-
-### Message C2, Overland Park Boat Show
-
-```
-Hello,
-
-FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
-
 FenderU.com
-
-Can a boat accessory seller exhibit at the Overland Park Boat Show, February 18 to 21? If so, please send what you need from me to apply.
-
-Thank you,
-FenderU
+info@fenderu.com
 ```
 
-### Message C3, Lake Life Expo
+The question, per show:
 
-```
-Hello,
+- Kansas City Boat & Fishing Show: "Is a 10x10 booth still open for January 7 to 10?" **[NEW]**
+- Overland Park Boat Show: "Can a boat accessory seller exhibit at the Overland Park Boat Show, February 18 to 21?" **[NEW]**
+- Lake Life Expo: "Is booth space still open for February 5 to 7?" **[NEW]**
 
-FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
+### Everything new, in one place
 
-FenderU.com
+1. "Are you taking on new lines?"
+2. "What do you need from me to apply?"
+3. "Is a 10x10 booth still open for January 7 to 10?"
+4. "Can a boat accessory seller exhibit at the Overland Park Boat Show, February 18 to 21?"
+5. "Is booth space still open for February 5 to 7?"
 
-Is booth space still open for February 5 to 7 at the Springfield Expo Center? If so, please send what you need from me to apply.
+In every email the site goes on its own line as FenderU.com, as in the
+sign-off. A show message commits to nothing; the booth itself is a spend only
+the owner can approve.
 
-Thank you,
-FenderU
-```
+## Step 1b. Kansas City show, from the organizer's 2027 exhibitor packet
 
-Open points on the drafts: the sentences that are not product facts ("Are you
-taking on new lines?", "Where should it go?", the booth questions) are plain
-asks written for these drafts and need the owner's yes like any new line. The
-show messages commit to nothing; a booth itself is a spend only he can approve.
+Read 11 Dec from the packet PDF and application page on rjpromotions.com.
+
+- Dates and hours: Thu Jan 7 noon to 7, Fri noon to 8, Sat 10 to 7, Sun 10 to 4, Bartle Hall. 30 show hours.
+- Move-in Wed 8am to 9pm or Thu 8 to 11am. Move-out Sun 4 to 10pm or Mon 8am to 1pm.
+- A 10x10 comes with an 8 ft back drape and 3 ft side drapes. Tables, chairs and electricity are rented separately.
+- Three 10x10 classes are listed (standard, direct sale vendor, commercial); the packet does not say which a cover seller falls in. Published prices are in the packet.
+- No deadline is published. The packet says "limited bulk space available". The application asks for proof of insurance, and a spot is confirmed only when the invoice is paid.
+- Overland Park (Feb 18 to 21): hours Thu 2 to 9, Fri noon to 9, Sat 10 to 9, Sun 10 to 5. No booth application, price or vendor rules are published.
