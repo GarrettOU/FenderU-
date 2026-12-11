@@ -217,7 +217,7 @@ The ten, strongest first:
 | 5 | Overland Park Boat Show, association director | Show | C2 | Exhibiting at the Overland Park Boat Show |
 | 6 | Flags by the Dozen, footer email | Store | A | MAGA boat fender covers for your store |
 | 7 | Trump Store of Panama City, store email | Store | A | MAGA boat fender covers for your store |
-| 8 | Gulf Atlantic Marketing, New Opportunities contact | Rep | B | New line: MAGA boat fender covers |
+| 8 | Great Lakes Marine Marketing, email on its contact page (swapped in 11 Dec for Gulf Atlantic Marketing, whose site stopped loading) | Rep | B | New line: MAGA boat fender covers |
 | 9 | Lake Life Expo, info address | Show | C3 | Booth at Lake Life Expo |
 | 10 | The MAGA Mall, contact form | Store | A | MAGA boat fender covers for your store |
 
