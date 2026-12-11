@@ -366,3 +366,9 @@ Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
   the show already takes. Its exhibitor page links a space registration form
   and asks for event insurance. Lake Life Expo's exhibitor page errored again
   on this try; its home page (dates) was confirmed at 16:10.
+- 18:10 UTC, 11 Dec. No sale mail. Kansas City show: the floor plan in the
+  2027 packet lists named dealer blocks (Midwest Marine Boat Co., Yamaha
+  Marina & Boat Rental, Lake Perry Yacht, Poly Lift Boat Lifts and others)
+  with rows of small numbered booths in the 300 to 600 range between them.
+  The plan's text does not say which small booths are still unsold, so open
+  space stays unconfirmed until the organizer answers.
