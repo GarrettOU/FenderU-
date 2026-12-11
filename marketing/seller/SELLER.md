@@ -94,7 +94,7 @@ prices are left out on purpose.
 | Push | Count | Result on record |
 |---|---|---|
 | Marina and parade emails, 15 Sept to 6 Oct | 26 | Link was broken in all of them. One marina took a free sample and passed (covers too big for its smaller fenders). Two declined. |
-| Parade organizers and county GOP groups, 28 Oct to 8 Nov (one free sample offered) | 35 | No reply recorded in the outreach log. The SI Head reports one reply on 30 Oct, a polite no from a county party chairman (no budget, happy to refer). My own mailbox search on 11 Dec did not find that message, so it is not confirmed by me. No sample requested. |
+| Parade organizers and county GOP groups, 28 Oct to 8 Nov (one free sample offered) | 35 | One reply found, a polite no: a county party chairman answered on 30 Oct that the group has no budget for this and would be happy to refer (read in the mailbox 11 Dec; the outreach log does not record it). No sample requested. |
 | Patriotic retailers, 28 Oct (United States Flag Store, US Patriot Colors, Gadsden and Culpeper, We The People Pigeon Forge, Trump Store) | 5 | No reply recorded. |
 | Orders from all of it | | 0 |
 
