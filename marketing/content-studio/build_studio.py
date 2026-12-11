@@ -105,17 +105,17 @@ F3_LINES = [("Make America Great Again", SRC_HQ + ", 9 Oct"), ("UV protected, wa
 F5_SHOTS = [
     ("g03", 2.8, (0.58, 0.55, 1.00, 1.07, 0), "HOOK", None),
     ("g04", 2.2, (0.45, 0.45, 1.00, 1.06, 0), "UV PROTECTED, WATERPROOF, SALT-RESISTANT.", None),
-    ("g01", 2.2, (0.60, 0.55, 1.06, 1.00, 0), "KEEPS DOCK GRIT OFF THE HULL.", None),
+    ("g01", 2.2, (0.60, 0.55, 1.06, 1.00, 0), None, None),   # RETIRED 11 Dec: Garrett banned 'dock grit' and 'sold as a pair' (21 Nov); no line in its place
     ("g02", 2.2, (0.42, 0.55, 1.00, 1.00, 0.10), "30-DAY RETURNS.", None),
     ("END", 2.8, None, None, None),
 ]
 F5_LINES = [("UV protected, waterproof, salt-resistant.", SRC_CAP),
-            ("keeps dock grit off the hull; 30-day returns", SRC_FACT)]
+            ("30-day returns", SRC_FACT)]
 for v in VIDEOS:
     if v["id"].startswith("F2"): v["shots"], v["lines"] = list(F2_SHOTS), F2_LINES
     if v["id"] == "F2-B":
-        v["shots"][1] = ("g04", 2.0, (0.45, 0.40, 1.00, 1.06, 0), "KEEPS DOCK GRIT OFF THE HULL.", None)
-        v["lines"] = F2_LINES + [("keeps dock grit off the hull", SRC_FACT)]
+        v["shots"][1] = ("g04", 2.0, (0.45, 0.40, 1.00, 1.06, 0), None, None)   # RETIRED 11 Dec: Garrett banned 'dock grit' and 'sold as a pair' (21 Nov); no line in its place
+        v["lines"] = F2_LINES
     if v["id"].startswith("F3"): v["shots"], v["lines"] = F3_SHOTS, F3_LINES
     if v["id"].startswith("F5"): v["shots"], v["lines"] = F5_SHOTS, F5_LINES
 for v in VIDEOS:
@@ -143,9 +143,9 @@ VIDEOS_1111 = [
          shots=[BARE,
                 ("g03", 2.0, (0.55, 0.60, 1.18, 1.10, 0), "SHOW YOUR PATRIOTISM.", None),
                 ("g04", 2.0, (0.45, 0.35, 1.00, 1.07, 0), "SLIPS ON IN SECONDS, NO TOOLS.", None),
-                ("g02", 2.0, (0.38, 0.55, 1.00, 1.00, 0.12), "KEEPS DOCK GRIT OFF THE HULL.", None),
+                ("g02", 2.0, (0.38, 0.55, 1.00, 1.00, 0.12), None, None),   # RETIRED 11 Dec: Garrett banned 'dock grit' and 'sold as a pair' (21 Nov); no line in its place
                 ("END", 2.8, None, None, None)],
-         lines=[("Show your patriotism.", SRC_CAP), ("slips on in seconds, no tools; keeps dock grit off the hull", SRC_FACT)]),
+         lines=[("Show your patriotism.", SRC_CAP), ("slips on in seconds, no tools", SRC_FACT)]),
     dict(id="G3", title="Make America Great Again (Runway)", caption="reel",
          hook=("MAKE AMERICA GREAT AGAIN.", "APPROVED", "reel caption, captions.md (20 Nov: 'right down to the fenders' dropped)"),
          shots=[("r05", 2.8, (0.30, 0.64, 1.00, 1.08, 0), "HOOK", None),
@@ -177,7 +177,7 @@ if PACK == "2026-11-11":
     OUT = os.path.join(HERE, "2026-11-11", "fenderu")
 
 # ---- banned list (HQ.md section 3 wins over the skill) ------------------------
-BANNED = [r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every marina", r"every parade",
+BANNED = [r"dock[- ]?grit", r"sold as a pair", r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every marina", r"every parade",
           r"matched pair", r"port and starboard", r"\bfly\b", r"flying", r"flies", r"american-made",
           r"made in usa", r"madeinusa", r"full.?wrap", r"show your colors", r"48 ?h", r"limited",
           r"\brun\b", r"when they.re gone", r"paypal", r"venmo", r"cash app", r"stripe", r"\bcard\b",

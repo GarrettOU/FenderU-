@@ -1,5 +1,7 @@
 # Content Studio pack, 11 Nov 2026
 
+> **RETIRED 11 Dec 2026, never post or reuse (files kept):** G2 (shows the banned dock-grit line). Garrett, 21 Nov: "saying dock grit and sold as a pair sounds ridiculous. get rid of all that." Banned everywhere in every form. A reel does not need a line on every frame.
+
 > **Internal document. Never paste from it.** Copy only from the caption blocks.
 
 > **3 Dec 2026 rebuild (Garrett: "clean up the letters. don't say sold as a two pack ... you need to show a bare fender.")** Every on-screen line now breaks evenly (no one-word lines) and the small dash marks are gone from the text bands and end card. "Sold as a 2-pack" is out of every video and caption and is on the banned list. Videos that say bare or plain white fenders now open on real footage of a bare white fender (Kadir Oguzhan, Pexels 35479730: https://www.pexels.com/video/serene-waterscape-with-docked-fishing-boat-35479730/), cropped so no other boat's name or flag shows. The end card still reads "$119 FOR THE TWO-PACK, FREE SHIPPING." (the price line) until Garrett says otherwise.
@@ -58,7 +60,7 @@ These are verbatim from `marketing/captions.md`. TikTok and Instagram get 5 hash
 | Video | File | Hook on screen (first 2.8 s) | Hook status | Rest of the on-screen text (source) | Caption | Song (in the app) | Photos |
 |---|---|---|---|---|---|---|---|
 | **G1** | `fenderu/G1/G1.mp4` | THEY HAVEN'T SEEN THESE YET. | **APPROVED** (P1, 6 Nov) | MARINE-GRADE NEOPRENE, FLAG PRINT. / SHOW YOUR PATRIOTISM. / FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. (captions.md) | Reel | Ain't Seen Nothin' Yet | g03, g04, g01, g02 (real) |
-| **G2** | `fenderu/G2/G2.mp4` | BARE FENDERS ARE A WASTED OPPORTUNITY. | **APPROVED** (P2, 6 Nov) | SHOW YOUR PATRIOTISM. (captions.md) / SLIPS ON IN SECONDS, NO TOOLS. / KEEPS DOCK GRIT OFF THE HULL. (approved facts) | Photo | Life Is a Highway | bare-fender footage (Pexels 35479730), then g03, g04, g02 (real) |
+| **G2** | `fenderu/G2/G2.mp4` | BARE FENDERS ARE A WASTED OPPORTUNITY. | **APPROVED** (P2, 6 Nov) | SHOW YOUR PATRIOTISM. (captions.md) / SLIPS ON IN SECONDS, NO TOOLS. / [banned line removed 11 Dec] (approved facts) | Photo | Life Is a Highway | bare-fender footage (Pexels 35479730), then g03, g04, g02 (real) |
 | **G3** | `fenderu/G3/G3.mp4` | MAKE AMERICA GREAT AGAIN. | **APPROVED** (captions.md reel line; rebuilt 25 Nov after the 20 Nov ban on "right down to the fenders") | MARINE-GRADE NEOPRENE. / UV PROTECTED, WATERPROOF, SALT-RESISTANT. / FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. (captions.md) | Reel | Calling Me from Miami | Runway 05, 02, 03 + g03. **AI label on** |
 | **G4** | `fenderu/G4/G4.mp4` | PLAIN WHITE FENDERS ON A MAGA BOAT? | **APPROVED** (P5, 6 Nov) | MAGA FENDER COVERS / MARINE-GRADE NEOPRENE, FLAG PRINT. / FITS STANDARD 8.5" x 26" CYLINDRICAL FENDERS. (captions.md) / SLIPS ON IN SECONDS, NO TOOLS. (approved facts) | Group | Lose Yourself (instrumental) | bare-fender footage (Pexels 35479730), then g04, g01, g03 (real) |
 | **G5** | `fenderu/G5/G5.mp4` | BOAT DADS ARE HARD TO BUY FOR. | **APPROVED** (P6, 6 Nov) | MAGA FENDER COVERS / MARINE-GRADE NEOPRENE, FLAG PRINT. / QUESTIONS WELCOME. (captions.md) / IF IT DOESN'T FIT, HE'LL TAKE THE RETURN. (approved facts) | Photo | It Ain't Me | g01, g04, g03, g02 (real) |

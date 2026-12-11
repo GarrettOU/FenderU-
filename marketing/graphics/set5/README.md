@@ -16,7 +16,7 @@ Garrett, 9 Dec 2026, 1:19 am CT: "i need you to create new reels and photos that
 | 4 | 04-photo-offer.jpg | Photo offer | p04 | WE PAY $20 FOR GREAT BOAT PHOTOS. · FENDERU.COM (his 9 Dec line #3, "just the bold print"; nothing else on the image) | no (his own words, 9 Dec) |
 | 5 | 05-marine-grade-neoprene.jpg | Material | p06 | MARINE-GRADE NEOPRENE · UV PROTECTED · WATERPROOF · SALT-RESISTANT · DRAWSTRINGS AT BOTH ENDS · $119 · FREE SHIPPING | no |
 | 6 | 06-make-america-great-again.jpg | The line | p05 | MAKE AMERICA GREAT AGAIN · MARINE-GRADE NEOPRENE · FLAG PRINT · $119 · FREE SHIPPING | no |
-| 7 | 07-keeps-dock-grit-off.jpg | Protection | p04 | KEEPS DOCK GRIT OFF THE HULL. · MAGA FENDER COVERS · $119 · FREE SHIPPING | no |
+| 7 | 07-keeps-dock-grit-off.jpg | **RETIRED 11 Dec**: banned line, never use. File kept. | p04 | (banned line) | no |
 | 8 | 08-show-your-patriotism.jpg | The line | p04 + p05 | SHOW YOUR PATRIOTISM. · $119 · FREE SHIPPING · FENDERU.COM | no |
 
 ## Where each one goes
@@ -97,17 +97,7 @@ fenderu.com
 
 #maga #boatlife #lakelife #boating #americafirst #patriot
 
-**7 · 07-keeps-dock-grit-off.jpg**
-
-Keeps dock grit off the hull.
-
-MAGA fender covers — marine-grade neoprene. Fits standard 8.5" x 26" cylindrical fenders.
-
-$119 for the two-pack, shipping included.
-
-fenderu.com
-
-#boatlife #marina #dockday #boating #boatgear #americafirst
+**7 · 07-keeps-dock-grit-off.jpg**: RETIRED 11 Dec. Garrett banned "dock grit" (21 Nov). No caption; never post.
 
 **8 · 08-show-your-patriotism.jpg**
 

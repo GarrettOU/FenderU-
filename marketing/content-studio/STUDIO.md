@@ -146,3 +146,11 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 - No Canva for photos, ever. Canva Pro is a no; never ask.
 - No AI scene generation and no AI stretching (generative expand or fill) of boat photos.
 - The older Runway originals stay under his 9 Dec word. He reads AI scenes as fake, though, so every picture in a pack must hold up next to a real photo. When unsure, use his real cover photos (p04, p05, p06).
+
+**11 Dec, "dock grit" and "sold as a pair" are banned everywhere.** Garrett, 21 Nov, 9:54 am CT (verified by SI Head in the fenderu chat record): "you know, you don't have to say something on every frame of a reel. saying dock grit and sold as a pair sounds ridiculous. get rid of all that. Sell the product. be smart. ask your SI how to do that, but quit making up stupid sayings like dock grit." Then: "fix those reels. sound patriotic and pro america" and "this goes for everything FenderU related going forward. everything. #SI".
+- Both phrases, in every form, are on `BANNED` in `build_studio.py`.
+- A reel does not need a line on every frame. No new line goes in their place.
+- Retired, never post or reuse (the files are kept): F2-B, F5-A and F5-B (2026-11-09); G2 (2026-11-11); R1, R2, R4 and carousel slide C1-3 (`marketing/content/2026-11-18/`); set 5 photo 07.
+- The line came out of `build_studio.py`, `content/2026-11-18/build.py` and `make_set5.py`, and out of the set 5 and pack READMEs. `captions.md` never had it.
+
+**11 Dec, no paying for photos.** Garrett answered "No" (8:16 am CT) to paying boat owners and dealers for photos. Packs build from his real cover photos only (p04, p05, p06).
