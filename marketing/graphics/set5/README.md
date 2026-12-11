@@ -4,16 +4,16 @@ Garrett, 9 Dec 2026, 1:19 am CT: "i need you to create new reels and photos that
 
 **One file per post, 1080 x 1350 (4:5).** The same JPEG goes to all three places unchanged: Instagram feed (full 4:5), Facebook Page feed (full), TikTok photo post (shown with a thin letterbox top and bottom). Built by `marketing/make_set5.py` from the real photos p04, p05 and p06 only (crop, scale, light unsharp; nothing redrawn, no AI scene, no person, no bare fender). New layouts, none of the 24 in the daily rotation.
 
-**Rules checked:** $119 for the two-pack, free shipping, the only price. No "sold as a 2-pack", "right down to", "the pair", "elastic top", "edge to edge", "every dock", "show your colors", "made in USA", "protect what you love", "Questions welcome", no shipping timing or origin, no date or countdown. No photo of Garrett.
+**Rules checked:** $119 for the two-pack, free shipping, the only price. No "$20 back for a real photo" or "$20 for real photos" (Garrett, 9 Dec: "dont say $20 for real photos"), no "sold as a 2-pack", "right down to", "the pair", "elastic top", "edge to edge", "every dock", "show your colors", "made in USA", "protect what you love", "Questions welcome", no shipping timing or origin, no date or countdown. No photo of Garrett.
 
-**Needs his yes before anything posts:** the destination and the full caption of each item. Every line on the images and in the captions is copy he already approved or that is live on fenderu.com (the gift line and the first-20 offer wording are the site's own).
+**Needs his yes before anything posts:** the destination and the full caption of each item. Every line on the images and in the captions is copy he already approved or that is live on fenderu.com; the gift line is the site's own, and the photo-offer line is his, 9 Dec 2026: "WE PAY $20 FOR GREAT BOAT PHOTOS." (bold line only, no price on that one).
 
 | # | File | Sells | Photo | On the image | New line? |
 |---|---|---|---|---|---|
 | 1 | 01-price-first.jpg | Price | p04 | $119 · FOR THE TWO-PACK · FREE SHIPPING · FENDERU.COM | no |
 | 2 | 02-fit-six-brands.jpg | Fit | p05 | FITS STANDARD 8.5" x 26" FENDERS · the six brands · SLIPS ON IN SECONDS · NO TOOLS · DRAWSTRINGS AT BOTH ENDS · $119 · FREE SHIPPING | no |
 | 3 | 03-gift-for-boaters.jpg | Gift | p06 | CHRISTMAS GIFT FOR THE BOAT DAD. · MAGA FENDER COVERS · $119 · FREE SHIPPING | no (the line is live on fenderu.com) |
-| 4 | 04-photo-offer.jpg | First-20 photo offer | p04 | FIRST 20 CUSTOMERS · $20 BACK · FOR A REAL PHOTO · $119 · FREE SHIPPING | no (the site's own wording) |
+| 4 | 04-photo-offer.jpg | Photo offer | p04 | WE PAY $20 FOR GREAT BOAT PHOTOS. · FENDERU.COM (his 9 Dec line #3, "just the bold print"; nothing else on the image) | no (his own words, 9 Dec) |
 | 5 | 05-marine-grade-neoprene.jpg | Material | p06 | MARINE-GRADE NEOPRENE · UV PROTECTED · WATERPROOF · SALT-RESISTANT · DRAWSTRINGS AT BOTH ENDS · $119 · FREE SHIPPING | no |
 | 6 | 06-make-america-great-again.jpg | The line | p05 | MAKE AMERICA GREAT AGAIN · MARINE-GRADE NEOPRENE · FLAG PRINT · $119 · FREE SHIPPING | no |
 | 7 | 07-keeps-dock-grit-off.jpg | Protection | p04 | KEEPS DOCK GRIT OFF THE HULL. · MAGA FENDER COVERS · $119 · FREE SHIPPING | no |
@@ -65,7 +65,9 @@ fenderu.com
 
 **4 · 04-photo-offer.jpg**
 
-The first 20 customers get $20 back for a real photo of the covers on your boat. Email it to info@fenderu.com.
+We pay $20 for great boat photos.
+
+Send a photo of the covers on your boat to info@fenderu.com. If I can use it on the website, I'll pay you $20.
 
 MAGA fender covers — marine-grade neoprene. $119 for the two-pack, free shipping.
 

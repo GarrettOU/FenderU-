@@ -4,9 +4,10 @@ post that works unchanged on Instagram (feed 4:5), Facebook (feed) and TikTok
 
 Only the three real photos p04, p05 and p06 (marketing/src), untouched apart
 from crop, scale and a light unsharp. No AI scene, no redraw, no person.
-Every line on an image is copy already approved, except the three lines the
-Head asked for on 9 Dec (gift, the first-20 photo offer); those are marked
-NEW in set5/README.md and need Garrett's yes before the file posts.
+Every line on an image is copy already approved or live on fenderu.com; the
+photo-offer line is Garrett's own, 9 Dec 2026: "WE PAY $20 FOR GREAT BOAT
+PHOTOS." (bold line only). "$20 back for a real photo" and "$20 for real
+photos" are banned (Garrett, 9 Dec).
 
 Usage: python3 marketing/make_set5.py
 """
@@ -140,19 +141,14 @@ def s03_gift():
 
 # ---------------------------------------------------------------- 04 offer
 def s04_offer():
-    """p04 wide on top, navy offer panel. NEW wording, needs his yes."""
-    c = Image.new("RGB", (W, H), NAVY)
-    c.paste(fit(photo("p04"), W, 700, fx=0.55, fy=0.6), (0, 0))
+    """p04 full-bleed, Garrett's line #3 as the only text (9 Dec: "just the bold print")."""
+    c = fit(photo("p04"), W, H, fx=0.55, fy=0.45)
+    c = shade(c, 780, H, 0.9)
     d = ImageDraw.Draw(c)
-    stripe(d, 72, 740, 1.2)
-    track(d, (72, 758), "FIRST 20 CUSTOMERS", font("500Medium", 34), WHITE, 5)
-    big = font("700Bold", 140)
-    d.text((66, 800), "$20 BACK", font=big, fill=WHITE, anchor="la")
-    bottom = d.textbbox((66, 800), "$20 BACK", font=big, anchor="la")[3]
-    track(d, (72, bottom + 16), "FOR A REAL PHOTO", font("500Medium", 42), WHITE, 3)
-    d.line([(72, 1130), (W - 72, 1130)], fill=(70, 100, 170), width=2)
-    track(d, (72, 1168), "$119  ·  FREE SHIPPING", font("500Medium", 36), WHITE, 4)
-    wordmark(d, W - 72, 1173, align="right")
+    stripe(d, 72, 930, 1.2)
+    track(d, (72, 950), "WE PAY $20 FOR", font("700Bold", 104), WHITE, 3)
+    track(d, (72, 1068), "GREAT BOAT PHOTOS.", font("700Bold", 104), WHITE, 3)
+    wordmark(d, 72, 1250)
     save(c, "04-photo-offer.jpg")
 
 
