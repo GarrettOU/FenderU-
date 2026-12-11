@@ -94,7 +94,7 @@ prices are left out on purpose.
 | Push | Count | Result on record |
 |---|---|---|
 | Marina and parade emails, 15 Sept to 6 Oct | 26 | Link was broken in all of them. One marina took a free sample and passed (covers too big for its smaller fenders). Two declined. |
-| Parade organizers and county GOP groups, 28 Oct to 8 Nov (one free sample offered) | 35 | No reply recorded in the outreach log. No sample requested. |
+| Parade organizers and county GOP groups, 28 Oct to 8 Nov (one free sample offered) | 35 | No reply recorded in the outreach log. The SI Head reports one reply on 30 Oct, a polite no from a county party chairman (no budget, happy to refer). My own mailbox search on 11 Dec did not find that message, so it is not confirmed by me. No sample requested. |
 | Patriotic retailers, 28 Oct (United States Flag Store, US Patriot Colors, Gadsden and Culpeper, We The People Pigeon Forge, Trump Store) | 5 | No reply recorded. |
 | Orders from all of it | | 0 |
 
@@ -164,7 +164,7 @@ notice.
 |---|---|---|---|---|---|
 | 1 | Kansas City Boat & Fishing Show (RJ Promotions) | Jan 7 to 10, Bartle Hall | Organizer says 12,000 to 15,000 | 10x10 commercial booths listed; insurance proof required | Show manager's email on the exhibitor page; online application |
 | 2 | Overland Park Boat Show (Lake of the Ozarks Marine Dealers Assn) | Feb 18 to 21, Overland Park Convention Center | Not stated | Exhibitors look to be association members; it has a "Boat Accessories" member class. Non-member rule not stated. | Director's email on site |
-| 3 | Lake Life Expo, Springfield MO | Feb 5 to 7, Springfield Expo Center | Not stated | "Now reserving space" | info email on site |
+| 3 | Lake Life Expo, Springfield MO | Feb 5 to 7, Springfield Expo Center | Not stated | "Now reserving space" | Named mailbox on its home page |
 | 4 | Tulsa Boat, Sport & Travel Show | Feb 1 to 7, Expo Square | Not stated | Form offers 10x10. Seven days of staffing. | Executive director's email |
 | 5 | Wichita Boat, Fishing & Outdoor Show (RJ) | Feb 5 to 7, Century II | Not stated | Same RJ application | RJ show manager |
 | 6 | St. Louis (Feb 19 to 21), Topeka (Feb 19 to 21), Springfield (Feb 26 to 28), all RJ | | | Same RJ application | RJ show manager |
@@ -218,8 +218,8 @@ The ten, strongest first:
 | 6 | Flags by the Dozen, footer email | Store | A | MAGA boat fender covers for your store |
 | 7 | Trump Store of Panama City, store email | Store | A | MAGA boat fender covers for your store |
 | 8 | Great Lakes Marine Marketing, email on its contact page (swapped in 11 Dec for Gulf Atlantic Marketing, whose site stopped loading) | Rep | B | New line: MAGA boat fender covers |
-| 9 | Lake Life Expo, info address | Show | C3 | Booth at Lake Life Expo |
-| 10 | The MAGA Mall, contact form | Store | A | MAGA boat fender covers for your store |
+| 9 | Lake Life Expo, named mailbox on its home page | Show | C3 | Booth at Lake Life Expo |
+| 10 | I Love My Freedom, support email (swapped in 11 Dec for The MAGA Mall, which publishes a form and a phone number only) | Store | A | MAGA boat fender covers for your store |
 
 Rebuilt 11 Dec from the emails the owner approved and sent between 28 Oct and
 8 Nov (branch claude/maga-outreach). Lines marked **[sent before]** are lifted
@@ -399,7 +399,7 @@ ones in Step 3, unchanged.
 | 5 | Stuart Boat Show, Florida | Show | stuartboatshow.com: "January 15-17, 2027" | Show manager's email on its contact page | C |
 | 6 | Jacksonville Boat Show (North Florida Marine Association; not the Jacksonville Light Boat Parade, which declined) | Show | boatjax.com: "JANUARY 22 - 24, 2027", "apply to be an exhibitor" | Association contact email | C |
 | 7 | SGL Sales & Marketing | Rep group | sglmarketing.com: "Since 1958 ... manufacturer's representatives in the Midwest and Great Lakes Region", "© 2026" | info email on the page | B |
-| 8 | I Love My Freedom | Store | ilovemyfreedom.com: live shop, "© 2026" | Support email on the page | A |
+| 8 | (I Love My Freedom moved to the first ten on 11 Dec; this slot is empty) | | | | |
 | 9 | Proud Patriots | Store | proudpatriots.com: live shop selling 2027 Trump calendars | Support email | A |
 | 10 | Ultimate Flags | Store | ultimateflags.com: live, "1997-2026", Trump Flags and boat flag categories | Sales email | A |
 
