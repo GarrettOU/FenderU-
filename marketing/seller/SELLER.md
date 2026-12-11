@@ -82,3 +82,233 @@ Plain covers outsell the flag print about 50 to 1 by review count. The flag
 
 $119 confirmed on FenderU.com and in the TikTok bio. No other price seen
 anywhere today. eBay and TikTok Shop prices could not be read.
+
+## Step 2. Who can sell them (11 Dec 2026)
+
+"Opened" means the organization's own page was read today. Anything else is
+marked. Nobody was contacted and no form was submitted. Booth and membership
+prices are left out on purpose.
+
+### What has already been tried, and what it produced
+
+| Push | Count | Result on record |
+|---|---|---|
+| Marina and parade emails, 15 Sept to 6 Oct | 26 | Link was broken in all of them. One marina took a free sample and passed (covers too big for its smaller fenders). Two declined. |
+| Parade organizers and county GOP groups, 28 Oct to 8 Nov (one free sample offered) | 35 | No reply recorded in the outreach log. No sample requested. |
+| Patriotic retailers, 28 Oct (United States Flag Store, US Patriot Colors, Gadsden and Culpeper, We The People Pigeon Forge, Trump Store) | 5 | No reply recorded. |
+| Orders from all of it | | 0 |
+
+Lesson: a cold email to a group that does not sell things does not move covers.
+The names below are sellers (stores, shows, reps), and none has had a FenderU
+email. The five retailers above, Patriot Depot, Blue Water Supply and Captain's
+Locker are left off because they were already written to. Declined and closed
+names stay off.
+
+### a. Stores that sell Trump and MAGA merchandise
+
+No store opened has a "sell us your product" page. Most stock is under $30.
+No multi-store Trump chain is still running.
+
+| # | Store | Opened | Size | Why it fits | How it is reached |
+|---|---|---|---|---|---|
+| 1 | Trump Super Store, trumpsuperstore.com | Yes | 2 stores on the South Carolina coast plus online, 783 products | Already sells a "Boaters for Trump" item and car flags. Press reports the owner wants out by end of 2027. | shop@trumpsuperstore.com (published) |
+| 2 | Flags by the Dozen / Ruffin Flag Co., flagsbythedozen.com | Yes | 2,750+ products | The one seller with a real Trump boat flag line (12x18 boat flags at $17.76). It is a flag maker; no sign it buys outside goods. | Email in site footer, phone |
+| 3 | The MAGA Mall, themagamall.com | Yes (no product page would load) | Says it wholesales to retailers across the country | Supplies the remaining independent Trump stores. Sells its own designs. | Contact form on site |
+| 4 | Trump Store of Panama City, trumpstoreofpanamacity.com | Yes | 1 store, 240 products | Gulf boating town, owner-run. No boat items seen. | Published store email, contact form |
+| 5 | Trump Store Branson, trumpstorebranson.com | Yes | 1 store | The only confirmed store near Table Rock Lake. No online shop. | Phone or walk-in only |
+| 6 | I Love My Freedom, ilovemyfreedom.com | Yes | 952 products | Large online patriot store. No boat items. Its wholesale page is for stores buying from it. | Support email |
+| 7 | Proud Patriots, proudpatriots.com | Yes | 561 products | Collectibles. No boat items. | Support email |
+| 8 | Ultimate Flags, ultimateflags.com | Yes | Has Trump Flags and Boat Flags categories | Flag buyers with boats. | Sales email |
+| 9 | Teresas Trump Shop, Lake Ozark MO | Facebook header only | 424 followers | Only Lake of the Ozarks lead. Not confirmed open. | Walk-in |
+
+Not found at all: a Trump store at Lake Havasu, Grand Lake, Texoma, Eufaula,
+Conroe, Travis, Jupiter, Fort Myers, Destin or The Villages.
+
+### b. Facebook groups and pages
+
+**Not verified.** Facebook shows only a login screen to this environment, so no
+member count, privacy setting or sale-post rule below was read on the page
+itself. Counts are from search snippets or news stories, and most Trump parade
+numbers are from 2020.
+
+| Group or page | Count and source | Note |
+|---|---|---|
+| Lake of the Ozarks Shootout (page) | about 127,000, search snippet | Performance boat crowd |
+| Lake Havasu Powerboat Club (page) | 16,007, search snippet | |
+| Lake Norman Boaters (group) | nearly 15,000, travel blog Oct 2026 | |
+| Conley Bottom Family Page, Lake Cumberland | 7,300+, lake site | |
+| Table Rock Lake Powerboats (group) | 3,000+, Speed on the Water Dec 2025 | |
+| Boaters For Trump New York (page) | 5,624, search snippet | No 2025 or 2026 activity seen |
+| Louisiana Boaters For Trump (page) | 1,105, search snippet | |
+| Boaters for Trump, national group | 14,500 in 2020, news | Current state unknown |
+| Mississippi Boaters for Trump | 10,000+ in 2020, news | Current state unknown |
+
+Only Trump boat parade confirmed for 2026: Jupiter FL, June 14 (TV news story
+and an event listing, both opened). None announced for 2027 yet. Group posts
+can only be made by hand from a Facebook account; no tool can post to groups.
+
+### c. TikTok Shop affiliate creators
+
+**Blocked.** The affiliate creator search needs a TikTok Shop connected with a
+live product, and none is connected. Three boating creators named in trade
+roundups were read on TikTok directly: Amber Torrealba 1.6M followers (water
+sports, not boat owners), Lake of the Ozarks 43.6K, Maria Shelton 45K
+(lifestyle). No Trump-boating creator account was found. Not a route today.
+
+### d. Boat shows, January to March 2027
+
+All opened on the organizer's own site. No page shows a deadline or a sold-out
+notice.
+
+| # | Show | Dates and place | Crowd | Small vendors | Reached through |
+|---|---|---|---|---|---|
+| 1 | Kansas City Boat & Fishing Show (RJ Promotions) | Jan 7 to 10, Bartle Hall | Organizer says 12,000 to 15,000 | 10x10 commercial booths listed; insurance proof required | Show manager's email on the exhibitor page; online application |
+| 2 | Overland Park Boat Show (Lake of the Ozarks Marine Dealers Assn) | Feb 18 to 21, Overland Park Convention Center | Not stated | Exhibitors look to be association members; it has a "Boat Accessories" member class. Non-member rule not stated. | Director's email on site |
+| 3 | Lake Life Expo, Springfield MO | Feb 5 to 7, Springfield Expo Center | Not stated | "Now reserving space" | info email on site |
+| 4 | Tulsa Boat, Sport & Travel Show | Feb 1 to 7, Expo Square | Not stated | Form offers 10x10. Seven days of staffing. | Executive director's email |
+| 5 | Wichita Boat, Fishing & Outdoor Show (RJ) | Feb 5 to 7, Century II | Not stated | Same RJ application | RJ show manager |
+| 6 | St. Louis (Feb 19 to 21), Topeka (Feb 19 to 21), Springfield (Feb 26 to 28), all RJ | | | Same RJ application | RJ show manager |
+| 7 | OKC Boat & RV Show | Jan 15 to 17, State Fairgrounds | Not stated | No exhibitor page | Agency email on contact page |
+| 8 | Houston Boat Show | Jan 27 to 31, NRG Center | 50,000+ | "Marine Accessories" is a category | Contact form |
+| 9 | DTX Boat Show, Dallas (new) | Mar 18 to 21 | Not stated | Request-information form | NMMA contact |
+| 10 | Florida: Stuart Jan 15 to 17 (22,000+), Jacksonville Jan 22 to 24, Miami Feb 10 to 14 (100,000+), Palm Beach Mar 17 to 21 (55,000+), Orlando Mar 12 to 14 | | | Accessory vendors taken | Organizer contacts on each site |
+
+A show needs money for the booth and a person at the table every day. It is
+also the only route here where thousands of boat owners see and handle the
+covers in person.
+
+### e. Independent rep groups
+
+No rep group opened lists a patriotic category, and none carries a fender cover
+line by name. The National Marine Representatives Association (nmraonline.org,
+opened) has a free public directory of 25 groups, and a paid manufacturer
+membership that emails every rep group the maker's details and the territories
+wanted.
+
+| # | Group | Opened | Territory | Lines now | Size | Reached through |
+|---|---|---|---|---|---|---|
+| 1 | Haimes Coleman Group, haimescolemangrp.com | Yes | Florida first, plus GA, the Carolinas, TN, KY, AR, MS, MO, LA, OK, TX | Dockedge, SeaDog, TACO, Airhead | 11 field reps, 25+ years | reps@ address on site |
+| 2 | Waters & David Co., watersanddavid.com | Yes | AL, AR, FL Panhandle, LA, MS, MO, OK, TX | Taylor Made Products, Taco Marine, Dometic | 3 partners, about 23 lines, since 1981 | Partner emails on site |
+| 3 | Gulf Atlantic Marketing, gulfatl.net | Yes | Southeast and Gulf, incl. KS, MO, OK, TX | Categories only | 4 field reps, 45+ years | Its "New Opportunities" contact |
+| 4 | Great Lakes Marine Marketing | Yes | Great Lakes plus MO, KS | Mustang Survival, TACO | 5 people | Email and form |
+| 5 | SGL Sales & Marketing | Yes | Midwest and Great Lakes | Taylor Made, Star brite, Moeller | 44 vendors, since 1958 | info email |
+| 6 | Inland Marketing Associates | Yes | Midwest incl. KS, MO; one rep in Kansas | Categories only | 3 reps | Rep emails. Its site says it avoids lines that need pioneering. |
+| 7 | Midwest Outdoor Marketing | No (site error) | Midwest; reported at Lake of the Ozarks | | | Unverified |
+| 8 | Gift side: The Link Companies (90+ salespeople, Dallas and Atlanta showrooms, vendor form), Nesbitt Associates (resort and souvenir shops), Ivystone/OneCoast (175+ reps) | Yes | National | Gift and resort lines | | Vendor forms |
+
+Faire could not be opened, so whether it has a Trump or patriotic category is
+not verified.
+
+## Step 3. The ask, ready to send
+
+Drafts only. Nothing was sent. Each goes once, to an address the business
+publishes, with no follow-up if there is no answer. Every product sentence is
+from the approved facts. If anyone asks about bulk, the only reply is to
+collect how many, where it ships, and who to invoice and how they pay.
+
+The ten, strongest first:
+
+| # | Who | Kind | Message | Subject |
+|---|---|---|---|---|
+| 1 | Kansas City Boat & Fishing Show, show manager | Show | C1 | Booth at the Kansas City Boat & Fishing Show |
+| 2 | Trump Super Store, shop@ address | Store | A | MAGA boat fender covers for your store |
+| 3 | Haimes Coleman Group, reps@ address | Rep | B | New line: MAGA boat fender covers |
+| 4 | Waters & David Co., partner for Oklahoma and north Texas | Rep | B | New line: MAGA boat fender covers |
+| 5 | Overland Park Boat Show, association director | Show | C2 | Exhibiting at the Overland Park Boat Show |
+| 6 | Flags by the Dozen, footer email | Store | A | MAGA boat fender covers for your store |
+| 7 | Trump Store of Panama City, store email | Store | A | MAGA boat fender covers for your store |
+| 8 | Gulf Atlantic Marketing, New Opportunities contact | Rep | B | New line: MAGA boat fender covers |
+| 9 | Lake Life Expo, info address | Show | C3 | Booth at Lake Life Expo |
+| 10 | The MAGA Mall, contact form | Store | A | MAGA boat fender covers for your store |
+
+### Message A, stores
+
+```
+Hello,
+
+FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print.
+
+Two covers in every order. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.
+
+$119 for the two-pack, free shipping, UPS with tracking. 30-day returns. American-owned and operated.
+
+Photos of the covers on boats are at
+
+FenderU.com
+
+I would like to send you one sample two-pack, free, so you can see it in your store. Where should it go?
+
+Thank you,
+FenderU
+```
+
+### Message B, rep groups
+
+```
+Hello,
+
+FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print.
+
+Two covers in every order. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.
+
+$119 for the two-pack, free shipping, UPS with tracking. 30-day returns. American-owned and operated.
+
+Photos of the covers on boats are at
+
+FenderU.com
+
+Are you taking on new lines? If so, I would like to send you one sample two-pack, free. Where should it go?
+
+Thank you,
+FenderU
+```
+
+### Message C1, Kansas City Boat & Fishing Show
+
+```
+Hello,
+
+FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
+
+FenderU.com
+
+Is a 10x10 commercial booth still open for January 7 to 10 at Bartle Hall? If so, please send what you need from me to apply.
+
+Thank you,
+FenderU
+```
+
+### Message C2, Overland Park Boat Show
+
+```
+Hello,
+
+FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
+
+FenderU.com
+
+Can a boat accessory seller exhibit at the Overland Park Boat Show, February 18 to 21? If so, please send what you need from me to apply.
+
+Thank you,
+FenderU
+```
+
+### Message C3, Lake Life Expo
+
+```
+Hello,
+
+FenderU sells marine-grade neoprene boat fender covers with an American flag and MAGA print. Photos of the covers on boats are at
+
+FenderU.com
+
+Is booth space still open for February 5 to 7 at the Springfield Expo Center? If so, please send what you need from me to apply.
+
+Thank you,
+FenderU
+```
+
+Open points on the drafts: the sentences that are not product facts ("Are you
+taking on new lines?", "Where should it go?", the booth questions) are plain
+asks written for these drafts and need the owner's yes like any new line. The
+show messages commit to nothing; a booth itself is a spend only he can approve.
