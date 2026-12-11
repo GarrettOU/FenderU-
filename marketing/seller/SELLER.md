@@ -345,8 +345,14 @@ mailbox search for the ten domains found no earlier mail. Replaced: 0.
 | The MAGA Mall | themagamall.com | Live, "© 2026". No product page would load. |
 | Haimes Coleman Group | haimescolemangrp.com | "featured at IBEX 2026", "© 2026" |
 | Waters & David Co. | watersanddavid.com | Live, "Since 1981". Footer reads "Copyright 2022". |
-| Gulf Atlantic Marketing | gulfatl.net | Read once earlier today; three later tries returned an error. Not re-confirmed. |
-| Lake Life Expo | lakelifeexpo.com | Read once earlier today (Feb 5 to 7, 2027, Springfield Expo Center); three later tries returned an error. Dates not re-confirmed. |
+| Gulf Atlantic Marketing | gulfatl.net | Read once earlier today; four later tries over an hour returned an error. Not re-confirmed. Swap for Great Lakes Marine Marketing unless it comes back. |
+| Lake Life Expo | lakelifeexpo.com | Re-opened 16:10 UTC: "2027 LAKE LIFE EXPO, February 5-7", "© 2026". Confirmed. |
 
 Standbys if the last two stay unconfirmed: Great Lakes Marine Marketing (rep,
 covers Missouri and Kansas) and the Tulsa Boat, Sport & Travel Show (Feb 1 to 7).
+
+Standbys re-opened 16:10 UTC, both confirmed: Great Lakes Marine Marketing
+(greatlakesmarinemarketinginc.com: "Since 1981", territory "Ohio, Indiana,
+Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
+"© 2026") and the Tulsa Boat, Sport & Travel Show (tulsaboatshow.com: "February
+1 - 7, 2027", exhibitor application open).
