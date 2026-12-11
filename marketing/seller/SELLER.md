@@ -372,3 +372,7 @@ Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
   with rows of small numbered booths in the 300 to 600 range between them.
   The plan's text does not say which small booths are still unsold, so open
   space stays unconfirmed until the organizer answers.
+- 19:10 UTC, 11 Dec. No sale mail. Retried gulfatl.net and the Lake Life Expo
+  exhibitor page: both still return an upstream error from this environment.
+  Gulf Atlantic stays swapped out; Lake Life Expo's dates stand on the home
+  page read at 16:10, and its booth terms remain unread by me.
