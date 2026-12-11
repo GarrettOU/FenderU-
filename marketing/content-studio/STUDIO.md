@@ -154,3 +154,39 @@ Future runs: read this first, then `fenderu-standing-rules`, HQ.md §3, `marketi
 - The line came out of `build_studio.py`, `content/2026-11-18/build.py` and `make_set5.py`, and out of the set 5 and pack READMEs. `captions.md` never had it.
 
 **11 Dec, no paying for photos.** Garrett answered "No" (8:16 am CT) to paying boat owners and dealers for photos. Packs build from his real cover photos only (p04, p05, p06).
+
+## Reel quality review (11 Dec 2026)
+
+Garrett, 11 Dec, 8:30 am CT, to SI Head: "the term dock grits wasn't the biggest issue, the quality of the reels was. understand that." Reel quality now comes ahead of quantity and ahead of the Wednesday schedule.
+
+### What makes our reels since 18 Nov look cheap (seen as a stranger scrolling)
+
+1. **The same three stills, again and again.** Every pack is cut from p04, p05 and p06: one boat, one dock, one afternoon. After two reels a viewer has seen everything. "Both reels show the same images" is still true of R, G, H, T, U, V and W.
+2. **A slideshow, not a video.** Slow push-ins, pans and whip-pans on still photos read as a template. Nothing in the frame moves: no water, no flag, no hands, no boat.
+3. **A line on every frame.** There are three or four text bands per reel, mostly spec-sheet facts (neoprene, UV, 8.5 x 26). That is a listing read aloud, not an ad, and it is not patriotic or pro-America in feel.
+4. **Soft pictures.** p04 and p05 are 1200x675, blown up 1.6x to 2x for 9:16, so the covers and the text both look soft on a phone.
+5. **Things that look fake.** The Runway and AI scenes (W pack), the generative-expand stretches (deleted) and stock Pexels boats that never show the product. Garrett reads all of it as fake.
+6. **Template graphics.** Grey boxes, a drawn button, price tags. Silent files with the song chosen afterward, so the cuts never land on the beat.
+
+### The bar: a reel leaves the Studio only if all of these are true
+
+1. Real footage or real photos of the real cover only. Nothing AI-made, AI-stretched, pasted or Canva-made, and no stock boats.
+2. The product is clear and sharp in the first second, in frame 1.
+3. Something real moves: water, flag, hands, the boat. A still with a zoom does not count as a reel.
+4. Few words or none: one short patriotic line at most, plus FENDERU.COM at the end. No spec list, no price, nothing from the banned list.
+5. Patriotic and pro-America in feel: the flag, the lake, American boating.
+6. Sharp at phone size. Nothing upscaled past about 1.2x.
+7. No two reels in a batch share their opening shot, and no reel repeats a shot already posted.
+8. SI Head reviews it against this bar before it goes to the fenderu chat. If it fails, it is not delivered. Fewer and better.
+
+**Can his three stills alone clear the bar?** No. They can make one good photo post each, or at most one short motion piece, but not reels that hold a scroll week after week. Rule 3 can't be met, and rule 7 can't be met for long.
+
+**The real footage needed** (his own modern boat, shot vertical on a recent phone at 4K, 30 or 60 fps, about 20 minutes in good daylight; no faces unless he agrees):
+1. Hands sliding a cover onto a bare white fender and cinching the drawstring, 10 to 15 s, close.
+2. A slow walk along the hull past two covered fenders, flag in the background.
+3. The boat easing into the slip with the covers hanging, low angle from the dock.
+4. Detail: the print, the drawstring, water beading on the neoprene.
+5. A before-and-after from the same spot: a bare fender, then the covered fender.
+6. The flag moving on the tower or stern with the covers in frame, at golden hour.
+
+One session gives four to six reels that clear the bar.
