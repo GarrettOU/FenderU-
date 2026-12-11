@@ -356,3 +356,13 @@ Standbys re-opened 16:10 UTC, both confirmed: Great Lakes Marine Marketing
 Michigan, Illinois, Kentucky, Wisconsin, Minnesota, Iowa, Missouri and Kansas",
 "© 2026") and the Tulsa Boat, Sport & Travel Show (tulsaboatshow.com: "February
 1 - 7, 2027", exhibitor application open).
+
+## Hourly notes
+
+- 17:10 UTC, 11 Dec. No sale mail. Tulsa Boat, Sport & Travel Show (standby):
+  its published 2026 exhibitor list (tulsaboatshow.com, program pages 3 and 4)
+  includes small non-boat sellers such as Backroad Country Crafts, Creative
+  Carvings LLC and Jack Wills Outdoor Living, so an accessory table fits what
+  the show already takes. Its exhibitor page links a space registration form
+  and asks for event insurance. Lake Life Expo's exhibitor page errored again
+  on this try; its home page (dates) was confirmed at 16:10.
