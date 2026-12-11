@@ -14,7 +14,7 @@ Images are in `listings/images/` (built by `make_listing_images.py` from Garrett
 **Brand:** FenderU
 **Product ID (UPC/GTIN):** needed. Either apply for a GTIN exemption for the FenderU brand in Seller Central, or buy one UPC from GS1 US.
 **Condition:** New
-**Quantity:** 175
+**Quantity:** [quantity]
 **Price:** 119.00. Set the shipping template to **free shipping**. (Amazon doesn't allow price or shipping wording in the title, bullets, description or images, so it lives only in these fields.)
 **SKU:** FENDERU-MAGA-2PK
 
@@ -76,7 +76,7 @@ boat fender covers · fender covers · maga · boat accessories · patriotic boa
 
 **Materials:** neoprene
 **Price:** 119.00
-**Quantity:** 175
+**Quantity:** [quantity]
 **SKU:** FENDERU-MAGA-2PK
 **Shipping:** free shipping, UPS. Etsy requires a processing-time field. **Garrett picks this value**; it's never written into the listing copy.
 **Returns:** accepted, 30 days. Buyer pays return shipping on change of mind.

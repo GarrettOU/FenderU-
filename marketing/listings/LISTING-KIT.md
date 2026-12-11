@@ -19,7 +19,7 @@ Images: `marketing/listings/images/`. The copy-and-paste page for Garrett is the
 - **Shipping:** Free (Done.)
 - **Returns:** Accepted, 30 days, buyer pays return shipping (Set to 30 days, but with you paying return shipping. The site says the buyer pays on a change of mind.)
 - **Country of origin:** Left blank (Done.)
-- **Quantity:** 175
+- **Quantity:** [quantity]
 - **SKU:** FENDERU-MAGA-2PK
 - **Brand:** FenderU
 - **Material:** Neoprene
@@ -94,7 +94,7 @@ American-owned and operated.
 - **Tags:** boat fender covers, fender covers, maga, boat accessories, patriotic boat, pontoon accessories, wake boat, gift for boaters, american flag, neoprene fender, boat bumper cover, lake life, dock accessories (Thirteen tags. Paste them all at once.)
 - **Materials:** neoprene
 - **Price:** 119.00
-- **Quantity:** 175
+- **Quantity:** [quantity]
 - **SKU:** FENDERU-MAGA-2PK
 - **Shipping:** Free shipping, UPS (Etsy also asks for a processing time. You pick it. It never goes in the listing words.)
 - **Returns:** Accepted, 30 days, buyer pays return shipping
@@ -122,7 +122,7 @@ If it doesn't fit, I'll take the return.
 American-owned and operated.
 
 - **Price:** 119.00
-- **Quantity:** 175
+- **Quantity:** [quantity]
 - **Seller SKU:** FENDERU-MAGA-2PK
 - **Package weight and size:** From your last UPS label (I do not have these numbers.)
 - **Shipping:** Free shipping (Fee guides say TikTok now prints the label itself and may pick the carrier, so UPS is not guaranteed here. Check what Seller Center offers before you publish.)
@@ -142,7 +142,7 @@ American-owned and operated.
 - **Search terms:** fender covers boat bumper cover neoprene patriotic maga american flag pontoon wake boat dock accessories gift for boaters 8.5 x 26 cylindrical
 - **Price:** 119.00 (Amazon does not allow price or shipping words in the title, bullets or photos.)
 - **Shipping template:** Free shipping
-- **Quantity:** 175
+- **Quantity:** [quantity]
 - **SKU:** FENDERU-MAGA-2PK
 - **Photos, in order:** 01-main-white, 02-single-white, 03-on-the-boat, 07-detail-photo (The main photo must be on plain white with no text.)
 
