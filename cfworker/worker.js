@@ -268,7 +268,15 @@ export function pageFixes(html) {
     .replace(/<strong>The first 20 customers get \$20 back for a real photo of the covers on your boat\.<\/strong>\s*Email it to info@fenderu\.com and I(['’]|&rsquo;|&#8217;|&#39;)ll send the refund and post the photo right here\./,
       () => `<strong>Send a photo of the covers on your boat to info@fenderu.com.</strong> If I can use it on the website, I'll pay you $20.`)
     .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
-    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "");
+    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "")
+    // Garrett, 21 Nov 2026: "saying dock grit and sold as a pair sounds ridiculous. get rid of all
+    // that... quit making up stupid sayings like dock grit." and "this goes for everything FenderU
+    // related going forward. everything." Applied to the site 11 Dec 2026: every "grit" line in the
+    // Why Neoprene section comes out, and nothing goes in its place.
+    .replace(/Your fenders take a beating every time you dock\s*(—|&mdash;|&#8212;|-)\s*sun, salt, dock rub, and grit grind them down year after year\.\s*/, "")
+    .replace(/<div class="neo-card">\s*<div class="neo-icon">[^<]*<\/div>\s*<div class="neo-card-title">Zero-Scuff Barrier[^<]*<\/div>\s*<div class="neo-card-body">Every time your boat rubs against a dock or piling, bare fenders transfer grit and dock residue directly onto your hull finish\. A soft neoprene surface sits between the fender and your hull instead of bare vinyl and dock grit\.<\/div>\s*<\/div>\s*/, "")
+    .replace(/Fenders are not cheap to replace, and sun and dock grit are what wear them out\.\s*/, "")
+    .replace(/<li>Salt-resistant\s*(—|&mdash;|&#8212;|-)\s*no grit buildup<\/li>\s*/, "");
 }
 
 // Garrett banned "edge to edge" and "Made for American Boats" everywhere.

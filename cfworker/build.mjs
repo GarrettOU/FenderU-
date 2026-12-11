@@ -29,7 +29,7 @@ const OLD_LINES = [
   "<p style=\"margin:0.5rem 0 0.35rem;font-weight:700;color:var(--black)\">Close fit (8.5\" × 27\" — 1\" longer, still snug with the stretch):</p>\n        <ul style=\"margin:0 0 0.5rem;padding-left:1.1rem\">\n          <li>Taylor Made Hull Gard</li>\n          <li>Dock Edge</li>\n          <li>Seachoice Twin Eye Fender</li>\n          <li>Extreme Max BoatTector</li>\n          <li>Five Oceans</li>\n          <li>Bass Pro Shops Inflatable Boat Fender (8.5\"×27\" size option)</li>\n          <li>Shoreline Marine (sold at Academy Sports)</li>\n        </ul>"
 ].join("\n");
 const out = scrubCopy(OLD_LINES);
-const BANNED = [/elastic/i, /edge[\s-]to[\s-]edge/i, /like fabric covers/i, /missouri/i, /matched pair/i, /port and starboard/i, /sold as a pair/i, /sold as a (2|two)[\s-]*pack/i,/down to (your|the) (fenders|dock lines)/i, /extreme max/i, /boattector/i, /five oceans/i, /shoreline marine/i, /hull gard/i];
+const BANNED = [/elastic/i, /edge[\s-]to[\s-]edge/i, /like fabric covers/i, /missouri/i, /matched pair/i, /port and starboard/i, /sold as a pair/i, /dock grit/i, /questions welcome/i, /sold as a (2|two)[\s-]*pack/i,/down to (your|the) (fenders|dock lines)/i, /extreme max/i, /boattector/i, /five oceans/i, /shoreline marine/i, /hull gard/i];
 const leaks = BANNED.filter((r) => r.test(out)).map(String);
 const REQUIRED = ["Drawstring at both ends</strong>", "cinches snug over the fender", "Drawstrings at both ends cinch it snug, so here", "absorb water like other fabrics", "Kansas", "Dock Edge Dolphin Twin Eye", "VEVOR and SKYSHALO"];
 const missing = REQUIRED.filter((x) => !out.includes(x));
