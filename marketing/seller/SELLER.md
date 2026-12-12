@@ -337,7 +337,7 @@ file.
 | 6 | Flags by the Dozen | 12 Dec | waiting |
 | 7 | Trump Store of Panama City | 12 Dec | waiting |
 | 8 | Great Lakes Marine Marketing | 12 Dec | waiting |
-| 9 | Lake Life Expo | 12 Dec | waiting |
+| 9 | Lake Life Expo | 12 Dec | replied 12 Dec (16:32 UTC): booth space is open; decision with the owner; not answered yet |
 | 10 | I Love My Freedom | 12 Dec | waiting |
 
 Rules that now bind these ten: no second email to any of them, and no chasing
