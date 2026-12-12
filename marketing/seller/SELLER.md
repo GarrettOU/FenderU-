@@ -329,7 +329,7 @@ file.
 
 | # | Who | Sent | Status |
 |---|---|---|---|
-| 1 | Kansas City Boat & Fishing Show | 12 Dec | waiting |
+| 1 | Kansas City Boat & Fishing Show | 12 Dec | replied 12 Dec (18:21 UTC): booth space is open; decision with the owner; not answered yet |
 | 2 | Trump Super Store | 12 Dec | waiting |
 | 3 | Haimes Coleman Group | 12 Dec | waiting |
 | 4 | Waters & David Co. | 12 Dec | waiting |
