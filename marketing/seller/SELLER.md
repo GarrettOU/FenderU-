@@ -319,6 +319,32 @@ In every email the site goes on its own line as FenderU.com, as in the
 sign-off. A show message commits to nothing; the booth itself is a spend only
 the owner can approve.
 
+## Step 3c. First ten sent, 12 Dec 2026
+
+The owner approved all ten and they went out from his mailbox on 12 Dec 2026,
+one email each, between 06:55 and 06:56 UTC (12:55 am Central). I read the ten
+in his Sent mail at 13:20 UTC: each thread holds one message, so no reply yet,
+and no bounce notice has come back. Recipient addresses are kept out of this
+file.
+
+| # | Who | Sent | Status |
+|---|---|---|---|
+| 1 | Kansas City Boat & Fishing Show | 12 Dec | waiting |
+| 2 | Trump Super Store | 12 Dec | waiting |
+| 3 | Haimes Coleman Group | 12 Dec | waiting |
+| 4 | Waters & David Co. | 12 Dec | waiting |
+| 5 | Overland Park Boat Show | 12 Dec | waiting |
+| 6 | Flags by the Dozen | 12 Dec | waiting |
+| 7 | Trump Store of Panama City | 12 Dec | waiting |
+| 8 | Great Lakes Marine Marketing | 12 Dec | waiting |
+| 9 | Lake Life Expo | 12 Dec | waiting |
+| 10 | I Love My Freedom | 12 Dec | waiting |
+
+Rules that now bind these ten: no second email to any of them, and no chasing
+anyone who does not answer. Each hourly check also looks for a reply from any
+of the ten. A reply goes to the SI Head at once with a drafted answer built
+only from the approved facts; the owner sees every answer before it is sent.
+
 ## Step 1b. Kansas City show, from the organizer's 2027 exhibitor packet
 
 Read 11 Dec from the packet PDF and application page on rjpromotions.com.
