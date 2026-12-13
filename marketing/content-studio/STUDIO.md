@@ -190,3 +190,10 @@ Garrett, 11 Dec, 8:30 am CT, to SI Head: "the term dock grits wasn't the biggest
 6. The flag moving on the tower or stern with the covers in frame, at golden hour.
 
 One session gives four to six reels that clear the bar.
+
+**13 Dec, YouTube Shorts.** Garrett, in the fenderu chat at 2:20 pm CT: "Yes to the plan with YouTube shorts etc. ask your seller agent." The coordinator is setting up the channel, and the Seller is checking which existing videos pass. For the Studio, nothing changes:
+- The reel quality bar holds.
+- Reels carry no price, only FENDERU.COM, and no made-up sayings (the 20 Nov plan's "new hooks", "$20 back" and "Your colors" lines are dead).
+- Files stay silent. He adds the song.
+- Nothing goes to YouTube or anywhere else until he has seen the destination, the full text and the video in the fenderu chat and said yes.
+- The Wednesday pack stays photo posts. Shorts-format video only when SI Head sends a separate note with the Seller's list.
