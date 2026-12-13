@@ -339,6 +339,7 @@ file.
 | 8 | Great Lakes Marine Marketing | 12 Dec | waiting |
 | 9 | Lake Life Expo | 12 Dec | replied 12 Dec (16:32 UTC): booth space is open; decision with the owner; not answered yet |
 | 10 | I Love My Freedom | 12 Dec | waiting |
+| 11 | NewsTreason | 13 Dec | waiting (sent by the owner himself; same rules: one email, no chase) |
 
 Rules that now bind these ten: no second email to any of them, and no chasing
 anyone who does not answer. Each hourly check also looks for a reply from any
