@@ -341,7 +341,7 @@ file.
 | 10 | I Love My Freedom | 12 Dec | replied 14 Dec (16:44 UTC): customer team referred it to their merchandise contact; drafted email to that person sent to the Head; decision with the owner |
 | 11 | NewsTreason | 13 Dec | waiting (sent by the owner himself; same rules: one email, no chase) |
 | 12 | Life By The Bow (creator, sample pair) | 14 Dec | replied 14 Dec 17:31 UTC: polite no, they rarely use fenders. Next in line per 4c: Boat Buyer's Secret Weapon |
-| 13 | Kansas City show (reply in thread) | 14 Dec | asked whether a seller of covers at the booth falls in the Direct Sale Vendor class; sent at the owner's request in this session |
+| 13 | Kansas City show (reply in thread) | 14 Dec | asked whether a seller of covers at the booth falls in the Direct Sale Vendor class (sent at the owner's request). Organizer asked home or brick-and-mortar; the owner answered himself; 20:24 UTC: yes, direct-sale class applies |
 | 14 | Wichita show (RJ Promotions, a different show manager) | 14 Dec | replied 14 Dec 18:06 UTC: yes, direct-sale booth offered at an introductory total, same offered for Topeka; decision with the owner. Question was a new email; sent at the owner's request. The two answers decide the class for all RJ shows (KC, Wichita, St. Louis, Topeka, Springfield) |
 
 Rules that now bind these ten: no second email to any of them, and no chasing
