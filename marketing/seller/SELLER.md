@@ -462,9 +462,8 @@ Every product line below is from the approved facts. No price on any video.
 
 Channel copy, ready for whoever sets the channel up:
 
-- Name: FenderU
-- Handle: @FenderU (first choice), @FenderUcovers (if taken). Not checked:
-  a handle can only be checked from a signed-in account.
+- Name and handle: the coordinator created the channel 14 Dec as "FenderU
+  Covers", handle @FenderUcom (per the Head). Use that; the copy below fits it.
 - Description:
 
   > Marine-grade neoprene boat fender covers with the American flag and MAGA
@@ -543,6 +542,17 @@ read but not picked: Fresco Channel (389K, sponsor email published; boat
 model not confirmed), How To Boating (72.8K docking Shorts; email read only
 through a page reader), Bama Saltwater (279K, veteran on the Gulf; no
 business email published in plain text).
+
+Backups re-read 14 Dec on their own sites (all loaded): Fresco Channel's
+sponsor page publishes a sponsor/partner email and lists current marine
+sponsors (Wet Sounds, Reliable Marine, LocMarine, Aquabanas); no boat named.
+How To Boating's home page publishes an info email and a phone; it trains on
+clients' boats and its own, none named. Bama Saltwater's site publishes no
+email (social links only). So the backup order is Fresco, then How To
+Boating; Bama Saltwater stays off until a contact is published.
+
+Per the Head (14 Dec): the 4c email goes to the owner on a draft card for
+Life By The Bow first; he presses Send himself.
 
 One email, one per person, no chase. Send to the first; only if the first
 says no, the second. Never more than one at a time. Sign-off is the usual
