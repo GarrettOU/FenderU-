@@ -177,7 +177,7 @@ if PACK == "2026-11-11":
     OUT = os.path.join(HERE, "2026-11-11", "fenderu")
 
 # ---- banned list (HQ.md section 3 wins over the skill) ------------------------
-BANNED = [r"american flag", r"american and maga", r"dock[- ]?grit", r"sold as a pair", r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every marina", r"every parade",
+BANNED = [r"flag print", r"american flag", r"american and maga", r"dock[- ]?grit", r"sold as a pair", r"the pair", r"\busps\b", r"edge to edge", r"every dock", r"every marina", r"every parade",
           r"matched pair", r"port and starboard", r"\bfly\b", r"flying", r"flies", r"american-made",
           r"made in usa", r"madeinusa", r"full.?wrap", r"show your colors", r"48 ?h", r"limited",
           r"\brun\b", r"when they.re gone", r"paypal", r"venmo", r"cash app", r"stripe", r"\bcard\b",

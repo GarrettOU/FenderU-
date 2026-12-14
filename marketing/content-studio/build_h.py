@@ -43,7 +43,7 @@ VIDEOS = [
     dict(id="H4", title="Lake dock at sunset", caption="reel", shots=[
         ("g03", 2.8, (0.55, 0.62, 1.20, 1.28, 0), "HOOK", None),
         ("CLIP", 3.2, ("17833560", 3.0), "MAKE AMERICA GREAT AGAIN.", None),
-        ("g01", 2.2, (0.60, 0.55, 1.06, 1.00, 0), "MARINE-GRADE NEOPRENE, FLAG PRINT.", None),
+        ("g01", 2.2, (0.60, 0.55, 1.06, 1.00, 0), "MARINE-GRADE NEOPRENE. MAGA PRINT.", None),
         ("END", 2.8, None, None, None)]),
     dict(id="H5", title="Boat across the lake (drone)", caption="group", shots=[
         ("g01", 2.8, (0.62, 0.55, 1.10, 1.18, 0), "HOOK", None),
@@ -52,7 +52,7 @@ VIDEOS = [
         ("END", 2.8, None, None, None)]),
     dict(id="H6", title="Cruiser in a marina slip", caption="group", shots=[
         ("g04", 2.8, (0.45, 0.45, 1.00, 1.07, 0), "HOOK", None),
-        ("CLIP", 3.2, ("37216200", 1.0), "MAGA FENDER COVERS", "MARINE-GRADE NEOPRENE, FLAG PRINT."),
+        ("CLIP", 3.2, ("37216200", 1.0), "MAGA FENDER COVERS", "MARINE-GRADE NEOPRENE. MAGA PRINT."),
         ("g03", 2.2, (0.58, 0.55, 1.00, 1.06, 0), FIT, None),
         ("END", 2.8, None, None, None)]),
 ]

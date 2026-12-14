@@ -1,6 +1,6 @@
 # FenderU content pack, 18 Nov 2026 (rebuilt 3 Dec 2026)
 
-> **RETIRED 11 Dec 2026, never post or reuse (files kept):** R1, R2, R4 and carousel slide C1-3 (each shows the banned dock-grit line). Garrett, 21 Nov: "saying dock grit and sold as a pair sounds ridiculous. get rid of all that." Banned everywhere in every form. A reel does not need a line on every frame.
+> **RETIRED 11 Dec 2026, never post or reuse (files kept):** ALL of R1 to R5 and carousel slides C1-1 and C1-3 (banned dock-grit line, or "American flag and MAGA print": Garrett 14 Dec, "I only sell the MAGA fender covers"). Garrett, 21 Nov: "saying dock grit and sold as a pair sounds ridiculous. get rid of all that." Banned everywhere in every form. A reel does not need a line on every frame.
 
 Garrett, 18 Nov 2026: "go post to facebook, instagram and tik tok daily. also, make me
 new content for MAGA Fender covers for FenderU.com. Make it look professional. Sell my

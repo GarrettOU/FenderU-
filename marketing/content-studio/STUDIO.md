@@ -202,3 +202,9 @@ One session gives four to six reels that clear the bar.
 - Never describe the product as "American flag and MAGA print", "American flag" or "American and MAGA" anywhere: on screen, in a caption or in a file name.
 - The only product names are "MAGA fender covers" and "MAGA print fender covers".
 - `BANNED` in `build_studio.py` now carries `american flag` and `american and maga`. The old F3 draft hook ("... AMERICAN FLAG AND MAGA PRINT.") is dead.
+
+**14 Dec, "flag print" banned too (SI Head, following Garrett's 10:14 am words).** He sells MAGA fender covers only, so no "flag" product wording anywhere.
+- The line is now "MARINE-GRADE NEOPRENE. MAGA PRINT." `flag print` is on `BANNED`.
+- Retired, never used or offered again: R1, R3 and R5 and carousel slide C1-1 (18 Nov); V1, V2, V3 and V5 (price tag); U1 to U4 (price end card).
+- W1, W3, W5 and V4 were re-exported with the new line.
+- Anything already posted is a closed topic.

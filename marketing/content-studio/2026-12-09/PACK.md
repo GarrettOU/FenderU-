@@ -1,5 +1,12 @@
 # W pack and V pack, 9 Dec 2026
 
+> **14 Dec housekeeping (SI Head):**
+> - "Flag print" and any "American flag" product wording are now banned. Garrett, 14 Dec: "I only sell the MAGA fender covers."
+> - Every "MARINE-GRADE NEOPRENE, FLAG PRINT." line now reads "MARINE-GRADE NEOPRENE. MAGA PRINT."
+> - Re-exported with the new line: W1, W3, W5 and V4. W2, W4 and U5 never had the line.
+> - Retired, never offer again: V1, V2, V3 and V5, which carry the $119 price tag (no price on reels since 9 Dec), plus U1 to U4 (price end card).
+> - The 9 Dec delivery links were not changed. Old posts are a closed topic.
+
 > **Update 9 Dec, afternoon (Garrett's order, relayed by SI Head):**
 > - No price on reels from now on. Every reel ends on a FENDERU.COM button.
 > - The photo offer is one bold line: "WE PAY $20 FOR GREAT BOAT PHOTOS."

@@ -49,7 +49,7 @@ REELS = [
          caption="photo",
          shots=reel("FIRST 20 CUSTOMERS: $20 BACK FOR A REAL PHOTO.", None,
                     ("17717607", 1.0), "UV PROTECTED, WATERPROOF, SALT-RESISTANT.",
-                    "MARINE-GRADE NEOPRENE, FLAG PRINT.", hero="p04")),
+                    "MARINE-GRADE NEOPRENE. MAGA PRINT.", hero="p04")),
     dict(id="T2", angle="price first: $119, free shipping",
          source="captions.md price line",
          caption="photo",
