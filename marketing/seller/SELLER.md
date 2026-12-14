@@ -329,7 +329,7 @@ file.
 
 | # | Who | Sent | Status |
 |---|---|---|---|
-| 1 | Kansas City Boat & Fishing Show | 12 Dec | replied 12 Dec (18:21 UTC): booth space is open; decision with the owner; not answered yet |
+| 1 | Kansas City Boat & Fishing Show | 12 Dec | replied 12 Dec (18:21 UTC): booth space is open; decision with the owner; not answered yet; organizer wrote again 14 Dec (16:31 UTC), two 10x10 booths still open |
 | 2 | Trump Super Store | 12 Dec | waiting |
 | 3 | Haimes Coleman Group | 12 Dec | waiting |
 | 4 | Waters & David Co. | 12 Dec | waiting |
@@ -338,7 +338,7 @@ file.
 | 7 | Trump Store of Panama City | 12 Dec | waiting |
 | 8 | Great Lakes Marine Marketing | 12 Dec | waiting |
 | 9 | Lake Life Expo | 12 Dec | replied 12 Dec (16:32 UTC): booth space is open; decision with the owner; not answered yet |
-| 10 | I Love My Freedom | 12 Dec | waiting |
+| 10 | I Love My Freedom | 12 Dec | replied 14 Dec (16:44 UTC): customer team referred it to their merchandise contact; drafted email to that person sent to the Head; decision with the owner |
 | 11 | NewsTreason | 13 Dec | waiting (sent by the owner himself; same rules: one email, no chase) |
 | 12 | Life By The Bow (creator, sample pair) | 14 Dec | waiting (sent by the owner himself with his edits; one email, no chase) |
 
