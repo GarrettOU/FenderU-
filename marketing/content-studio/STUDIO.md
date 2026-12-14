@@ -197,3 +197,8 @@ One session gives four to six reels that clear the bar.
 - Files stay silent. He adds the song.
 - Nothing goes to YouTube or anywhere else until he has seen the destination, the full text and the video in the fenderu chat and said yes.
 - The Wednesday pack stays photo posts. Shorts-format video only when SI Head sends a separate note with the Seller's list.
+
+**14 Dec, product name ban.** Garrett, 10:14 am CT: "I only sell the MAGA fender covers. I don't sell American and MAGA fender covers. Quit changing that and quit making stuff up."
+- Never describe the product as "American flag and MAGA print", "American flag" or "American and MAGA" anywhere: on screen, in a caption or in a file name.
+- The only product names are "MAGA fender covers" and "MAGA print fender covers".
+- `BANNED` in `build_studio.py` now carries `american flag` and `american and maga`. The old F3 draft hook ("... AMERICAN FLAG AND MAGA PRINT.") is dead.
