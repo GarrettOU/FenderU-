@@ -238,6 +238,11 @@ export default {
           el.before(`<p class="fu-gift" style="margin:0 0 .65rem;font-weight:700;font-size:1.02rem;color:#ffffff;letter-spacing:.01em">${GIFT_LINE}</p>`, { html: true });
         }
       })
+      .on("footer", {
+        element(el) {
+          el.append(FOLLOW_COL, { html: true });
+        }
+      })
       .on("body", {
         element(el) {
           el.append(`<script>${flags}${WIRE_CHECKOUT}</script>`, { html: true });
@@ -252,6 +257,17 @@ export default {
 //   "New Product, First Season" come off.
 // - The boat-dad gift line (his approved post wording) sits above the hero button.
 const GIFT_LINE = "Christmas gift for the boat dad.";
+// Social links (Garrett's yes to the sales plan, 13 Dec 2026: "social links on
+// fenderu.com"). FenderU business accounts only, never his personal profiles.
+// A fourth footer column; on desktop the footer grid gets a fourth track.
+const SOCIAL = [
+  ["Facebook", "https://www.facebook.com/profile.php?id=61591956353899"],
+  ["Instagram", "https://www.instagram.com/fenderu.kc/"],
+  ["TikTok", "https://www.tiktok.com/@fenderullc"],
+  ["YouTube", "https://www.youtube.com/@FenderUcom"]
+];
+const FOLLOW_COL = `<style>@media (min-width:741px){footer{grid-template-columns:2fr 1fr 1fr 1fr}}</style><div class="fc"><h4>Follow</h4>` +
+  SOCIAL.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("") + `</div>`;
 // Stripe card checkout (Garrett, 1 Dec 2026: "Set up Stripe"). PayPal has refused
 // payments to his account since his switch to a Business account. When this
 // holds his Stripe Payment Link (https://buy.stripe.com/...), Proceed to Checkout
