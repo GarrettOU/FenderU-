@@ -513,6 +513,13 @@ Conley Bottom Family Page, Table Rock Lake Powerboats, Boaters For Trump New
 York, Louisiana Boaters For Trump. Keep only groups whose rules say a
 business or seller may post, and post only on the day the rules allow.
 
+Update 14 Dec, from the Head: the rules of all seven were read as the Page.
+None lets a business post. Lake Norman Boaters allows "some pre-approved
+commercial posts" with an admin's OK; Table Rock says no; Ozarks Shootout has
+no rules; four were not found. Groups are parked. Two more web searches the
+same day (Boaters for Trump state groups; boating groups whose rules let
+vendors post) found no group with rules readable in public.
+
 One photo post, for any group whose rules allow it (photo: the site's real
 photo of two covers hung on a modern boat at the dock; never an AI scene):
 
