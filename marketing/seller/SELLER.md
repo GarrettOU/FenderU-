@@ -451,3 +451,77 @@ Notes for whoever decides:
 - Left off as unverified today: Inland Marketing Associates (the rep with a
   Kansas office) and Midwest Outdoor Marketing; both sites return an error
   from here.
+
+## Step 4. YouTube Shorts, Facebook groups, one sample pair (14 Dec 2026)
+
+Asked for by the Head on 13 Dec after the owner's yes to the 20 Nov plan.
+Research and drafts only. Nothing was posted, emailed, created or bought.
+Every product line below is from the approved facts. No price on any video.
+
+### 4a. YouTube
+
+Channel copy, ready for whoever sets the channel up:
+
+- Name: FenderU
+- Handle: @FenderU (first choice), @FenderUcovers (if taken). Not checked:
+  a handle can only be checked from a signed-in account.
+- Description:
+
+  > Marine-grade neoprene boat fender covers with the American flag and MAGA
+  > print. Two covers in every order. Fits 8.5 inch round fenders, 26 to 27
+  > inches long. Drawstrings at both ends cinch it snug. Slips on in seconds,
+  > no tools. Waterproof, salt-resistant, UV protected. American-owned and
+  > operated.
+  >
+  > FenderU.com
+
+- Link line: FenderU.com
+
+**Existing videos: none pass.** All 22 .mp4 files in the repo were opened
+frame by frame on 14 Dec (5 frames each) and their sound measured. All 22 are
+silent, which is right. Every one fails at least one other rule:
+
+| Files | Fails on |
+|---|---|
+| All 22 | Price on the video: each ends on a "$119" card, or carries a price or offer |
+| R1 to R5, runway-reel-01-fb | Boat scenes with people that are AI-made, not real photos |
+| R4-keeps-dock-grit-off, and R1 (on screen) | "dock grit" (banned) |
+| runway-reel-01-fb | "right down to the fenders" (banned) |
+| maga-on-the-water, maga-studio | "sold as a 2-pack" (banned) |
+| cyber-monday-89, first-20-customers | Dead offers ($89 Monday; "$20 back") |
+| R5, P1 ("They haven't seen these yet"), P2 ("Bare fenders are a wasted opportunity"), P5 ("Plain white fenders on a MAGA boat?"), P6 ("Boat dads are hard to buy for") | Made-up sayings; P2 also shows no bare fender |
+| set3 r1/r3, set4 A/C, P4, maga-studio | Studio renders only, no boat |
+| set3 r2-on-the-boat, set4 B-on-the-water, P3 | Closest: real covers on a real modern boat. Still end on the price card, and they are the same stills-with-captions style the owner called the biggest problem on 11 Dec |
+
+Cutting the price card off r2-on-the-boat or B-on-the-water would clear the
+written rules but not the quality bar. A Short that passes needs new real
+footage of the covers on a modern boat. The fastest source that does not ask
+the owner for a chore is 4c: a boating creator filming the covers on their
+own boat, used with their written permission. No titles are written for the
+22 files because none should go up.
+
+### 4b. Facebook groups
+
+**Blocked: no group's own rules could be read.** Facebook shows only a login
+screen to this environment, and five web searches (14 Dec) turned up no
+quoted rules for any boating or patriot group allowing a Page or seller to
+post. Nothing below is verified, and no rule is quoted because none was read.
+
+Who can unblock it: anyone signed in as the FenderU Page can open each
+group's About and Rules tab in a minute. Candidates, from 2b above: Lake of
+the Ozarks Shootout, Lake Havasu Powerboat Club, Lake Norman Boaters,
+Conley Bottom Family Page, Table Rock Lake Powerboats, Boaters For Trump New
+York, Louisiana Boaters For Trump. Keep only groups whose rules say a
+business or seller may post, and post only on the day the rules allow.
+
+One photo post, for any group whose rules allow it (photo: the site's real
+photo of two covers hung on a modern boat at the dock; never an AI scene):
+
+> American flag and MAGA print neoprene fender covers.
+> Fits 8.5 inch round fenders, 26 to 27 inches long.
+> Drawstrings at both ends. Slips on in seconds, no tools.
+> Waterproof, salt-resistant, UV protected.
+> $119 for the two-pack, free shipping, UPS with tracking.
+>
+> FenderU.com
+
