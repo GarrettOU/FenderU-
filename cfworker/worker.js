@@ -321,6 +321,10 @@ export function scrubCopy(html) {
     // Whole list items first, then the sentence wherever else it sits.
     .replace(/\s*<li>\s*(?:<span>\s*<strong>\s*)?Sold as a (?:2|two)[\s-]*pack\.?\s*(?:<\/strong>\s*<\/span>\s*)?<\/li>/gi, "")
     .replace(/\s*Sold as a (?:2|two)[\s-]*pack\.?/gi, "")
+    // Garrett, 14 Dec 2026: "I only sell the MAGA fender covers. I don't sell American and MAGA
+    // fender covers." No American-flag product wording anywhere; the print is "MAGA print".
+    .replace(/American[\s-]flag and MAGA print/gi, () => "MAGA print")
+    .replace(/\b[Ff]lag print\b/g, () => "MAGA print")
     // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
     // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
     // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.
