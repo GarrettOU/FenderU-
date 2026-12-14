@@ -237,7 +237,7 @@ Greeting changes per store: "Hi Trump Super Store team," and so on.
 Hi [store] team,                                                        [sent before]
 
 I run FenderU.                                                          [sent before]
-Marine-grade neoprene boat fender covers. American flag and MAGA print. Two covers in every order.   [fact]
+Marine-grade neoprene MAGA print boat fender covers. Two covers in every order.   [fact]
 Fits 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.   [fact]
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.   [fact]
 Photos of the covers on boats are at FenderU.com.                       [fact]
@@ -262,7 +262,7 @@ Nothing new in Message A.
 Hi [group] team,                                                        [sent before]
 
 I run FenderU.                                                          [sent before]
-Marine-grade neoprene boat fender covers. American flag and MAGA print. Two covers in every order.   [fact]
+Marine-grade neoprene MAGA print boat fender covers. Two covers in every order.   [fact]
 Fits 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.   [fact]
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.   [fact]
 Photos of the covers on boats are at FenderU.com.                       [fact]
@@ -289,7 +289,7 @@ Same body for all three; only the question changes.
 Hi [show] team,                                                         [sent before]
 
 I run FenderU.                                                          [sent before]
-Marine-grade neoprene boat fender covers. American flag and MAGA print.   [fact]
+Marine-grade neoprene MAGA print boat fender covers.   [fact]
 Photos of the covers on boats are at FenderU.com.                       [fact]
 
 [question]                                                              [NEW]
@@ -340,6 +340,7 @@ file.
 | 9 | Lake Life Expo | 12 Dec | replied 12 Dec (16:32 UTC): booth space is open; decision with the owner; not answered yet |
 | 10 | I Love My Freedom | 12 Dec | waiting |
 | 11 | NewsTreason | 13 Dec | waiting (sent by the owner himself; same rules: one email, no chase) |
+| 12 | Life By The Bow (creator, sample pair) | 14 Dec | waiting (sent by the owner himself with his edits; one email, no chase) |
 
 Rules that now bind these ten: no second email to any of them, and no chasing
 anyone who does not answer. Each hourly check also looks for a reply from any
@@ -452,6 +453,11 @@ Notes for whoever decides:
   Kansas office) and Midwest Outdoor Marketing; both sites return an error
   from here.
 
+Ban, the owner 14 Dec 10:14 am CT: "I only sell the MAGA fender covers. I don't
+sell American and MAGA fender covers." Say "MAGA print fender covers" or "MAGA
+fender covers"; never "American flag and MAGA print". Every draft in this file
+was changed to match that day (emails already sent are left as sent in Gmail).
+
 ## Step 4. YouTube Shorts, Facebook groups, one sample pair (14 Dec 2026)
 
 Asked for by the Head on 13 Dec after the owner's yes to the 20 Nov plan.
@@ -466,8 +472,7 @@ Channel copy, ready for whoever sets the channel up:
   Covers", handle @FenderUcom (per the Head). Use that; the copy below fits it.
 - Description:
 
-  > Marine-grade neoprene boat fender covers with the American flag and MAGA
-  > print. Two covers in every order. Fits 8.5 inch round fenders, 26 to 27
+  > Marine-grade neoprene MAGA print boat fender covers. Two covers in every order. Fits 8.5 inch round fenders, 26 to 27
   > inches long. Drawstrings at both ends cinch it snug. Slips on in seconds,
   > no tools. Waterproof, salt-resistant, UV protected. American-owned and
   > operated.
@@ -523,7 +528,7 @@ vendors post) found no group with rules readable in public.
 One photo post, for any group whose rules allow it (photo: the site's real
 photo of two covers hung on a modern boat at the dock; never an AI scene):
 
-> American flag and MAGA print neoprene fender covers.
+> MAGA print neoprene fender covers.
 > Fits 8.5 inch round fenders, 26 to 27 inches long.
 > Drawstrings at both ends. Slips on in seconds, no tools.
 > Waterproof, salt-resistant, UV protected.
@@ -569,7 +574,7 @@ four lines.
 >
 > Hi [first name],
 >
-> I make American flag and MAGA print fender covers for boats, and I'd like
+> I sell MAGA print fender covers for boats, and I'd like
 > to send you one two-pack free to try on your boat.
 >
 > They are marine-grade neoprene and fit 8.5 inch round fenders, 26 to 27
@@ -579,6 +584,11 @@ four lines.
 > If you'd like a pair, just reply with the address to ship to.
 >
 > FenderU.com
+
+Sent 14 Dec by the owner himself to Life By The Bow, with his own edits
+("Hi Clay and Stephanie", "I sell MAGA print fender covers for boats").
+One email, no chase. Fresco and How To Boating are not to be written to
+unless Life By The Bow says no.
 
 If they reply with an address: the owner ships one two-pack. Nothing else is
 offered (no payment, no commission, no code). If they then film the covers,
