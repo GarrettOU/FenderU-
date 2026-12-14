@@ -525,3 +525,58 @@ photo of two covers hung on a modern boat at the dock; never an AI scene):
 >
 > FenderU.com
 
+### 4c. One sample pair to one boating creator
+
+Each of the three below was read on their own YouTube About page and on
+their own website on 14 Dec. Subscriber counts are from YouTube that day.
+Their published business addresses go to the Head in the report, not here.
+
+| # | Creator | Channel | Subscribers | What they show | Why them |
+|---|---|---|---|---|---|
+| 1 | Life By The Bow (Florida Keys and St. Pete) | youtube.com/@LifeByTheBow | 283K | Modern center consoles and family powerboats: boat walk-throughs (Cobia 350, Pathfinder 27), sandbar days | Family boating on new boats; their site has a sponsorship page offering brand packages; business email published on YouTube and on their site |
+| 2 | Boat Buyer's Secret Weapon, Captain Matt (Carolinas lakes) | youtube.com/@BoatBuyersSecretWeapon | 71.6K | Pontoon and bowrider comparisons (Barletta vs Harris), new-pontoon buying guides | Southern lake audience of new pontoon owners; his About page invites partnership inquiries and points to a contact page with a published email |
+| 3 | The Captain's Coach, Capt. Will (St. Petersburg FL) | youtube.com/@thecaptainscoach | 86.6K | Docking and boat-handling lessons on owners' boats | Fenders and dock lines are on screen in nearly every lesson; email published on his own site |
+
+Ranked in that order: the first has the most reach on modern boats and
+already sells sponsorships; the third shows fenders the most often. Also
+read but not picked: Fresco Channel (389K, sponsor email published; boat
+model not confirmed), How To Boating (72.8K docking Shorts; email read only
+through a page reader), Bama Saltwater (279K, veteran on the Gulf; no
+business email published in plain text).
+
+One email, one per person, no chase. Send to the first; only if the first
+says no, the second. Never more than one at a time. Sign-off is the usual
+four lines.
+
+> Subject: MAGA boat fender covers for your boat
+>
+> Hi [first name],
+>
+> I make American flag and MAGA print fender covers for boats, and I'd like
+> to send you one two-pack free to try on your boat.
+>
+> They are marine-grade neoprene and fit 8.5 inch round fenders, 26 to 27
+> inches long. Drawstrings at both ends cinch them snug, and they slip on in
+> seconds with no tools. Waterproof, salt-resistant, UV protected.
+>
+> If you'd like a pair, just reply with the address to ship to.
+>
+> FenderU.com
+
+If they reply with an address: the owner ships one two-pack. Nothing else is
+offered (no payment, no commission, no code). If they then film the covers,
+asking to use that clip as a FenderU Short is a separate yes from the owner.
+
+### 4d. The rest of the 20 Nov plan, ranked for sales under today's rules
+
+1. **The sample pair (4c).** The only item that can produce real footage of
+   the covers on a modern boat without a chore for the owner, in front of an
+   audience that already buys boat gear.
+2. **Facebook groups (4b), photo posts only.** No music rule (photo posts),
+   price allowed on photos, real lake-boat crowds. Blocked only on reading
+   each group's rules while signed in as the Page.
+3. **YouTube Shorts channel (4a).** Worth opening, but nothing passes to put
+   on it today. First Short: the creator's footage, once there is a yes.
+4. **Social links on FenderU.com.** Costs nothing and helps trust, but sends
+   no new buyers by itself.
+5. **eBay listing.** Already live; nothing to add.
