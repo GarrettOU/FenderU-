@@ -686,3 +686,20 @@ share of sales, not stock.
 
 Nothing was sent and nobody was contacted. The owner sees each email and
 presses Send himself.
+
+### 5a. The ten were sent, 16 Dec 2026
+
+The Head reports that all ten went out from his Gmail at about 07:15 UTC
+(1:15 am Central), on his typed words "Yes to the ten new stores emails." The
+body was his approved wording, plus "You keep 20% of each sale you bring." and
+each store's FenderU.com/?from= link.
+
+Rules from here:
+- Never email these ten again unless they reply. No chasing.
+- 20% is the only number that may be offered.
+- No sample pair unless he says so.
+
+Each hourly run (9 am to 9 pm Central) watches his inbox for a reply from any
+of the ten and watches for these tags on site visits. Any reply or tagged
+visit goes to the Head. Next job: the next ten stores of the same kind, found
+and checked the same way. Nobody is emailed.
