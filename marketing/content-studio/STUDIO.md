@@ -212,3 +212,8 @@ One session gives four to six reels that clear the bar.
 **16 Dec, keep replies short.** Garrett, about 1:10 am CT, meant for every session: "Everyone needs to be shorter in their responses to me. Everyone. I don't need everyone giving me 5 paragraphs about what task they didn't do and why they didn't do it. Complete the task and tell me it's done."
 - Do the task, then report done in one or two lines.
 - If something needs him, write one line with one yes/no question.
+
+**16 Dec weekly run: no pack.**
+- Nothing approved to post. Facebook had no video runs since 9 Dec (all held). Pinterest ran successfully 11, 12 and 14 Dec (HQ's pins). TikTok stats were not read (no credits).
+- No photo pack was built. Every framing of p04, p05 and p06 has already gone out in sets 3, 4 and 5 (wide dock, close cover, the hull with SURF, the studio shots), so any new post would repeat an opening image and fail the bar.
+- Next posts need new real photos or footage of the covers.
