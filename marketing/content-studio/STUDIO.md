@@ -208,3 +208,7 @@ One session gives four to six reels that clear the bar.
 - Retired, never used or offered again: R1, R3 and R5 and carousel slide C1-1 (18 Nov); V1, V2, V3 and V5 (price tag); U1 to U4 (price end card).
 - W1, W3, W5 and V4 were re-exported with the new line.
 - Anything already posted is a closed topic.
+
+**16 Dec, keep replies short.** Garrett, about 1:10 am CT, meant for every session: "Everyone needs to be shorter in their responses to me. Everyone. I don't need everyone giving me 5 paragraphs about what task they didn't do and why they didn't do it. Complete the task and tell me it's done."
+- Do the task, then report done in one or two lines.
+- If something needs him, write one line with one yes/no question.
