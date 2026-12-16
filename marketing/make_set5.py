@@ -194,8 +194,10 @@ def s06_maga():
     save(c, "06-make-america-great-again.jpg")
 
 
-# ---------------------------------------------------------------- 07 grit
-# s07 RETIRED 11 Dec: Garrett banned "dock grit" (21 Nov). 07-keeps-dock-grit-off.jpg is kept, never used again.
+# ---------------------------------------------------------------- 07 RETIRED 11 Dec 2026 (Garrett, 21 Nov: the line is banned); not built
+def s07_retired():
+    """Item 07 is retired and is not built; the file stays in set5/ unposted."""
+    return None
 
 
 # ---------------------------------------------------------------- 08 two boats

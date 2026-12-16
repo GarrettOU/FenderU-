@@ -14,7 +14,7 @@ Images are in `listings/images/` (built by `make_listing_images.py` from Garrett
 **Brand:** FenderU
 **Product ID (UPC/GTIN):** needed. Either apply for a GTIN exemption for the FenderU brand in Seller Central, or buy one UPC from GS1 US.
 **Condition:** New
-**Quantity:** 175
+**Quantity:** [quantity]
 **Price:** 119.00. Set the shipping template to **free shipping**. (Amazon doesn't allow price or shipping wording in the title, bullets, description or images, so it lives only in these fields.)
 **SKU:** FENDERU-MAGA-2PK
 
@@ -26,10 +26,10 @@ FenderU Boat Fender Covers, 2-Pack, Marine-Grade Neoprene, American Flag and MAG
 2. FITS STANDARD 8.5 x 26 INCH CYLINDRICAL FENDERS, Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.
 3. SLIPS ON IN SECONDS: drawstrings at both ends, no tools.
 4. WATERPROOF, SALT-RESISTANT AND UV PROTECTED.
-5. KEEPS DOCK GRIT OFF THE HULL. American-owned and operated.
+5. AMERICAN-OWNED AND OPERATED.
 
 **Description**
-FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected, they keep dock grit off the hull. American-owned and operated.
+FenderU fender covers are marine-grade neoprene with an American flag and MAGA print. They fit 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO. Drawstrings at both ends cinch it snug. Slips on in seconds with no tools. Waterproof, salt-resistant and UV protected. American-owned and operated.
 
 **Search terms** (one line, under 250 bytes)
 fender covers boat bumper cover neoprene patriotic maga american flag pontoon wake boat dock accessories gift for boaters 8.5 x 26 cylindrical
@@ -63,7 +63,7 @@ Fits standard 8.5 x 26 inch cylindrical fenders, Bass Pro Shops, Dock Edge, Seac
 
 Drawstrings at both ends cinch it snug. Slips on in seconds, no tools.
 
-Waterproof, salt-resistant, UV protected. Keeps dock grit off the hull.
+Waterproof, salt-resistant, UV protected.
 
 $119 for the two-pack, free shipping. UPS with tracking.
 
@@ -76,7 +76,7 @@ boat fender covers · fender covers · maga · boat accessories · patriotic boa
 
 **Materials:** neoprene
 **Price:** 119.00
-**Quantity:** 175
+**Quantity:** [quantity]
 **SKU:** FENDERU-MAGA-2PK
 **Shipping:** free shipping, UPS. Etsy requires a processing-time field. **Garrett picks this value**; it's never written into the listing copy.
 **Returns:** accepted, 30 days. Buyer pays return shipping on change of mind.

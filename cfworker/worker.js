@@ -46,18 +46,17 @@ const REELS = {
   "/media/fb/reel-d-make-america-great-again.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/9c0a5e0/marketing/reels/maga-on-the-water.mp4",
   // 18 Nov 2026 pack (Garrett: "post the pack") and the 6 Nov approved P1-P6, all rebuilt
-  // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 now opens
-  // "Keeps dock grit off the hull."; P2 is mapped but out of every rotation until there
-  // is a bare-fender photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3
-  // lost their "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
+  // 3 Dec 2026 without "sold as a 2-pack" on screen (commit 08f909f). R4 was retired
+  // 11 Dec 2026 (its opener was the banned "dock grit" line, Garrett 21 Nov) and is no
+  // longer served; P2 is mapped but out of every rotation until there is a bare-fender
+  // photo (Garrett, 3 Dec: "you need to show a bare fender"). R3 and P3 lost their
+  // "right down to the fenders" line (Garrett, 20 Nov) and live at 2bc49b3.
   "/media/fb/R1-fits-your-fenders.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R1-fits-your-fenders.mp4",
   "/media/fb/R2-show-your-patriotism.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R2-show-your-patriotism.mp4",
   "/media/fb/R3-make-america-great-again.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/2bc49b3e47c80e9780b623c52198510ae62d95f0/marketing/content/2026-11-18/reels/R3-make-america-great-again.mp4",
-  "/media/fb/R4-keeps-dock-grit-off.mp4":
-    "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R4-keeps-dock-grit-off.mp4",
   "/media/fb/R5-they-havent-seen-these-yet.mp4":
     "https://raw.githubusercontent.com/GarrettOU/FenderU-/08f909f7bb7243cb96305ea82c580480b8d62bb1/marketing/content/2026-11-18/reels/R5-they-havent-seen-these-yet.mp4",
   "/media/fb/P1-they-havent-seen-these-yet.mp4":
@@ -239,6 +238,11 @@ export default {
           el.before(`<p class="fu-gift" style="margin:0 0 .65rem;font-weight:700;font-size:1.02rem;color:#ffffff;letter-spacing:.01em">${GIFT_LINE}</p>`, { html: true });
         }
       })
+      .on("footer", {
+        element(el) {
+          el.append(FOLLOW_COL, { html: true });
+        }
+      })
       .on("body", {
         element(el) {
           el.append(`<script>${flags}${WIRE_CHECKOUT}</script>`, { html: true });
@@ -253,6 +257,17 @@ export default {
 //   "New Product, First Season" come off.
 // - The boat-dad gift line (his approved post wording) sits above the hero button.
 const GIFT_LINE = "Christmas gift for the boat dad.";
+// Social links (Garrett's yes to the sales plan, 13 Dec 2026: "social links on
+// fenderu.com"). FenderU business accounts only, never his personal profiles.
+// A fourth footer column; on desktop the footer grid gets a fourth track.
+const SOCIAL = [
+  ["Facebook", "https://www.facebook.com/profile.php?id=61591956353899"],
+  ["Instagram", "https://www.instagram.com/fenderu.kc/"],
+  ["TikTok", "https://www.tiktok.com/@fenderullc"],
+  ["YouTube", "https://www.youtube.com/@FenderUcom"]
+];
+const FOLLOW_COL = `<style>@media (min-width:741px){footer{grid-template-columns:2fr 1fr 1fr 1fr}}</style><div class="fc"><h4>Follow</h4>` +
+  SOCIAL.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("") + `</div>`;
 // Stripe card checkout (Garrett, 1 Dec 2026: "Set up Stripe"). PayPal has refused
 // payments to his account since his switch to a Business account. When this
 // holds his Stripe Payment Link (https://buy.stripe.com/...), Proceed to Checkout
@@ -268,7 +283,13 @@ export function pageFixes(html) {
     .replace(/<strong>The first 20 customers get \$20 back for a real photo of the covers on your boat\.<\/strong>\s*Email it to info@fenderu\.com and I(['’]|&rsquo;|&#8217;|&#39;)ll send the refund and post the photo right here\./,
       () => `<strong>Send a photo of the covers on your boat to info@fenderu.com.</strong> If I can use it on the website, I'll pay you $20.`)
     .replace(/No reviews yet\s*(—|&mdash;|&#8212;)\s*here(['’]|&rsquo;|&#8217;|&#39;)s the deal instead/, () => "How it works")
-    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "");
+    .replace(/These just went on sale, so I(['’]|&rsquo;|&#8217;|&#39;)m not going to put words in anybody(['’]|&rsquo;|&#8217;|&#39;)s mouth\.\s*/, "")
+    // Garrett's 21 Nov 2026 ban (HQ.md section 3), applied to the site 11 Dec 2026: every line
+    // of that kind in the Why Neoprene section comes out, and nothing goes in its place.
+    .replace(/Your fenders take a beating every time you dock\s*(—|&mdash;|&#8212;|-)\s*sun, salt, dock rub, and grit grind them down year after year\.\s*/, "")
+    .replace(/<div class="neo-card">\s*<div class="neo-icon">[^<]*<\/div>\s*<div class="neo-card-title">Zero-Scuff Barrier[^<]*<\/div>\s*<div class="neo-card-body">Every time your boat rubs against a dock or piling, bare fenders transfer grit and dock residue directly onto your hull finish\. A soft neoprene surface sits between the fender and your hull instead of bare vinyl and dock grit\.<\/div>\s*<\/div>\s*/, "")
+    .replace(/Fenders are not cheap to replace, and sun and dock grit are what wear them out\.\s*/, "")
+    .replace(/<li>Salt-resistant\s*(—|&mdash;|&#8212;|-)\s*no grit buildup<\/li>\s*/, "");
 }
 
 // Garrett banned "edge to edge" and "Made for American Boats" everywhere.
@@ -300,6 +321,10 @@ export function scrubCopy(html) {
     // Whole list items first, then the sentence wherever else it sits.
     .replace(/\s*<li>\s*(?:<span>\s*<strong>\s*)?Sold as a (?:2|two)[\s-]*pack\.?\s*(?:<\/strong>\s*<\/span>\s*)?<\/li>/gi, "")
     .replace(/\s*Sold as a (?:2|two)[\s-]*pack\.?/gi, "")
+    // Garrett, 14 Dec 2026: "I only sell the MAGA fender covers. I don't sell American and MAGA
+    // fender covers." No American-flag product wording anywhere; the print is "MAGA print".
+    .replace(/American[\s-]flag and MAGA print/gi, () => "MAGA print")
+    .replace(/\b[Ff]lag print\b/g, () => "MAGA print")
     // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
     // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
     // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.
@@ -350,11 +375,20 @@ function shipTo(d) {
 const quantity = (v) => Math.min(20, Math.max(1, parseInt(v, 10) || 1));
 
 async function saveOrder(env, ctx, o, ref, note) {
-  const r = await env.DB.prepare(
-    `INSERT OR IGNORE INTO orders (created_at,name,email,phone,address,city,state,zip,quantity,carrier,total,payment_method,ref)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`
-  ).bind(o.created_at, o.name, o.email, o.phone, o.address, o.city, o.state, o.zip,
-    o.quantity, o.carrier, o.total, o.payment_method, ref).run();
+  const cols = "created_at,name,email,phone,address,city,state,zip,quantity,carrier,total,payment_method,ref";
+  const vals = [o.created_at, o.name, o.email, o.phone, o.address, o.city, o.state, o.zip,
+    o.quantity, o.carrier, o.total, o.payment_method, ref];
+  let r;
+  try {
+    // The store's link tag goes in the src column (added 16 Dec 2026).
+    r = await env.DB.prepare(`INSERT OR IGNORE INTO orders (${cols},src) VALUES (${vals.map(() => "?").join(",")},?)`)
+      .bind(...vals, o.src || null).run();
+  } catch (e) {
+    // Until that column exists, save the order without it: an order is never lost over the tag.
+    if (!/no such column|no column named/i.test(String(e && e.message))) throw e;
+    r = await env.DB.prepare(`INSERT OR IGNORE INTO orders (${cols}) VALUES (${vals.map(() => "?").join(",")})`)
+      .bind(...vals).run();
+  }
   if (r.meta.changes > 0) {
     const alert = alertOrder(env, { ...o, order_id: r.meta.last_row_id, note });
     if (ctx) ctx.waitUntil(alert); else await alert;
@@ -388,8 +422,13 @@ async function ordersSummary(request, env) {
               SUM(CASE WHEN substr(created_at,1,10) >= date('now','-7 day') THEN 1 ELSE 0 END) AS last_7d,
               SUM(CASE WHEN notified = 0 THEN 1 ELSE 0 END) AS unnotified
        FROM orders`).first();
-    const recent = (await env.DB.prepare(
-      `SELECT id, substr(created_at,1,10) AS day, quantity, payment_method FROM orders ORDER BY id DESC LIMIT 5`).all()).results;
+    const recentSql = (cols) => `SELECT id, substr(created_at,1,10) AS day, quantity, payment_method${cols} FROM orders ORDER BY id DESC LIMIT 5`;
+    // Fall back to the query without src only when that column is missing; any other error is reported.
+    const recent = (await env.DB.prepare(recentSql(", src")).all()
+      .catch((e) => {
+        if (!/no such column|no column named/i.test(String(e && e.message))) throw e;
+        return env.DB.prepare(recentSql("")).all();
+      })).results;
     return new Response(JSON.stringify({ summary, recent }), { status: 200, headers: { ...JSON_HEADERS, "Cache-Control": "no-store" } });
   } catch (e) {
     return json({ error: "query failed" }, 500);
@@ -455,17 +494,37 @@ async function cardCheckout(request, env, url) {
 
 function stripeOrder(s, method) {
   const m = s.metadata || {};
+  // The payment link (buy.stripe.com) collects name, address and phone on
+  // Stripe's own page, so those orders carry no metadata: take the ship-to
+  // from what Stripe collected (16 Dec 2026, blank ship-to fix).
+  const cd = s.customer_details || {};
+  const ship = s.collected_information?.shipping_details || s.shipping_details || {};
+  const a = ship.address || cd.address || {};
+  // Quantity: the line items if Stripe gave them; else the total divided by the
+  // pack price when it divides evenly; else say so, so the order is never
+  // shipped on a guess.
+  const total = s.amount_total || 0;
+  const qty = (s.line_items?.data?.[0]?.quantity) ||
+    [PRICE_CENTS, SALE_CENTS].map((c) => total / c).find((n) => n >= 1 && Number.isInteger(n)) || null;
   return {
     created_at: new Date().toISOString(),
-    name: clip(m.name), email: clip(m.email || s.customer_email), phone: clip(m.phone),
-    address: clip(m.address), city: clip(m.city), state: clip(m.state), zip: clip(m.zip),
-    quantity: clip(m.quantity), carrier: clip(m.carrier),
-    total: "$" + ((s.amount_total || 0) / 100).toFixed(2), payment_method: method
+    name: clip(m.name) || clip(ship.name) || clip(cd.name),
+    email: clip(m.email || s.customer_email || cd.email), phone: clip(m.phone) || clip(cd.phone),
+    address: clip(m.address) || [clip(a.line1), clip(a.line2)].filter(Boolean).join(", "),
+    city: clip(m.city) || clip(a.city), state: clip(m.state) || clip(a.state), zip: clip(m.zip) || clip(a.postal_code),
+    quantity: clip(m.quantity) || (qty ? `${qty} x 2-pack` : "unknown, check Stripe"), carrier: clip(m.carrier) || CARRIER,
+    total: "$" + ((s.amount_total || 0) / 100).toFixed(2), payment_method: method,
+    // The store's link tag (?from=name), sent to Stripe as client_reference_id.
+    src: clip(s.client_reference_id || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "") || null
   };
 }
 
 async function recordStripeOrder(env, s, ctx) {
   if (!s || s.payment_status !== "paid") return false;
+  // Payment-link orders carry no quantity in metadata; read it from the line items.
+  if (!s.metadata?.quantity && !s.line_items && s.id) {
+    try { s = { ...s, line_items: await stripe(env, "GET", `/v1/checkout/sessions/${s.id}/line_items`) }; } catch (e) {}
+  }
   await saveOrder(env, ctx, stripeOrder(s, "Card (Stripe)"), s.id, `Paid in full through Stripe. ${s.id}`);
   return true;
 }
