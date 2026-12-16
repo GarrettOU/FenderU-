@@ -703,3 +703,33 @@ Each hourly run (9 am to 9 pm Central) watches his inbox for a reply from any
 of the ten and watches for these tags on site visits. Any reply or tagged
 visit goes to the Head. Next job: the next ten stores of the same kind, found
 and checked the same way. Nobody is emailed.
+
+## Step 6. Next ten stores, ready for the next batch (16 Dec 2026)
+
+Same kind and same checks as Step 5. Each email was read on the store's own
+page (three are Cloudflare-hidden in the source but shown to visitors; decoded
+here and they match). Each domain and name was searched in his mailbox, Trash
+and Sent included: no earlier mail. None is on any earlier list, and none is a
+marina, dealer, show, rep group or chain. No Confederate flags on any page
+read. Addresses go to the Head in chat only. Nothing sent.
+
+| # | Store, tag | Where | Email seen on | Why it fits |
+|---|---|---|---|---|
+| 1 | J&M Tackle, `jm-tackle` | Orange Beach AL | contact page | Gulf tackle store with a boat-gear section; resells Mustad, Shimano, Boone. "© 2026" |
+| 2 | Serenity Docks, `serenity-docks` | Rockledge FL | retail page | Retail store selling dock fenders, mooring hardware, lift parts |
+| 3 | Tarpon Marine Supply, `tarpon-marine-supply` | Tarpon Springs FL | contact page | Multi-brand marine supply; sells boat fenders and docking gear. No year shown |
+| 4 | East Coast Sports, `east-coast-sports` | Surf City NC | contact page | Tackle and boating store since 1952; carries Seachoice. "© 2026" |
+| 5 | Murrells Inlet Outpost, `murrells-inlet-outpost` | Murrells Inlet SC | home page header | Tackle and outdoor store that also stores and details boats. "© 2026" |
+| 6 | Rockport Tackle Town, `rockport-tackle-town` | Rockport TX | home page footer | Marine menu with bumpers, cleats, anchors, dock lights. No year shown |
+| 7 | Southeastern Dock Supply, `southeastern-dock-supply` | Gainesville GA, Lake Lanier | footer and contact page | Sells bumpers and fenders, mooring lines, cleats; retail and wholesale. "© 2026" |
+| 8 | CWD Supply, `cwd-supply` | Osage Beach MO, Lake of the Ozarks | contact page | Dock supply: bumpers, floats, hardware, ladders. No year shown |
+| 9 | The Dock Box Guy, `dock-box-guy` | Lake of the Ozarks MO | contact page | Dock accessories; resells Bracket Buddy and Slip Assist. No year shown |
+| 10 | Steadfast American, `steadfast-american` | Berryville AR, online | contact page | Patriotic store with a 45/47 MAGA cap; resells Wilson Combat and other makers. "© 2026" |
+
+Reserve: Florida Keys Outfitters (weak fit, tackle only) and The Trump Store
+PA (site live and "© 2026", but a January 2026 news report says one of its two
+stores closed; re-check before use).
+
+Note for whoever sends: CWD Supply lists two contacts; use the first (Adam).
+
+Message: Message D in Step 5, unchanged, with each store's name and tag.
