@@ -609,3 +609,80 @@ asking to use that clip as a FenderU Short is a separate yes from the owner.
 4. **Social links on FenderU.com.** Costs nothing and helps trust, but sends
    no new buyers by itself.
 5. **eBay listing.** Already live; nothing to add.
+
+## Step 5. Ten new stores, 20% of each sale they bring (16 Dec 2026)
+
+Ordered by the owner through the SI Head, 16 Dec: "Offer stores. I don't think
+the ad will work in the winter." The one approved offer is 20% of each sale a
+store brings. No paid ads this winter; no booth at any show is approved.
+
+How the ten were checked (06:30 to 07:00 UTC, 16 Dec):
+
+- Each store's own page was opened by curl from here, and its published email
+  was found in the visible page text. Email addresses go to the Head in chat;
+  this public file names only the page where each was seen.
+- Each domain and store name was searched in his whole mailbox (Trash
+  included). Three helper picks were already emailed this fall and were
+  dropped: Sailorman (19 Oct), Crook & Crook (26 Oct), Blackburn Marine
+  (17 Sept). None of the ten below has any earlier mail.
+- None is in the first ten, the second ten, the Oct/Nov forty, the
+  Sept/Oct marinas, NewsTreason or I Love My Freedom. None is a marina, show,
+  rep group or chain. None shows Confederate flags.
+
+| # | Store, tag | Where | Email seen on | Why it fits |
+|---|---|---|---|---|
+| 1 | American Legacy Co, `american-legacy-co` | Gulf Shores AL, online | freedommerch.shop contact page | Veteran-run patriotic shop on the Gulf: MAGA hats, Trump coin sets, Trump yard signs; resells Kerusso, FlagTrends and other makers. "© 2026" |
+| 2 | America First Clothing, `america-first-clothing` | Online | americafirstclothing.shop terms page (contact page is a form) | Sells Trump 2028 hats and MAGA tees; resells Shield Republic, Wild Junkie and other patriot brands. "© 2026" |
+| 3 | Flag Store USA, `flag-store-usa` | Illinois, online | flagstoreusa.com contact page | Political flags menu with a Trump flag; carries Annin, Empire, Bulldog and Legacy flags. "© 2016 – 2026" |
+| 4 | White House Gifts, `white-house-gifts` | Online | whitehousegifts.com footer | Trump 47th coin, Trump bobblehead, Trump golf items. Weakest fit: most items carry its own label. "© 2026" |
+| 5 | Marine Surplus, `marine-surplus` | Sarasota FL, online | marine-surplus.com FAQ page | Boat parts and accessories from other makers, sold to boat owners. "© 2026" |
+| 6 | Touchard Supply & Netting, `touchard-marine` | Delcambre LA, online | touchardmarine.com home page | Gulf marine supply with docking gear; resells Blue Sea, Attwood, ACR, 3M, Pelican. "© 2026" |
+| 7 | Loving Coastal Living, `loving-coastal-living` | Port Aransas TX | lovingcoastalliving.com contact page | Boating-town gift boutique; resells Creative Co-Op, Abby & Evie and others. "© 2026" |
+| 8 | Emporium@C Coastal Gifts, `emporium-at-c` | Orange Beach AL and Perdido Key FL | emporiumatc.com contact page and footer | Gulf coast gift shop carrying many wholesale brands. "© 2026" |
+| 9 | Nautical Seasons, `nautical-seasons` | Cape Coral FL, online | nauticalseasons.com contact page | Nautical decor (buoys, floats, anchors) in a canal-boating town. "© 2026". Its suppliers were not checked. |
+| 10 | Our Boat House, `our-boat-house` | Delray Beach FL, online | ourboathouse.com contact page | Coastal home store selling goods from many suppliers. Catalogue live; no copyright year found. |
+
+Standing in reserve if one drops: Raging Patriot (Trump 2028 and MAGA items,
+mostly own label). Already on file and not yet emailed: Proud Patriots and
+Ultimate Flags (second ten).
+
+### Message D, stores on a 20% share
+
+One body for all ten. Only the greeting and the link line change. Built from
+the store email the owner approved and sent (Message A), with the two offer
+lines the Head relayed. Marks come out before sending.
+
+```
+Hi [store] team,                                                        [sent before]
+
+I run FenderU.                                                          [sent before]
+Marine-grade neoprene MAGA print boat fender covers. Two covers in every order.   [fact]
+Fits 8.5 inch round fenders, 26 to 27 inches long: Bass Pro Shops, Dock Edge, Seachoice, Taylor Made Super Gard, VEVOR and SKYSHALO.   [fact]
+Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected.   [fact]
+
+They retail at $119 for the two-pack, free shipping.                    [sent before]
+You keep 20% of each sale you bring.                                    [Head, 16 Dec]
+Orders ship free by UPS with tracking.                                  [Head, 16 Dec]
+
+Your store's link, with photos of the covers on boats:                  [NEW]
+FenderU.com/?from=[tag]
+
+[his name]
+FenderU
+FenderU.com
+info@fenderu.com
+```
+
+Per store: greeting "Hi [name] team," and the tag from the table, for
+example "Hi American Legacy Co team," and "FenderU.com/?from=american-legacy-co".
+Subject for all ten: "MAGA boat fender covers for your store" (the subject
+already sent with Message A).
+
+One new sentence needs his yes: "Your store's link, with photos of the covers
+on boats:". It replaces the approved "Photos of the covers on boats are at
+FenderU.com." so the store's tag rides on the link. The sample-pair offer and
+"I'd be glad to talk about stocking them" are left out, since the offer is a
+share of sales, not stock.
+
+Nothing was sent and nobody was contacted. The owner sees each email and
+presses Send himself.
