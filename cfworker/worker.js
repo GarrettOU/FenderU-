@@ -423,8 +423,12 @@ async function ordersSummary(request, env) {
               SUM(CASE WHEN notified = 0 THEN 1 ELSE 0 END) AS unnotified
        FROM orders`).first();
     const recentSql = (cols) => `SELECT id, substr(created_at,1,10) AS day, quantity, payment_method${cols} FROM orders ORDER BY id DESC LIMIT 5`;
+    // Fall back to the query without src only when that column is missing; any other error is reported.
     const recent = (await env.DB.prepare(recentSql(", src")).all()
-      .catch(() => env.DB.prepare(recentSql("")).all())).results;
+      .catch((e) => {
+        if (!/no such column|no column named/i.test(String(e && e.message))) throw e;
+        return env.DB.prepare(recentSql("")).all();
+      })).results;
     return new Response(JSON.stringify({ summary, recent }), { status: 200, headers: { ...JSON_HEADERS, "Cache-Control": "no-store" } });
   } catch (e) {
     return json({ error: "query failed" }, 500);
@@ -496,14 +500,19 @@ function stripeOrder(s, method) {
   const cd = s.customer_details || {};
   const ship = s.collected_information?.shipping_details || s.shipping_details || {};
   const a = ship.address || cd.address || {};
-  const qty = (s.line_items?.data?.[0]?.quantity) || null;
+  // Quantity: the line items if Stripe gave them; else the total divided by the
+  // pack price when it divides evenly; else say so, so the order is never
+  // shipped on a guess.
+  const total = s.amount_total || 0;
+  const qty = (s.line_items?.data?.[0]?.quantity) ||
+    [PRICE_CENTS, SALE_CENTS].map((c) => total / c).find((n) => n >= 1 && Number.isInteger(n)) || null;
   return {
     created_at: new Date().toISOString(),
     name: clip(m.name) || clip(ship.name) || clip(cd.name),
     email: clip(m.email || s.customer_email || cd.email), phone: clip(m.phone) || clip(cd.phone),
     address: clip(m.address) || [clip(a.line1), clip(a.line2)].filter(Boolean).join(", "),
     city: clip(m.city) || clip(a.city), state: clip(m.state) || clip(a.state), zip: clip(m.zip) || clip(a.postal_code),
-    quantity: clip(m.quantity) || (qty ? `${qty} x 2-pack` : ""), carrier: clip(m.carrier) || CARRIER,
+    quantity: clip(m.quantity) || (qty ? `${qty} x 2-pack` : "unknown, check Stripe"), carrier: clip(m.carrier) || CARRIER,
     total: "$" + ((s.amount_total || 0) / 100).toFixed(2), payment_method: method,
     // The store's link tag (?from=name), sent to Stripe as client_reference_id.
     src: clip(s.client_reference_id || "", 40).toLowerCase().replace(/[^a-z0-9_-]/g, "") || null
