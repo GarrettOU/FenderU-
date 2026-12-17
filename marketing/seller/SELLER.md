@@ -733,3 +733,16 @@ stores closed; re-check before use).
 Note for whoever sends: CWD Supply lists two contacts; use the first (Adam).
 
 Message: Message D in Step 5, unchanged, with each store's name and tag.
+
+### 6a. Held, 17 Dec 2026
+
+The Step 6 ten are on hold; they were not sent. The owner said yes on 17 Dec
+to a different ten, drafted by the fenderu chat. Their tags:
+trump-store-america, trump-store-tn, flags-usa, allegiance-flag,
+patriot-supply, gg-marina, performance-marine, great-lakes-skipper,
+pontoon-specialists, boat-outfitters.
+
+Rules:
+- Do not list any of these twenty again.
+- The hourly watch now covers replies from, and tagged visits for, all thirty
+  stores (the 16 Dec ten plus these twenty).
