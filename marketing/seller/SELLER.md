@@ -808,3 +808,11 @@ Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
 | 35 | The Lake House, `lake-house-charlevoix` | Charlevoix, MI | home page | Lake-town gift and home decor shop with online ordering. "© 2026" |
 | 36 | BoatLiftandDock, `boatliftanddock` | Plainwell, MI | home page header and footer | Waterfront store: lifts, docks, mooring and lake accessories. "© 2026" |
 | 37 | Performance Marine Watersports, `performance-marine` (resend) | Osage Beach MO, Lake of the Ozarks | Our Staff page (Cloudflare-encoded, decoded) | Round-2 email to its general address bounced on 18 Dec ("address not found"); the site still lists that address. Row 37 is the Sales & Marketing manager's address, read on the same site. It does not count as emailed. "© 2026" |
+
+### 7a. Watch, 18 Dec 2026
+
+- 07:38 and 07:39 UTC: two home-page visits tagged `trump-store-america`, 1-2
+  minutes after the round-2 send at 07:37. No cart. These may be a link test or
+  an email scanner rather than the store. Reported to the Head.
+- 07:38 UTC: Performance Marine's general address bounced; see row 37.
+- 15:07 UTC check: no sale, no store reply.
