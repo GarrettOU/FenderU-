@@ -816,3 +816,9 @@ Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
   an email scanner rather than the store. Reported to the Head.
 - 07:38 UTC: Performance Marine's general address bounced; see row 37.
 - 15:07 UTC check: no sale, no store reply.
+- 16:07 and 17:07 UTC checks: no sale, no store reply, no tagged visit. The
+  TikTok Shop "Order confirmed" email at 15:48 is a buyer receipt, not a sale.
+- 17:10 UTC: three reserves re-read (Grand Slam Sportfishing Supply, Sigma
+  Marine Supplies, Beaufort Boat & Dock Supply). Each shows an email but no
+  current year or dated content (Sigma's footer reads "© 2035"), so none was
+  added. The ready list stays at 37.
