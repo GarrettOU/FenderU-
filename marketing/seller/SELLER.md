@@ -807,3 +807,4 @@ Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
 | 34 | Boater City Marketplace, `boater-city` | New Baltimore, MI (Lake St. Clair) | home page footer | Boatique with nautical apparel and home goods for boaters. "© 2026" |
 | 35 | The Lake House, `lake-house-charlevoix` | Charlevoix, MI | home page | Lake-town gift and home decor shop with online ordering. "© 2026" |
 | 36 | BoatLiftandDock, `boatliftanddock` | Plainwell, MI | home page header and footer | Waterfront store: lifts, docks, mooring and lake accessories. "© 2026" |
+| 37 | Performance Marine Watersports, `performance-marine` (resend) | Osage Beach MO, Lake of the Ozarks | Our Staff page (Cloudflare-encoded, decoded) | Round-2 email to its general address bounced on 18 Dec ("address not found"); the site still lists that address. Row 37 is the Sales & Marketing manager's address, read on the same site. It does not count as emailed. "© 2026" |
