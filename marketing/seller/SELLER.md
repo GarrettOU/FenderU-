@@ -746,3 +746,64 @@ Rules:
 - Do not list any of these twenty again.
 - The hourly watch now covers replies from, and tagged visits for, all thirty
   stores (the 16 Dec ten plus these twenty).
+
+### 6b. The fenderu chat's ten were sent, 18 Dec 2026
+
+The Head reports that the ten in 6a went out at about 1:37 am CT on 18 Dec,
+on the owner's typed "Yes". Never email them again. The hourly watch covers
+their tags.
+
+## Step 7. Ready list for daily sends (18 Dec 2026)
+
+The owner said yes on 18 Dec: from Monday 21 Dec, the Head sends ten new stores
+each weekday at about 1:23 pm CT (not 24 or 25 Dec, not 1 Jan). The Seller
+keeps a ready list at least 20 deep and posts it to the Head by noon CT each
+morning. Warm-water stores go first in winter. Message D, unchanged, with each
+store's name and tag.
+
+How the new 26 were checked (07:40 to 08:30 UTC, 18 Dec):
+
+- Each store's own page was read with curl, and the email was seen in the
+  visible page text (four were hidden by Cloudflare and decoded). Addresses go
+  to the Head in chat only.
+- Each domain was searched in his whole mailbox, Sent and Trash included. Six
+  had been emailed this fall and were dropped: Sport Fish Outfitters (15 Sept),
+  Marine Trading Post (16 Oct), Terry's Seaworthy Marine Supply (16 Oct),
+  Perdido Marine Supply (23 Oct), Connolly Marine (23 Oct) and BlueWater
+  Outriggers (26 Oct).
+- Also left off: four flag stores that sell a Bonnie Blue flag; Tuppen's (also
+  sells boats); three thin or stale MAGA shops; a lift contractor and a dock
+  builder.
+- No Confederate flags on any page read.
+
+Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
+
+| # | Store, tag | Where | Email seen on | Why it fits |
+|---|---|---|---|---|
+| 1-10 | The Step 6 ten, same tags | | | See Step 6 |
+| 11 | Dock Builders Supply, `dock-builders-supply` | Gibsonton (Tampa Bay), FL | dockbuilders.com (header) | dock supply store; sells dock bumpers, fenders, mooring gear. "© 2026" |
+| 12 | Capt. Harry's Fishing Supply, `capt-harrys` | Miami, FL | www.captharry.com (header) | tackle store with Marine, Boating & Outdoor department. "© 2026" |
+| 13 | MacDuff Marine, `macduff-marine` | North Fort Myers, FL | macduffmarine.com (Cloudflare-encoded, decoded) | dock shop selling cleats, bumpers, fender protection; online store. "© 2026" |
+| 14 | Lower Keys Bait & Tackle, `lower-keys-tackle` | Big Pine Key, FL | www.lowerkeystackle.com (home, contact block) | Keys bait and tackle shop on Overseas Highway. "© 2026" |
+| 15 | Key West Bait & Tackle, `key-west-bait-tackle` | Key West, FL | www.keywestbaitandtackle.com (home, contact block) | bait and tackle shop at Key West harbor; online store. No year shown |
+| 16 | Specialty Marine & Industrial Supplies, `specialty-marine` | Atlantic Beach (Jacksonville), FL | www.specialtymarinefl.com/contact | locally owned marine supply store serving recreational boaters, Mayport Rd. "© 2026" |
+| 17 | CARP Coastal Marine & RV, `carp-coastal-marine` | Grant (Brevard), FL | www.carpcoastalmarine.com (home) | waterfront marine parts store on the ICW; online store. "© 2026" |
+| 18 | Island Outfitters, `island-outfitters` | St. George Island, FL | www.sgioutfitters.com/contact | tackle, beach gear, kayak sales and rentals in boating town. No year shown |
+| 19 | The Bait Box, `bait-box` | Sanibel, FL | www.thebaitbox.com (home footer) | tackle, coolers, beach and boating gear since 1971. "© 2026" |
+| 20 | CB's Saltwater Outfitters, `cbs-saltwater-outfitters` | Siesta Key (Sarasota), FL | www.cbsoutfitters.com/contact | bait and tackle shop with boat rentals on the water. "© 2026" |
+| 21 | Roy's Bait & Tackle Outfitters, `roys-bait-tackle` | Corpus Christi, TX | www.roysbaitandtackle.com/contact/ | Saltwater outfitter with kayak, offshore and marine departments. "© 2026" |
+| 22 | Haddrell's Point Tackle and Supply, `haddrells-point` | Charleston, SC | www.haddrellspoint.com/ (header, every page) | Charleston tackle and supply shop; 2026 fishing expo and seminars. Posts dated 2026; footer shows an old 2015 notice |
+| 23 | Charleston Yachting, `charleston-yachting` | North Charleston, SC | charlestonyachting.com/ (footer) | Rigging and specialty marine store: sailing hardware, electronics, boat gear. No year shown; blog posts dated Dec 2026 |
+| 24 | The Provision Company (Inland Waterway Provision Co.), `provision-company` | Oriental, NC | theprovisioncompany.com/ (About block) | Oriental store selling dock line, marine supplies, gifts, wine. "© 2025" |
+| 25 | Nautical Wheelers, `nautical-wheelers` | Oriental & New Bern, NC | www.nauticalwheelersnc.com/pages/contact-us | Nautical-themed gift, apparel and shoe shop in two boating towns. "© 2026" |
+| 26 | Vela Sailing Supply, `vela-sailing-supply` | Rockwall, TX (Lake Ray Hubbard) | home page and /pages/contact | Independent marine supply store; sells boat hardware incl. fender cleats. "© 2026" |
+| 27 | Minney's Yacht Surplus, `minneys` | Costa Mesa, CA (Newport Harbor) | /contact.html (Cloudflare-encoded, decoded) | Independent marine surplus store; posts specials dated November 2026. No year shown |
+| 28 | LOZ Outfitters, `loz-outfitters` | not stated on site | /pages/contact-loz | Lake-life apparel and tumblers by a lake family. "© 2026" |
+| 29 | Collins Flags, `collins-flags` | Marion, IN | contact page (/pages/contact), also footer | flag retailer selling Trump "Strength" 3x5 flags; no Confederate items found. "© 2026" |
+| 30 | MAGA Mart, `maga-mart` | Las Vegas, NV | contact information policy page (/policies/contact-information) | sells MAGA caps, Trump flags, banners; resells Another Day Designs. "© 2026" |
+| 31 | My Patriots Closet, `my-patriots-closet` | online | contact page (/pages/contact) | sells MAGA apparel, Trump hats, MAGA flags, banners, yard signs. "© 2026" |
+| 32 | RightWing.shop, `rightwing-shop` | Palm Beach, FL (online) | contact page (/pages/contact), also footer | sells Trump 2028 yard signs, apparel, home decor. "© 2026" |
+| 33 | MAGA Merch, `maga-merch` | online | homepage footer and contact page (/pages/contact) | sells MAGA hats, Trump tees, bumper stickers, mugs. "© 2026" |
+| 34 | Boater City Marketplace, `boater-city` | New Baltimore, MI (Lake St. Clair) | home page footer | Boatique with nautical apparel and home goods for boaters. "© 2026" |
+| 35 | The Lake House, `lake-house-charlevoix` | Charlevoix, MI | home page | Lake-town gift and home decor shop with online ordering. "© 2026" |
+| 36 | BoatLiftandDock, `boatliftanddock` | Plainwell, MI | home page header and footer | Waterfront store: lifts, docks, mooring and lake accessories. "© 2026" |
