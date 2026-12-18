@@ -822,3 +822,7 @@ Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
   Marine Supplies, Beaufort Boat & Dock Supply). Each shows an email but no
   current year or dated content (Sigma's footer reads "© 2035"), so none was
   added. The ready list stays at 37.
+- 19:18 UTC: a "NEW FENDERU ORDER" email from the Make workflow arrived with
+  every field blank. It is not a sale: the site's orders table shows no order
+  after 5 Oct. Reported to the Head. 18:07 to 20:07 UTC checks: no store
+  reply, no tagged visit.
