@@ -826,3 +826,16 @@ Rows 1 to 10 are the Step 6 ten, released from hold. They go first.
   every field blank. It is not a sale: the site's orders table shows no order
   after 5 Oct. Reported to the Head. 18:07 to 20:07 UTC checks: no store
   reply, no tagged visit.
+
+## Standing rule for every email written in the owner's name (19 Dec 2026)
+
+The owner, 19 Dec, 9:20 am CT, relayed by the Head: "when i ask you or any
+agent or bot to type an email for me, stop adding things i dont ask you to do.
+sound like a human, not AI."
+
+- Write only what he asked for. No deadlines, reminders, extra options,
+  background or bullets.
+- Short and plain, the way he would type it on his phone.
+- The first draft must be ready to send.
+- His example: the right email was one sentence between the greeting and the
+  sign-off.
