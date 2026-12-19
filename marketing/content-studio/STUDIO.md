@@ -217,3 +217,8 @@ One session gives four to six reels that clear the bar.
 - Nothing approved to post. Facebook had no video runs since 9 Dec (all held). Pinterest ran successfully 11, 12 and 14 Dec (HQ's pins). TikTok stats were not read (no credits).
 - No photo pack was built. Every framing of p04, p05 and p06 has already gone out in sets 3, 4 and 5 (wide dock, close cover, the hull with SURF, the studio shots), so any new post would repeat an opening image and fail the bar.
 - Next posts need new real photos or footage of the covers.
+
+**19 Dec, writing in Garrett's name.** When he asks for an email or any text in his name:
+- Write only what he asked for. Add no deadlines, reminders, extra options, background or bullets.
+- Keep it short and plain, the way he would type it on his phone. It should sound like a person, not AI.
+- The first draft should be ready to send.
