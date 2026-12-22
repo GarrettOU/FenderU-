@@ -224,3 +224,10 @@ One session gives four to six reels that clear the bar.
 - The first draft should be ready to send.
 
 **22 Dec, one decision page for Garrett.** SI Head keeps a single private page where Garrett answers everything FenderU. Never ask him in a chat. Anything that needs his word or his hands (photo approvals, the AI sample after 27 Dec) goes to SI Head, who puts it on that page.
+
+**22 Dec, new reel formula (SI Head).** Four new reels are on branch content/viral-reels-2026-12-22, in marketing/content/2026-12-22/ (PACK.md and build/ scripts). They are not approved and not posted, and Garrett answers on his page (item reels-dec22). Don't ask him about them.
+For the next run, use this formula instead of the old slideshow layouts:
+- the real cover cutout, moving with real physics
+- one plain wall colour and white caption boxes
+- 5 to 8 seconds, looping, with sound effects built in
+- the product in frame 1
