@@ -222,3 +222,5 @@ One session gives four to six reels that clear the bar.
 - Write only what he asked for. Add no deadlines, reminders, extra options, background or bullets.
 - Keep it short and plain, the way he would type it on his phone. It should sound like a person, not AI.
 - The first draft should be ready to send.
+
+**22 Dec, one decision page for Garrett.** SI Head keeps a single private page where Garrett answers everything FenderU. Never ask him in a chat. Anything that needs his word or his hands (photo approvals, the AI sample after 27 Dec) goes to SI Head, who puts it on that page.
