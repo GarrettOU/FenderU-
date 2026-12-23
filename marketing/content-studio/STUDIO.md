@@ -231,3 +231,8 @@ For the next run, use this formula instead of the old slideshow layouts:
 - one plain wall colour and white caption boxes
 - 5 to 8 seconds, looping, with sound effects built in
 - the product in frame 1
+
+**23 Dec weekly run: no pack.**
+- Nothing new was approved to post, and no Facebook or Pinterest runs happened since 16 Dec.
+- No new reels were built. Garrett hasn't yet answered on SI Head's four 22 Dec reels (reels-dec22), and those are the formula test. Building more in the same formula before his answer risks repeating the misses.
+- Next run: if he likes the formula, build two or three in it. If not, build none.
