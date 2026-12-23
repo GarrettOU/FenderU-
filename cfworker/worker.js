@@ -202,6 +202,7 @@ export default {
     if (post && url.pathname === "/api/paypal-ipn") return paypalIpn(request, env, ctx);
     if (post && url.pathname === "/api/paypal/order") return paypalCreateOrder(request, env);
     if (post && url.pathname === "/api/paypal/capture") return paypalCapture(request, env, ctx);
+    if (url.pathname === "/merchant-feed.xml") return merchantFeed();
     if (REELS[url.pathname]) return serveReel(request, REELS[url.pathname]);
     if (PHOTOS[url.pathname]) return servePhoto(request, PHOTOS[url.pathname]);
 
@@ -342,6 +343,39 @@ export function scrubCopy(html) {
     .replace(/(<section class="gallery-sec">[\s\S]*?)(<\/div>\s*<\/section>)/, (m, a, b) => a + GALLERY_CARDS + b);
 }
 const GALLERY_CARDS = "<div class=\"gallery-card\"><img src=\"/media/runway/v3/02-red-express-cruiser-1100.jpg\" srcset=\"/media/runway/v3/02-red-express-cruiser-720.jpg 720w, /media/runway/v3/02-red-express-cruiser-1100.jpg 1100w, /media/runway/v3/02-red-express-cruiser-1440.jpg 1440w, /media/runway/v3/02-red-express-cruiser-2200.jpg 2200w\" sizes=\"(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px\" alt=\"Boat with FenderU MAGA fender covers\" loading=\"lazy\"></div><div class=\"gallery-card\"><img src=\"/media/runway/v3/03-yellow-bowrider-1100.jpg\" srcset=\"/media/runway/v3/03-yellow-bowrider-720.jpg 720w, /media/runway/v3/03-yellow-bowrider-1100.jpg 1100w, /media/runway/v3/03-yellow-bowrider-1440.jpg 1440w, /media/runway/v3/03-yellow-bowrider-2200.jpg 2200w\" sizes=\"(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px\" alt=\"Boat with FenderU MAGA fender covers\" loading=\"lazy\"></div><div class=\"gallery-card\"><img src=\"/media/runway/v3/05-teal-wakeboat-party-1100.jpg\" srcset=\"/media/runway/v3/05-teal-wakeboat-party-720.jpg 720w, /media/runway/v3/05-teal-wakeboat-party-1100.jpg 1100w, /media/runway/v3/05-teal-wakeboat-party-1440.jpg 1440w, /media/runway/v3/05-teal-wakeboat-party-2200.jpg 2200w\" sizes=\"(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px\" alt=\"Boat with FenderU MAGA fender covers\" loading=\"lazy\"></div>";
+
+// Google Merchant Center product feed (free listings), 20 Dec 2026. A separate
+// address only; nothing on the page changes. The price follows the page.
+export function merchantFeed(now = Date.now()) {
+  const price = (priceCents(now) / 100).toFixed(2);
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+<title>FenderU</title>
+<link>https://fenderu.com/</link>
+<description>FenderU MAGA fender covers</description>
+<item>
+<g:id>FU-MAGA-2PK</g:id>
+<g:title>MAGA Boat Fender Covers, Marine-Grade Neoprene, 2-Pack</g:title>
+<g:description>MAGA fender covers. Marine-grade neoprene boat fender covers with a MAGA print. Two covers in every order. Fits 8.5 inch round fenders, 26 to 27 inches long. Drawstrings at both ends cinch it snug. Slips on in seconds, no tools. Waterproof, salt-resistant, UV protected. Free shipping.</g:description>
+<g:link>https://fenderu.com/</g:link>
+<g:image_link>https://fenderu.com/og-image.jpg</g:image_link>
+<g:additional_image_link>https://fenderu.com/media/southern/g01-pair-portrait.jpg</g:additional_image_link>
+<g:availability>in_stock</g:availability>
+<g:price>${price} USD</g:price>
+<g:condition>new</g:condition>
+<g:brand>FenderU</g:brand>
+<g:mpn>FU-MAGA-2PK</g:mpn>
+<g:identifier_exists>no</g:identifier_exists>
+<g:product_type>Boat Fender Covers</g:product_type>
+<g:multipack>2</g:multipack>
+<g:shipping><g:country>US</g:country><g:price>0.00 USD</g:price></g:shipping>
+</item>
+</channel>
+</rss>
+`;
+  return new Response(xml, { status: 200, headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
+}
 
 async function serveReel(request, src) {
   const range = request.headers.get("Range");
