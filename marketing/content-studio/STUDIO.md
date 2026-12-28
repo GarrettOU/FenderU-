@@ -236,3 +236,8 @@ For the next run, use this formula instead of the old slideshow layouts:
 - Nothing new was approved to post, and no Facebook or Pinterest runs happened since 16 Dec.
 - No new reels were built. Garrett hasn't yet answered on SI Head's four 22 Dec reels (reels-dec22), and those are the formula test. Building more in the same formula before his answer risks repeating the misses.
 - Next run: if he likes the formula, build two or three in it. If not, build none.
+
+**28 Dec, AI video samples.**
+- Garrett: "good video, but you keep using the same boat. get a new boat, different make, model, color. a new wake surfing boat."
+- Rule: every new reel uses a different boat from the last one. No second paid try without his word.
+- Sample 1 (p04 push-in) and sample 2 (new deep red wake surf boat, 9:16) are made, 48 vidIQ credits each, and went to SI Head for his page.
