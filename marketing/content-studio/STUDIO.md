@@ -241,3 +241,7 @@ For the next run, use this formula instead of the old slideshow layouts:
 - Garrett: "good video, but you keep using the same boat. get a new boat, different make, model, color. a new wake surfing boat."
 - Rule: every new reel uses a different boat from the last one. No second paid try without his word.
 - Sample 1 (p04 push-in) and sample 2 (new deep red wake surf boat, 9:16) are made, 48 vidIQ credits each, and went to SI Head for his page.
+
+**30 Dec weekly run.**
+- No Make runs since 16 Dec. Garrett approved SI Head's four 22 Dec reels for his TikTok drafts on 24 Dec, so the formula works.
+- Built two more in the same formula on content/viral-reels-2026-12-22 (commit b7dd45e): 6-pair-drop.mp4 and 7-pendulum-wave.mp4. Both use the real cover cutout, a plain wall, white boxes, 6.4 and 8 s, loop, and have sound built in. No AI. Not posted.
