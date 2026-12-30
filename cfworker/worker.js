@@ -215,6 +215,12 @@ export default {
 
     const raw = await env.ASSETS.fetch(request);
     const type = raw.headers.get("Content-Type") || "";
+    // The sitemap's photo titles come from the page files, so they get the same copy rules.
+    if (url.pathname === "/sitemap.xml" && request.method === "GET" && raw.status === 200) {
+      const h = new Headers(raw.headers);
+      ["content-length", "etag"].forEach((k) => h.delete(k));
+      return new Response(scrubCopy(await raw.text()), { status: 200, headers: h });
+    }
     if (!type.includes("text/html")) return raw;
     if (request.method === "GET") ctx.waitUntil(logVisit(env, request, url, "view").catch(() => {}));
     const headers = new Headers(raw.headers);
@@ -326,6 +332,8 @@ export function scrubCopy(html) {
     // fender covers." No American-flag product wording anywhere; the print is "MAGA print".
     .replace(/American[\s-]flag and MAGA print/gi, () => "MAGA print")
     .replace(/\b[Ff]lag print\b/g, () => "MAGA print")
+    // Garrett banned "matched pair" (8 Oct 2026). The sitemap's first photo title still had it.
+    .replace(/, a matched pair on the boat/gi, "")
     // Fit list (Garrett, 29 Nov 2026: "yes it fits all those" for the six brands checked against
     // each maker's own listing). Extreme Max BoatTector is a banned name; Taylor Made Hull Gard
     // (oval), Five Oceans and Shoreline Marine (no 8.5" model) were checked and dropped.

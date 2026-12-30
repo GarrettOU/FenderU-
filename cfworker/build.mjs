@@ -19,6 +19,8 @@ const OLD_LINES = [
   "<li>Waterproof &amp; salt-resistant — won&rsquo;t absorb water like fabric covers</li>",
   "<p>Neoprene fender covers, printed edge to edge.</p>",
   "<p>Shipped from Missouri.</p>",
+  "<image:title>MAGA boat fender covers, a matched pair on the boat</image:title>",
+  "<image:title>American flag and MAGA print on marine-grade neoprene</image:title>",
   "<li>Sold as a 2-pack</li>",
   "<p>Flag print. Sold as a 2-pack.</p>",
   "<li><span><strong>Sold as a 2-pack</strong></span></li>",
@@ -31,7 +33,7 @@ const OLD_LINES = [
 const out = scrubCopy(OLD_LINES);
 const BANNED = [/elastic/i, /edge[\s-]to[\s-]edge/i, /like fabric covers/i, /missouri/i, /matched pair/i, /port and starboard/i, /sold as a pair/i, /dock grit/i, /questions welcome/i, /flag print/i, /american[\s-]flag/i, /sold as a (2|two)[\s-]*pack/i,/down to (your|the) (fenders|dock lines)/i, /extreme max/i, /boattector/i, /five oceans/i, /shoreline marine/i, /hull gard/i];
 const leaks = BANNED.filter((r) => r.test(out)).map(String);
-const REQUIRED = ["Drawstring at both ends</strong>", "cinches snug over the fender", "Drawstrings at both ends cinch it snug, so here", "absorb water like other fabrics", "Kansas", "Dock Edge Dolphin Twin Eye", "VEVOR and SKYSHALO"];
+const REQUIRED = ["<image:title>MAGA boat fender covers</image:title>", "<image:title>MAGA print on marine-grade neoprene</image:title>", "Drawstring at both ends</strong>", "cinches snug over the fender", "Drawstrings at both ends cinch it snug, so here", "absorb water like other fabrics", "Kansas", "Dock Edge Dolphin Twin Eye", "VEVOR and SKYSHALO"];
 const missing = REQUIRED.filter((x) => !out.includes(x));
 if (leaks.length || missing.length) {
   console.error("COPY GUARD FAILED. Banned:", leaks, "Missing:", missing);
