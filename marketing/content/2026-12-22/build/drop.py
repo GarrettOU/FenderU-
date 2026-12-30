@@ -3,7 +3,7 @@
 import sys; from studio_lib import *
 bg = grad((206, 214, 222), (168, 178, 190), vig=.25)          # plain blue-grey wall
 Wd = 330; I = [cover_img(n, Wd) for n in (5, 5)]
-PX = [540 - Wd * .62, 540 + Wd * .62]; PY = -260; L0 = 900; D = 6.4
+PX = [540 - Wd * .78, 540 + Wd * .78]; PY = -260; L0 = 900; D = 6.4
 t1 = boxes(["MAGA fender covers"], 200, 66); t2 = boxes(["FENDERU.COM"], 1640, 72)
 def rope_len(t, delay):
     t = t - delay
@@ -12,14 +12,17 @@ def rope_len(t, delay):
     if t < fall: return 120 + (L0 - 120) * (t / fall) ** 2
     u = t - fall; return L0 + 70 * math.exp(-5.5 * u) * math.sin(2 * math.pi * 2.6 * u)
 def angle(t, delay, side):
-    u = max(0, t - delay - .42); return side * math.radians(7) * math.exp(-1.6 * u) * math.sin(2 * math.pi * .9 * u)
+    u = max(0, t - delay - .42); return math.radians(4) * math.exp(-1.6 * u) * math.sin(2 * math.pi * .9 * u)
 def lift(t):                                                 # last 0.5 s: both pulled up and out
     s = max(0, (t - (D - .5)) / .5); return 1400 * s * s
+def layers(t):
+    out = []
+    for i, (dl, sd) in enumerate(((0, -1), (.18, 1))):
+        b, ax = I[i]; out.append(hang(b, ax, (PX[i], PY - lift(t)), rope_len(t, dl), angle(t, dl, sd), 14))
+    return out
 def frame(t):
     fr = bg.copy(); tot = np.zeros((H, W, 4), np.float32)
-    for i, (dl, sd) in enumerate(((0, -1), (.18, 1))):
-        b, ax = I[i]; g = hang(b, ax, (PX[i], PY - lift(t)), rope_len(t, dl), angle(t, dl, sd), 14)
-        tot = g + tot * (1 - g[..., 3:])
+    for g in layers(t): tot = g + tot * (1 - g[..., 3:])
     fr = over(shadow(fr, tot, 38, 56, 40, .32), tot)
     for tx, a, b2 in ((t1, .9, D - .6), (t2, 2.6, D - .6)):
         o = fade(t, a, b2)
