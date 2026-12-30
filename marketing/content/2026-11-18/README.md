@@ -1,5 +1,8 @@
 # FenderU content pack, 18 Nov 2026 (rebuilt 3 Dec 2026)
 
+> **RETIRED 11-14 Dec 2026 (Content Studio), never post or reuse; files kept:** all of R1 to R5 and carousel slides C1-1 and C1-3. Garrett banned "dock grit" (21 Nov) and "American flag" product wording (14 Dec: "I only sell the MAGA fender covers").
+
+
 Garrett, 18 Nov 2026: "go post to facebook, instagram and tik tok daily. also, make me
 new content for MAGA Fender covers for FenderU.com. Make it look professional. Sell my
 FenderU MAGA fender covers." Then "post the pack."
